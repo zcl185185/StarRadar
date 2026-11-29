@@ -1,680 +1,707 @@
 [
   {
     "repo": {
-      "owner": "DebraNelson",
-      "name": "grapple-sniper-arena-trainer-mod-menu",
-      "full_name": "DebraNelson/grapple-sniper-arena-trainer-mod-menu",
-      "description": "Grapple Sniper Arena Script — Grapple Sniper Arena Roblox Script & Auto Farm GUI",
-      "stars": 200,
-      "forks": 8,
-      "open_issues": 0,
-      "created_at": "2026-11-27T22:03:28+00:00",
-      "pushed_at": "2026-11-28T04:55:00+00:00",
-      "updated_at": "2026-11-28T06:27:06+00:00",
-      "topics": [
-        "grapple-sniper-arena",
-        "grapple-sniper-arena-roblox-script",
-        "grapple-sniper-arena-script",
-        "roblox",
-        "roblox-script"
-      ],
-      "language": "Go",
-      "license": "NOASSERTION",
-      "homepage": null,
-      "html_url": "https://github.com/DebraNelson/grapple-sniper-arena-trainer-mod-menu",
-      "default_branch": "main",
-      "archived": false,
-      "search_score": 1.0,
-      "stars_7d_ago": 0,
-      "star_series": [
-        {
-          "d": "10-30",
-          "s": 0
-        },
-        {
-          "d": "10-31",
-          "s": 0
-        },
-        {
-          "d": "11-01",
-          "s": 0
-        },
-        {
-          "d": "11-02",
-          "s": 0
-        },
-        {
-          "d": "11-03",
-          "s": 0
-        },
-        {
-          "d": "11-04",
-          "s": 0
-        },
-        {
-          "d": "11-05",
-          "s": 0
-        },
-        {
-          "d": "11-06",
-          "s": 0
-        },
-        {
-          "d": "11-07",
-          "s": 0
-        },
-        {
-          "d": "11-08",
-          "s": 0
-        },
-        {
-          "d": "11-09",
-          "s": 0
-        },
-        {
-          "d": "11-10",
-          "s": 0
-        },
-        {
-          "d": "11-11",
-          "s": 0
-        },
-        {
-          "d": "11-12",
-          "s": 0
-        },
-        {
-          "d": "11-13",
-          "s": 0
-        },
-        {
-          "d": "11-14",
-          "s": 0
-        },
-        {
-          "d": "11-15",
-          "s": 0
-        },
-        {
-          "d": "11-16",
-          "s": 0
-        },
-        {
-          "d": "11-17",
-          "s": 0
-        },
-        {
-          "d": "11-18",
-          "s": 0
-        },
-        {
-          "d": "11-19",
-          "s": 0
-        },
-        {
-          "d": "11-20",
-          "s": 0
-        },
-        {
-          "d": "11-21",
-          "s": 0
-        },
-        {
-          "d": "11-22",
-          "s": 0
-        },
-        {
-          "d": "11-23",
-          "s": 0
-        },
-        {
-          "d": "11-24",
-          "s": 0
-        },
-        {
-          "d": "11-25",
-          "s": 0
-        },
-        {
-          "d": "11-26",
-          "s": 0
-        },
-        {
-          "d": "11-27",
-          "s": 0
-        },
-        {
-          "d": "11-28",
-          "s": 200
-        }
-      ]
-    },
-    "score": {
-      "score": 100.0,
-      "breakdown": {
-        "vel": 100,
-        "acc": 99,
-        "health": 68,
-        "fresh": 100,
-        "signal": 70
-      },
-      "stage": "early",
-      "stage_multiplier": 1.2,
-      "confidence": 1.0,
-      "base_score": 89.24,
-      "explanation": "grapple-sniper-arena-trainer-mod-menu 是 Go 开源项目，主打「Grapple Sniper Arena Script — Grapple Sniper Arena Roblox Script & Auto Farm GUI」；处于增长早期，本周涨速 29 star/天，涨速在加快；开发活跃。"
-    }
-  },
-  {
-    "repo": {
-      "owner": "Torres0953",
-      "name": "velocity-roblox-executor",
-      "full_name": "Torres0953/velocity-roblox-executor",
-      "description": "Velocity Executor — Velocity Roblox Script Executor",
-      "stars": 200,
-      "forks": 13,
-      "open_issues": 0,
-      "created_at": "2026-11-27T22:46:56+00:00",
-      "pushed_at": "2026-11-28T04:55:15+00:00",
-      "updated_at": "2026-11-28T06:27:13+00:00",
-      "topics": [
-        "luau",
-        "roblox",
-        "roblox-executor",
-        "velocity",
-        "velocity-executor"
-      ],
-      "language": "Go",
-      "license": "NOASSERTION",
-      "homepage": null,
-      "html_url": "https://github.com/Torres0953/velocity-roblox-executor",
-      "default_branch": "main",
-      "archived": false,
-      "search_score": 1.0,
-      "stars_7d_ago": 0,
-      "star_series": [
-        {
-          "d": "10-30",
-          "s": 0
-        },
-        {
-          "d": "10-31",
-          "s": 0
-        },
-        {
-          "d": "11-01",
-          "s": 0
-        },
-        {
-          "d": "11-02",
-          "s": 0
-        },
-        {
-          "d": "11-03",
-          "s": 0
-        },
-        {
-          "d": "11-04",
-          "s": 0
-        },
-        {
-          "d": "11-05",
-          "s": 0
-        },
-        {
-          "d": "11-06",
-          "s": 0
-        },
-        {
-          "d": "11-07",
-          "s": 0
-        },
-        {
-          "d": "11-08",
-          "s": 0
-        },
-        {
-          "d": "11-09",
-          "s": 0
-        },
-        {
-          "d": "11-10",
-          "s": 0
-        },
-        {
-          "d": "11-11",
-          "s": 0
-        },
-        {
-          "d": "11-12",
-          "s": 0
-        },
-        {
-          "d": "11-13",
-          "s": 0
-        },
-        {
-          "d": "11-14",
-          "s": 0
-        },
-        {
-          "d": "11-15",
-          "s": 0
-        },
-        {
-          "d": "11-16",
-          "s": 0
-        },
-        {
-          "d": "11-17",
-          "s": 0
-        },
-        {
-          "d": "11-18",
-          "s": 0
-        },
-        {
-          "d": "11-19",
-          "s": 0
-        },
-        {
-          "d": "11-20",
-          "s": 0
-        },
-        {
-          "d": "11-21",
-          "s": 0
-        },
-        {
-          "d": "11-22",
-          "s": 0
-        },
-        {
-          "d": "11-23",
-          "s": 0
-        },
-        {
-          "d": "11-24",
-          "s": 0
-        },
-        {
-          "d": "11-25",
-          "s": 0
-        },
-        {
-          "d": "11-26",
-          "s": 0
-        },
-        {
-          "d": "11-27",
-          "s": 0
-        },
-        {
-          "d": "11-28",
-          "s": 200
-        }
-      ]
-    },
-    "score": {
-      "score": 100.0,
-      "breakdown": {
-        "vel": 100,
-        "acc": 99,
-        "health": 75,
-        "fresh": 100,
-        "signal": 70
-      },
-      "stage": "early",
-      "stage_multiplier": 1.2,
-      "confidence": 1.0,
-      "base_score": 91.04,
-      "explanation": "velocity-roblox-executor 是 Go 开源项目，主打「Velocity Executor — Velocity Roblox Script Executor」；处于增长早期，本周涨速 29 star/天，涨速在加快；社区健康（fork/star 比 6.5%，0 个 open issue）、开发活跃。"
-    }
-  },
-  {
-    "repo": {
-      "owner": "Dangs5148",
-      "name": "sandworm-playground-trainer-mod-menu",
-      "full_name": "Dangs5148/sandworm-playground-trainer-mod-menu",
-      "description": "Sandworm Playground Script — Sandworm Playground Roblox Script & Auto Farm GUI",
-      "stars": 200,
-      "forks": 8,
-      "open_issues": 0,
-      "created_at": "2026-11-27T22:08:09+00:00",
-      "pushed_at": "2026-11-28T04:54:53+00:00",
-      "updated_at": "2026-11-28T06:27:07+00:00",
-      "topics": [
-        "roblox",
-        "roblox-script",
-        "sandworm-playground",
-        "sandworm-playground-roblox-script",
-        "sandworm-playground-script"
-      ],
-      "language": "Go",
-      "license": "NOASSERTION",
-      "homepage": null,
-      "html_url": "https://github.com/Dangs5148/sandworm-playground-trainer-mod-menu",
-      "default_branch": "main",
-      "archived": false,
-      "search_score": 1.0,
-      "stars_7d_ago": 0,
-      "star_series": [
-        {
-          "d": "10-30",
-          "s": 0
-        },
-        {
-          "d": "10-31",
-          "s": 0
-        },
-        {
-          "d": "11-01",
-          "s": 0
-        },
-        {
-          "d": "11-02",
-          "s": 0
-        },
-        {
-          "d": "11-03",
-          "s": 0
-        },
-        {
-          "d": "11-04",
-          "s": 0
-        },
-        {
-          "d": "11-05",
-          "s": 0
-        },
-        {
-          "d": "11-06",
-          "s": 0
-        },
-        {
-          "d": "11-07",
-          "s": 0
-        },
-        {
-          "d": "11-08",
-          "s": 0
-        },
-        {
-          "d": "11-09",
-          "s": 0
-        },
-        {
-          "d": "11-10",
-          "s": 0
-        },
-        {
-          "d": "11-11",
-          "s": 0
-        },
-        {
-          "d": "11-12",
-          "s": 0
-        },
-        {
-          "d": "11-13",
-          "s": 0
-        },
-        {
-          "d": "11-14",
-          "s": 0
-        },
-        {
-          "d": "11-15",
-          "s": 0
-        },
-        {
-          "d": "11-16",
-          "s": 0
-        },
-        {
-          "d": "11-17",
-          "s": 0
-        },
-        {
-          "d": "11-18",
-          "s": 0
-        },
-        {
-          "d": "11-19",
-          "s": 0
-        },
-        {
-          "d": "11-20",
-          "s": 0
-        },
-        {
-          "d": "11-21",
-          "s": 0
-        },
-        {
-          "d": "11-22",
-          "s": 0
-        },
-        {
-          "d": "11-23",
-          "s": 0
-        },
-        {
-          "d": "11-24",
-          "s": 0
-        },
-        {
-          "d": "11-25",
-          "s": 0
-        },
-        {
-          "d": "11-26",
-          "s": 0
-        },
-        {
-          "d": "11-27",
-          "s": 0
-        },
-        {
-          "d": "11-28",
-          "s": 200
-        }
-      ]
-    },
-    "score": {
-      "score": 100.0,
-      "breakdown": {
-        "vel": 100,
-        "acc": 99,
-        "health": 68,
-        "fresh": 100,
-        "signal": 70
-      },
-      "stage": "early",
-      "stage_multiplier": 1.2,
-      "confidence": 1.0,
-      "base_score": 89.24,
-      "explanation": "sandworm-playground-trainer-mod-menu 是 Go 开源项目，主打「Sandworm Playground Script — Sandworm Playground Roblox Script & Auto Farm GUI」；处于增长早期，本周涨速 29 star/天，涨速在加快；开发活跃。"
-    }
-  },
-  {
-    "repo": {
-      "owner": "yuxino",
-      "name": "Mimi",
-      "full_name": "yuxino/Mimi",
-      "description": "把电脑或麦克风声音转成实时翻译字幕。Live translated subtitles from computer or microphone audio.",
+      "owner": "mankidev",
+      "name": "antialgorithm",
+      "full_name": "mankidev/antialgorithm",
+      "description": "Agent skill that steers the model away from its first, most average pick in creative work: names, ideas, logo, posters, UI.",
       "stars": 996,
-      "forks": 65,
-      "open_issues": 1,
-      "created_at": "2026-07-22T13:06:57+00:00",
-      "pushed_at": "2026-11-27T11:58:16+00:00",
-      "updated_at": "2026-11-28T13:06:27+00:00",
+      "forks": 62,
+      "open_issues": 0,
+      "created_at": "2026-11-14T09:48:23+00:00",
+      "pushed_at": "2026-11-26T08:55:26+00:00",
+      "updated_at": "2026-11-29T14:18:30+00:00",
       "topics": [
-        "android",
-        "audio-capture",
-        "desktop-app",
-        "linux",
-        "live-captions",
-        "live-translation",
-        "macos",
-        "pipewire",
-        "pulseaudio",
-        "real-time-translation",
-        "realtime-translator",
-        "speech-recognition",
-        "speech-to-text",
-        "subtitle-overlay",
-        "subtitles",
-        "system-audio",
-        "tauri",
-        "ubuntu",
-        "windows"
+        "agent-skills",
+        "claude-code",
+        "claude-code-plugin",
+        "claude-skills",
+        "codex",
+        "creative-writing",
+        "creativity",
+        "design",
+        "llm",
+        "naming",
+        "svg",
+        "ui-design"
       ],
-      "language": "Rust",
+      "language": "Python",
       "license": "MIT",
-      "homepage": "https://mimi.yuxino.cn",
-      "html_url": "https://github.com/yuxino/Mimi",
+      "homepage": null,
+      "html_url": "https://github.com/mankidev/antialgorithm",
       "default_branch": "main",
       "archived": false,
       "search_score": 1.0,
-      "stars_7d_ago": 946,
+      "stars_7d_ago": 766,
       "star_series": [
         {
-          "d": "10-30",
-          "s": 937
-        },
-        {
           "d": "10-31",
-          "s": 937
+          "s": 739
         },
         {
           "d": "11-01",
-          "s": 937
+          "s": 739
         },
         {
           "d": "11-02",
-          "s": 937
+          "s": 739
         },
         {
           "d": "11-03",
-          "s": 937
+          "s": 739
         },
         {
           "d": "11-04",
-          "s": 937
+          "s": 739
         },
         {
           "d": "11-05",
-          "s": 937
+          "s": 739
         },
         {
           "d": "11-06",
-          "s": 937
+          "s": 739
         },
         {
           "d": "11-07",
-          "s": 937
+          "s": 739
         },
         {
           "d": "11-08",
-          "s": 937
+          "s": 739
         },
         {
           "d": "11-09",
-          "s": 937
+          "s": 739
         },
         {
           "d": "11-10",
-          "s": 937
+          "s": 739
         },
         {
           "d": "11-11",
-          "s": 937
+          "s": 739
         },
         {
           "d": "11-12",
-          "s": 937
+          "s": 739
         },
         {
           "d": "11-13",
-          "s": 937
+          "s": 739
         },
         {
           "d": "11-14",
-          "s": 937
+          "s": 739
         },
         {
           "d": "11-15",
-          "s": 937
+          "s": 739
         },
         {
           "d": "11-16",
-          "s": 937
+          "s": 739
         },
         {
           "d": "11-17",
-          "s": 937
+          "s": 739
         },
         {
           "d": "11-18",
-          "s": 937
+          "s": 739
         },
         {
           "d": "11-19",
-          "s": 937
+          "s": 739
         },
         {
           "d": "11-20",
-          "s": 937
+          "s": 739
         },
         {
           "d": "11-21",
-          "s": 937
+          "s": 739
         },
         {
           "d": "11-22",
-          "s": 946
+          "s": 739
         },
         {
           "d": "11-23",
-          "s": 956
+          "s": 766
         },
         {
           "d": "11-24",
-          "s": 958
+          "s": 829
         },
         {
           "d": "11-25",
+          "s": 875
+        },
+        {
+          "d": "11-26",
+          "s": 897
+        },
+        {
+          "d": "11-27",
+          "s": 917
+        },
+        {
+          "d": "11-28",
           "s": 961
         },
         {
-          "d": "11-26",
-          "s": 976
-        },
-        {
-          "d": "11-27",
-          "s": 989
-        },
-        {
-          "d": "11-28",
+          "d": "11-29",
           "s": 996
         }
       ]
     },
     "score": {
-      "score": 91.51,
+      "score": 100.0,
       "breakdown": {
-        "vel": 62,
+        "vel": 98,
         "acc": 99,
-        "health": 81,
-        "fresh": 65,
-        "signal": 85
+        "health": 80,
+        "fresh": 96,
+        "signal": 70
       },
       "stage": "early",
       "stage_multiplier": 1.2,
       "confidence": 1.0,
-      "base_score": 76.26,
-      "explanation": "Mimi 是 Rust 开源项目，主打「把电脑或麦克风声音转成实时翻译字幕。Live translated subtitles from computer or microphone audio.」；处于增长早期，本周涨速 7.1 star/天，涨速在加快；社区健康（fork/star 比 6.5%，1 个 open issue）、项目元数据完整。"
+      "base_score": 90.88,
+      "explanation": "antialgorithm 是 Python 开源项目，主打「Agent skill that steers the model away from its first, most average pick in creative work: names, ideas, logo, posters, UI.」；处于增长早期，本周涨速 33 star/天，涨速在加快；社区健康（fork/star 比 6.2%，0 个 open issue）、开发活跃。"
+    }
+  },
+  {
+    "repo": {
+      "owner": "ZJU-REAL",
+      "name": "Easel",
+      "full_name": "ZJU-REAL/Easel",
+      "description": "An open-source AI agent for social media — discover trends, create content, publish everywhere, and learn what works across Xiaohongshu, Douyin, Zhihu, Bilibili, and more.🎨一个开源的 AI 社交媒体智能体——发现热点趋势、创作内容、一键发布至各大平台，并学习分析哪些内容真正有效，覆盖小红书、抖音、知乎、哔哩哔哩等平台。",
+      "stars": 4999,
+      "forks": 827,
+      "open_issues": 19,
+      "created_at": "2026-08-28T02:22:27+00:00",
+      "pushed_at": "2026-11-29T10:28:30+00:00",
+      "updated_at": "2026-11-29T14:22:52+00:00",
+      "topics": [
+        "agent",
+        "agent-skill",
+        "content-automation",
+        "content-creation",
+        "content-generation",
+        "mcp",
+        "openclaw",
+        "social-media",
+        "social-media-management"
+      ],
+      "language": "Python",
+      "license": "Apache-2.0",
+      "homepage": "https://zju-real.github.io/Easel/",
+      "html_url": "https://github.com/ZJU-REAL/Easel",
+      "default_branch": "main",
+      "archived": false,
+      "search_score": 1.0,
+      "stars_7d_ago": 4864,
+      "star_series": [
+        {
+          "d": "10-31",
+          "s": 4843
+        },
+        {
+          "d": "11-01",
+          "s": 4843
+        },
+        {
+          "d": "11-02",
+          "s": 4843
+        },
+        {
+          "d": "11-03",
+          "s": 4843
+        },
+        {
+          "d": "11-04",
+          "s": 4843
+        },
+        {
+          "d": "11-05",
+          "s": 4843
+        },
+        {
+          "d": "11-06",
+          "s": 4843
+        },
+        {
+          "d": "11-07",
+          "s": 4843
+        },
+        {
+          "d": "11-08",
+          "s": 4843
+        },
+        {
+          "d": "11-09",
+          "s": 4843
+        },
+        {
+          "d": "11-10",
+          "s": 4843
+        },
+        {
+          "d": "11-11",
+          "s": 4843
+        },
+        {
+          "d": "11-12",
+          "s": 4843
+        },
+        {
+          "d": "11-13",
+          "s": 4843
+        },
+        {
+          "d": "11-14",
+          "s": 4843
+        },
+        {
+          "d": "11-15",
+          "s": 4843
+        },
+        {
+          "d": "11-16",
+          "s": 4843
+        },
+        {
+          "d": "11-17",
+          "s": 4843
+        },
+        {
+          "d": "11-18",
+          "s": 4843
+        },
+        {
+          "d": "11-19",
+          "s": 4843
+        },
+        {
+          "d": "11-20",
+          "s": 4843
+        },
+        {
+          "d": "11-21",
+          "s": 4843
+        },
+        {
+          "d": "11-22",
+          "s": 4843
+        },
+        {
+          "d": "11-23",
+          "s": 4864
+        },
+        {
+          "d": "11-24",
+          "s": 4901
+        },
+        {
+          "d": "11-25",
+          "s": 4930
+        },
+        {
+          "d": "11-26",
+          "s": 4950
+        },
+        {
+          "d": "11-27",
+          "s": 4969
+        },
+        {
+          "d": "11-28",
+          "s": 4987
+        },
+        {
+          "d": "11-29",
+          "s": 4999
+        }
+      ]
+    },
+    "score": {
+      "score": 99.47,
+      "breakdown": {
+        "vel": 84,
+        "acc": 99,
+        "health": 99,
+        "fresh": 75,
+        "signal": 100
+      },
+      "stage": "mid_early",
+      "stage_multiplier": 1.1,
+      "confidence": 1.0,
+      "base_score": 90.42,
+      "explanation": "Easel 是 Python 开源项目，主打「An open-source AI agent for social media — discover trends, create content, publish everywhere, and learn what works across Xiaohongshu, Douyin, Zhihu, Bilibili, and more.🎨一个开源的 AI 社交媒体智能体——发现热点趋势、创作内容、一键发布至各大平台，并学习分析哪些内容真正有效，覆盖小红书、抖音、知乎、哔哩哔哩等平台。」；处于中早期增长，本周涨速 19 star/天，涨速在加快；社区健康（fork/star 比 16.5%，19 个 open issue）、项目元数据完整、开发活跃。"
+    }
+  },
+  {
+    "repo": {
+      "owner": "michael-denyer",
+      "name": "pstack-claude",
+      "full_name": "michael-denyer/pstack-claude",
+      "description": "Antigravity, Claude Code, Codex, Copilot, DeepSeek Harness, Gemini, Grok Build, Kimi Code, MiniMax Code, Muse, OMP, OpenCode, Pi, Prime Agent, etc versions of Poteto's pstack. Rigorous agent workflows with Cursor primitives translated for other harnesses.",
+      "stars": 5000,
+      "forks": 470,
+      "open_issues": 18,
+      "created_at": "2026-05-26T13:26:00+00:00",
+      "pushed_at": "2026-11-28T16:44:35+00:00",
+      "updated_at": "2026-11-29T14:29:30+00:00",
+      "topics": [
+        "agent-plugin",
+        "agent-skills",
+        "agentic-ai",
+        "anthropic",
+        "antigravity-skills",
+        "chatgpt",
+        "claude",
+        "claude-code",
+        "claude-code-skills",
+        "claude-plugin",
+        "claude-skills",
+        "code-review",
+        "codex",
+        "codex-cli",
+        "codex-plugin",
+        "codex-skills",
+        "gemini-cli",
+        "muse-plugin",
+        "opencode",
+        "pstack"
+      ],
+      "language": "JavaScript",
+      "license": "MIT",
+      "homepage": null,
+      "html_url": "https://github.com/michael-denyer/pstack-claude",
+      "default_branch": "main",
+      "archived": false,
+      "search_score": 1.0,
+      "stars_7d_ago": 4954,
+      "star_series": [
+        {
+          "d": "10-31",
+          "s": 4954
+        },
+        {
+          "d": "11-01",
+          "s": 4954
+        },
+        {
+          "d": "11-02",
+          "s": 4954
+        },
+        {
+          "d": "11-03",
+          "s": 4954
+        },
+        {
+          "d": "11-04",
+          "s": 4954
+        },
+        {
+          "d": "11-05",
+          "s": 4954
+        },
+        {
+          "d": "11-06",
+          "s": 4954
+        },
+        {
+          "d": "11-07",
+          "s": 4954
+        },
+        {
+          "d": "11-08",
+          "s": 4954
+        },
+        {
+          "d": "11-09",
+          "s": 4954
+        },
+        {
+          "d": "11-10",
+          "s": 4954
+        },
+        {
+          "d": "11-11",
+          "s": 4954
+        },
+        {
+          "d": "11-12",
+          "s": 4954
+        },
+        {
+          "d": "11-13",
+          "s": 4954
+        },
+        {
+          "d": "11-14",
+          "s": 4954
+        },
+        {
+          "d": "11-15",
+          "s": 4954
+        },
+        {
+          "d": "11-16",
+          "s": 4954
+        },
+        {
+          "d": "11-17",
+          "s": 4954
+        },
+        {
+          "d": "11-18",
+          "s": 4954
+        },
+        {
+          "d": "11-19",
+          "s": 4954
+        },
+        {
+          "d": "11-20",
+          "s": 4954
+        },
+        {
+          "d": "11-21",
+          "s": 4954
+        },
+        {
+          "d": "11-22",
+          "s": 4954
+        },
+        {
+          "d": "11-23",
+          "s": 4954
+        },
+        {
+          "d": "11-24",
+          "s": 4954
+        },
+        {
+          "d": "11-25",
+          "s": 4954
+        },
+        {
+          "d": "11-26",
+          "s": 4954
+        },
+        {
+          "d": "11-27",
+          "s": 4958
+        },
+        {
+          "d": "11-28",
+          "s": 4985
+        },
+        {
+          "d": "11-29",
+          "s": 5000
+        }
+      ]
+    },
+    "score": {
+      "score": 79.1,
+      "breakdown": {
+        "vel": 56,
+        "acc": 99,
+        "health": 94,
+        "fresh": 49,
+        "signal": 70
+      },
+      "stage": "mid_early",
+      "stage_multiplier": 1.1,
+      "confidence": 1.0,
+      "base_score": 71.91,
+      "explanation": "pstack-claude 是 JavaScript 开源项目，主打「Antigravity, Claude Code, Codex, Copilot, DeepSeek Harness, Gemini, Grok Build, Kimi Code, MiniMax Code, Muse, OMP, OpenCode, Pi, Prime Agent, etc versions of Poteto's pstack. Rigorous agent workflows with Cursor primitives translated for other harnesses.」；处于中早期增长，本周涨速 6.6 star/天，涨速在加快；社区健康（fork/star 比 9.4%，18 个 open issue）。"
+    }
+  },
+  {
+    "repo": {
+      "owner": "duyunzhoudyz",
+      "name": "dyz-gongwen-skills",
+      "full_name": "duyunzhoudyz/dyz-gongwen-skills",
+      "description": "公文写作 Skills｜面向机关、公立医院、国企、高校、中小学与基层的 22 个 AI 公文套件：只用给定素材防编造，三方同源涉密闸门与实名识别遮蔽，300 篇公文语料校准文风，13 类规则机检（覆盖 41 种文书）与行业专检，GB/T 9704 七种版式 Word、零依赖 HTML 排版与 OFD 体检；支持 Claude Code / Codex / Cursor 等 7 种 Agent、网页提示词、Dify/MaxKB 内网知识库及信创本机零联网工具箱。Chinese official-document AI skills for agents, web LLMs & air-gapped intranets.",
+      "stars": 995,
+      "forks": 48,
+      "open_issues": 0,
+      "created_at": "2026-10-15T19:34:19+00:00",
+      "pushed_at": "2026-11-26T18:09:40+00:00",
+      "updated_at": "2026-11-29T01:27:38+00:00",
+      "topics": [
+        "agent-skills",
+        "ai-writing",
+        "air-gapped",
+        "chinese-official-document",
+        "chinese-writing",
+        "claude-code-skill",
+        "claude-skills",
+        "codex",
+        "cursor",
+        "deepseek",
+        "docx",
+        "gb-t-9704",
+        "gongwen",
+        "government",
+        "llm-prompts",
+        "office-automation",
+        "official-document",
+        "offline",
+        "skills",
+        "xinchuang"
+      ],
+      "language": "Python",
+      "license": "NOASSERTION",
+      "homepage": "https://duyunzhoudyz.github.io/dyz-gongwen-skills/",
+      "html_url": "https://github.com/duyunzhoudyz/dyz-gongwen-skills",
+      "default_branch": "main",
+      "archived": false,
+      "search_score": 1.0,
+      "stars_7d_ago": 962,
+      "star_series": [
+        {
+          "d": "10-31",
+          "s": 722
+        },
+        {
+          "d": "11-01",
+          "s": 722
+        },
+        {
+          "d": "11-02",
+          "s": 722
+        },
+        {
+          "d": "11-03",
+          "s": 722
+        },
+        {
+          "d": "11-04",
+          "s": 722
+        },
+        {
+          "d": "11-05",
+          "s": 722
+        },
+        {
+          "d": "11-06",
+          "s": 722
+        },
+        {
+          "d": "11-07",
+          "s": 722
+        },
+        {
+          "d": "11-08",
+          "s": 722
+        },
+        {
+          "d": "11-09",
+          "s": 722
+        },
+        {
+          "d": "11-10",
+          "s": 722
+        },
+        {
+          "d": "11-11",
+          "s": 722
+        },
+        {
+          "d": "11-12",
+          "s": 739
+        },
+        {
+          "d": "11-13",
+          "s": 775
+        },
+        {
+          "d": "11-14",
+          "s": 808
+        },
+        {
+          "d": "11-15",
+          "s": 847
+        },
+        {
+          "d": "11-16",
+          "s": 882
+        },
+        {
+          "d": "11-17",
+          "s": 903
+        },
+        {
+          "d": "11-18",
+          "s": 914
+        },
+        {
+          "d": "11-19",
+          "s": 925
+        },
+        {
+          "d": "11-20",
+          "s": 937
+        },
+        {
+          "d": "11-21",
+          "s": 943
+        },
+        {
+          "d": "11-22",
+          "s": 948
+        },
+        {
+          "d": "11-23",
+          "s": 962
+        },
+        {
+          "d": "11-24",
+          "s": 970
+        },
+        {
+          "d": "11-25",
+          "s": 977
+        },
+        {
+          "d": "11-26",
+          "s": 984
+        },
+        {
+          "d": "11-27",
+          "s": 988
+        },
+        {
+          "d": "11-28",
+          "s": 993
+        },
+        {
+          "d": "11-29",
+          "s": 995
+        }
+      ]
+    },
+    "score": {
+      "score": 69.14,
+      "breakdown": {
+        "vel": 48,
+        "acc": 36,
+        "health": 75,
+        "fresh": 88,
+        "signal": 100
+      },
+      "stage": "early",
+      "stage_multiplier": 1.2,
+      "confidence": 1.0,
+      "base_score": 57.62,
+      "explanation": "dyz-gongwen-skills 是 Python 开源项目，主打「公文写作 Skills｜面向机关、公立医院、国企、高校、中小学与基层的 22 个 AI 公文套件：只用给定素材防编造，三方同源涉密闸门与实名识别遮蔽，300 篇公文语料校准文风，13 类规则机检（覆盖 41 种文书）与行业专检，GB/T 9704 七种版式 Word、零依赖 HTML 排版与 OFD 体检；支持 Claude Code / Codex / Cursor 等 7 种 Agent、网页提示词、Dify/MaxKB 内网知识库及信创本机零联网工具箱。Chinese official-document AI skills for agents, web LLMs & air-gapped intranets.」；处于增长早期，本周涨速 4.7 star/天；社区健康（fork/star 比 4.8%，0 个 open issue）、项目元数据完整、开发活跃。"
     }
   },
   {
@@ -684,11 +711,11 @@
       "full_name": "liyangpengs/qq-farm-bot",
       "description": null,
       "stars": 200,
-      "forks": 80,
+      "forks": 81,
       "open_issues": 0,
       "created_at": "2026-05-09T09:36:59+00:00",
       "pushed_at": "2026-11-25T11:41:56+00:00",
-      "updated_at": "2026-11-28T10:21:33+00:00",
+      "updated_at": "2026-11-29T06:14:18+00:00",
       "topics": [],
       "language": "TypeScript",
       "license": null,
@@ -697,144 +724,144 @@
       "default_branch": "master",
       "archived": true,
       "search_score": 1.0,
-      "stars_7d_ago": 179,
+      "stars_7d_ago": 184,
       "star_series": [
         {
-          "d": "10-30",
-          "s": 177
-        },
-        {
           "d": "10-31",
-          "s": 177
+          "s": 176
         },
         {
           "d": "11-01",
-          "s": 177
+          "s": 176
         },
         {
           "d": "11-02",
-          "s": 177
+          "s": 176
         },
         {
           "d": "11-03",
-          "s": 177
+          "s": 176
         },
         {
           "d": "11-04",
-          "s": 177
+          "s": 176
         },
         {
           "d": "11-05",
-          "s": 177
+          "s": 176
         },
         {
           "d": "11-06",
-          "s": 177
+          "s": 176
         },
         {
           "d": "11-07",
-          "s": 177
+          "s": 176
         },
         {
           "d": "11-08",
-          "s": 177
+          "s": 176
         },
         {
           "d": "11-09",
-          "s": 177
+          "s": 176
         },
         {
           "d": "11-10",
-          "s": 177
+          "s": 176
         },
         {
           "d": "11-11",
-          "s": 177
+          "s": 176
         },
         {
           "d": "11-12",
-          "s": 177
+          "s": 176
         },
         {
           "d": "11-13",
-          "s": 177
+          "s": 176
         },
         {
           "d": "11-14",
-          "s": 177
+          "s": 176
         },
         {
           "d": "11-15",
-          "s": 177
+          "s": 176
         },
         {
           "d": "11-16",
-          "s": 177
+          "s": 176
         },
         {
           "d": "11-17",
-          "s": 177
+          "s": 176
         },
         {
           "d": "11-18",
-          "s": 177
+          "s": 176
         },
         {
           "d": "11-19",
-          "s": 177
+          "s": 176
         },
         {
           "d": "11-20",
-          "s": 177
+          "s": 176
         },
         {
           "d": "11-21",
-          "s": 177
+          "s": 176
         },
         {
           "d": "11-22",
-          "s": 179
+          "s": 178
         },
         {
           "d": "11-23",
-          "s": 185
+          "s": 184
         },
         {
           "d": "11-24",
-          "s": 187
+          "s": 186
         },
         {
           "d": "11-25",
-          "s": 197
+          "s": 196
         },
         {
           "d": "11-26",
-          "s": 200
+          "s": 199
         },
         {
           "d": "11-27",
-          "s": 200
+          "s": 199
         },
         {
           "d": "11-28",
+          "s": 199
+        },
+        {
+          "d": "11-29",
           "s": 200
         }
       ]
     },
     "score": {
-      "score": 67.28,
+      "score": 59.13,
       "breakdown": {
-        "vel": 41,
-        "acc": 94,
-        "health": 93,
+        "vel": 33,
+        "acc": 73,
+        "health": 92,
         "fresh": 44,
         "signal": 20
       },
       "stage": "early",
       "stage_multiplier": 1.2,
       "confidence": 1.0,
-      "base_score": 56.07,
-      "explanation": "qq-farm-bot 是 TypeScript 方向的开源项目；处于增长早期，本周涨速 3.0 star/天，涨速在加快；社区健康（fork/star 比 40.0%，0 个 open issue）。"
+      "base_score": 49.27,
+      "explanation": "qq-farm-bot 是 TypeScript 方向的开源项目；处于增长早期，涨速在加快；社区健康（fork/star 比 40.5%，0 个 open issue）。"
     }
   }
 ]
