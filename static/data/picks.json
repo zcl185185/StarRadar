@@ -1,867 +1,850 @@
 [
   {
     "repo": {
-      "owner": "mankidev",
-      "name": "antialgorithm",
-      "full_name": "mankidev/antialgorithm",
-      "description": "Agent skill that steers the model away from its first, most average pick in creative work: names, ideas, logo, posters, UI.",
-      "stars": 996,
-      "forks": 62,
-      "open_issues": 0,
-      "created_at": "2026-11-14T09:48:23+00:00",
-      "pushed_at": "2026-11-26T08:55:26+00:00",
-      "updated_at": "2026-11-29T14:18:30+00:00",
-      "topics": [
-        "agent-skills",
-        "claude-code",
-        "claude-code-plugin",
-        "claude-skills",
-        "codex",
-        "creative-writing",
-        "creativity",
-        "design",
-        "llm",
-        "naming",
-        "svg",
-        "ui-design"
-      ],
-      "language": "Python",
-      "license": "MIT",
-      "homepage": null,
-      "html_url": "https://github.com/mankidev/antialgorithm",
-      "default_branch": "main",
+      "owner": "herdrdev",
+      "name": "herdr-core",
+      "full_name": "herdrdev/herdr-core",
+      "description": "herdr-core: terminals for coding agents",
+      "stars": 998,
+      "forks": 292,
+      "open_issues": 291,
+      "created_at": "2026-10-16T20:36:32+00:00",
+      "pushed_at": "2026-11-29T17:54:30+00:00",
+      "updated_at": "2026-11-30T16:52:22+00:00",
+      "topics": [],
+      "language": "Rust",
+      "license": "Apache-2.0",
+      "homepage": "https://herdr.dev/core",
+      "html_url": "https://github.com/herdrdev/herdr-core",
+      "default_branch": "master",
       "archived": false,
       "search_score": 1.0,
-      "stars_7d_ago": 766,
+      "stars_7d_ago": 901,
       "star_series": [
         {
-          "d": "10-31",
-          "s": 739
-        },
-        {
           "d": "11-01",
-          "s": 739
+          "s": 901
         },
         {
           "d": "11-02",
-          "s": 739
+          "s": 901
         },
         {
           "d": "11-03",
-          "s": 739
+          "s": 901
         },
         {
           "d": "11-04",
-          "s": 739
+          "s": 901
         },
         {
           "d": "11-05",
-          "s": 739
+          "s": 901
         },
         {
           "d": "11-06",
-          "s": 739
+          "s": 901
         },
         {
           "d": "11-07",
-          "s": 739
+          "s": 901
         },
         {
           "d": "11-08",
-          "s": 739
+          "s": 901
         },
         {
           "d": "11-09",
-          "s": 739
+          "s": 901
         },
         {
           "d": "11-10",
-          "s": 739
+          "s": 901
         },
         {
           "d": "11-11",
-          "s": 739
+          "s": 901
         },
         {
           "d": "11-12",
-          "s": 739
+          "s": 901
         },
         {
           "d": "11-13",
-          "s": 739
+          "s": 901
         },
         {
           "d": "11-14",
-          "s": 739
+          "s": 901
         },
         {
           "d": "11-15",
-          "s": 739
+          "s": 901
         },
         {
           "d": "11-16",
-          "s": 739
+          "s": 901
         },
         {
           "d": "11-17",
-          "s": 739
+          "s": 901
         },
         {
           "d": "11-18",
-          "s": 739
+          "s": 901
         },
         {
           "d": "11-19",
-          "s": 739
+          "s": 901
         },
         {
           "d": "11-20",
-          "s": 739
+          "s": 901
         },
         {
           "d": "11-21",
-          "s": 739
+          "s": 901
         },
         {
           "d": "11-22",
-          "s": 739
+          "s": 901
         },
         {
           "d": "11-23",
-          "s": 766
+          "s": 901
         },
         {
           "d": "11-24",
-          "s": 829
+          "s": 901
         },
         {
           "d": "11-25",
-          "s": 875
+          "s": 918
         },
         {
           "d": "11-26",
-          "s": 897
+          "s": 929
         },
         {
           "d": "11-27",
-          "s": 917
+          "s": 952
         },
         {
           "d": "11-28",
-          "s": 961
+          "s": 969
         },
         {
           "d": "11-29",
-          "s": 996
+          "s": 985
+        },
+        {
+          "d": "11-30",
+          "s": 998
         }
       ]
     },
     "score": {
       "score": 100.0,
       "breakdown": {
-        "vel": 98,
+        "vel": 80,
         "acc": 99,
-        "health": 80,
-        "fresh": 96,
-        "signal": 70
+        "health": 70,
+        "fresh": 88,
+        "signal": 85
       },
       "stage": "early",
       "stage_multiplier": 1.2,
       "confidence": 1.0,
-      "base_score": 90.88,
-      "explanation": "antialgorithm 是 Python 开源项目，主打「Agent skill that steers the model away from its first, most average pick in creative work: names, ideas, logo, posters, UI.」；处于增长早期，本周涨速 33 star/天，涨速在加快；社区健康（fork/star 比 6.2%，0 个 open issue）、开发活跃。"
+      "base_score": 83.81,
+      "explanation": "herdr-core 是 Rust 开源项目，主打「herdr-core: terminals for coding agents」；处于增长早期，本周涨速 14 star/天，涨速在加快；项目元数据完整、开发活跃。"
     }
   },
   {
     "repo": {
-      "owner": "ZJU-REAL",
-      "name": "Easel",
-      "full_name": "ZJU-REAL/Easel",
-      "description": "An open-source AI agent for social media — discover trends, create content, publish everywhere, and learn what works across Xiaohongshu, Douyin, Zhihu, Bilibili, and more.🎨一个开源的 AI 社交媒体智能体——发现热点趋势、创作内容、一键发布至各大平台，并学习分析哪些内容真正有效，覆盖小红书、抖音、知乎、哔哩哔哩等平台。",
-      "stars": 4999,
-      "forks": 827,
-      "open_issues": 19,
-      "created_at": "2026-08-28T02:22:27+00:00",
-      "pushed_at": "2026-11-29T10:28:30+00:00",
-      "updated_at": "2026-11-29T14:22:52+00:00",
+      "owner": "nanocodexyz",
+      "name": "nanocode",
+      "full_name": "nanocodexyz/nanocode",
+      "description": "SDK for Frontier Embedded Agents.",
+      "stars": 1000,
+      "forks": 120,
+      "open_issues": 2,
+      "created_at": "2026-07-15T22:46:14+00:00",
+      "pushed_at": "2026-11-30T17:24:50+00:00",
+      "updated_at": "2026-11-30T17:20:00+00:00",
       "topics": [
-        "agent",
-        "agent-skill",
-        "content-automation",
-        "content-creation",
-        "content-generation",
-        "mcp",
-        "openclaw",
-        "social-media",
-        "social-media-management"
-      ],
-      "language": "Python",
-      "license": "Apache-2.0",
-      "homepage": "https://zju-real.github.io/Easel/",
-      "html_url": "https://github.com/ZJU-REAL/Easel",
-      "default_branch": "main",
-      "archived": false,
-      "search_score": 1.0,
-      "stars_7d_ago": 4864,
-      "star_series": [
-        {
-          "d": "10-31",
-          "s": 4843
-        },
-        {
-          "d": "11-01",
-          "s": 4843
-        },
-        {
-          "d": "11-02",
-          "s": 4843
-        },
-        {
-          "d": "11-03",
-          "s": 4843
-        },
-        {
-          "d": "11-04",
-          "s": 4843
-        },
-        {
-          "d": "11-05",
-          "s": 4843
-        },
-        {
-          "d": "11-06",
-          "s": 4843
-        },
-        {
-          "d": "11-07",
-          "s": 4843
-        },
-        {
-          "d": "11-08",
-          "s": 4843
-        },
-        {
-          "d": "11-09",
-          "s": 4843
-        },
-        {
-          "d": "11-10",
-          "s": 4843
-        },
-        {
-          "d": "11-11",
-          "s": 4843
-        },
-        {
-          "d": "11-12",
-          "s": 4843
-        },
-        {
-          "d": "11-13",
-          "s": 4843
-        },
-        {
-          "d": "11-14",
-          "s": 4843
-        },
-        {
-          "d": "11-15",
-          "s": 4843
-        },
-        {
-          "d": "11-16",
-          "s": 4843
-        },
-        {
-          "d": "11-17",
-          "s": 4843
-        },
-        {
-          "d": "11-18",
-          "s": 4843
-        },
-        {
-          "d": "11-19",
-          "s": 4843
-        },
-        {
-          "d": "11-20",
-          "s": 4843
-        },
-        {
-          "d": "11-21",
-          "s": 4843
-        },
-        {
-          "d": "11-22",
-          "s": 4843
-        },
-        {
-          "d": "11-23",
-          "s": 4864
-        },
-        {
-          "d": "11-24",
-          "s": 4901
-        },
-        {
-          "d": "11-25",
-          "s": 4930
-        },
-        {
-          "d": "11-26",
-          "s": 4950
-        },
-        {
-          "d": "11-27",
-          "s": 4969
-        },
-        {
-          "d": "11-28",
-          "s": 4987
-        },
-        {
-          "d": "11-29",
-          "s": 4999
-        }
-      ]
-    },
-    "score": {
-      "score": 99.47,
-      "breakdown": {
-        "vel": 84,
-        "acc": 99,
-        "health": 99,
-        "fresh": 75,
-        "signal": 100
-      },
-      "stage": "mid_early",
-      "stage_multiplier": 1.1,
-      "confidence": 1.0,
-      "base_score": 90.42,
-      "explanation": "Easel 是 Python 开源项目，主打「An open-source AI agent for social media — discover trends, create content, publish everywhere, and learn what works across Xiaohongshu, Douyin, Zhihu, Bilibili, and more.🎨一个开源的 AI 社交媒体智能体——发现热点趋势、创作内容、一键发布至各大平台，并学习分析哪些内容真正有效，覆盖小红书、抖音、知乎、哔哩哔哩等平台。」；处于中早期增长，本周涨速 19 star/天，涨速在加快；社区健康（fork/star 比 16.5%，19 个 open issue）、项目元数据完整、开发活跃。"
-    }
-  },
-  {
-    "repo": {
-      "owner": "michael-denyer",
-      "name": "pstack-claude",
-      "full_name": "michael-denyer/pstack-claude",
-      "description": "Antigravity, Claude Code, Codex, Copilot, DeepSeek Harness, Gemini, Grok Build, Kimi Code, MiniMax Code, Muse, OMP, OpenCode, Pi, Prime Agent, etc versions of Poteto's pstack. Rigorous agent workflows with Cursor primitives translated for other harnesses.",
-      "stars": 5000,
-      "forks": 470,
-      "open_issues": 18,
-      "created_at": "2026-05-26T13:26:00+00:00",
-      "pushed_at": "2026-11-28T16:44:35+00:00",
-      "updated_at": "2026-11-29T14:29:30+00:00",
-      "topics": [
-        "agent-plugin",
-        "agent-skills",
-        "agentic-ai",
+        "agent-sdk",
+        "ai",
+        "ai-agent",
+        "ai-agents",
         "anthropic",
-        "antigravity-skills",
         "chatgpt",
         "claude",
         "claude-code",
-        "claude-code-skills",
-        "claude-plugin",
-        "claude-skills",
-        "code-review",
+        "code-mode",
         "codex",
-        "codex-cli",
-        "codex-plugin",
-        "codex-skills",
-        "gemini-cli",
-        "muse-plugin",
-        "opencode",
-        "pstack"
+        "durable-agents",
+        "hermes",
+        "hermes-agent",
+        "llm",
+        "mcp",
+        "openai",
+        "rust",
+        "sdk"
       ],
-      "language": "JavaScript",
-      "license": "MIT",
-      "homepage": null,
-      "html_url": "https://github.com/michael-denyer/pstack-claude",
-      "default_branch": "main",
+      "language": "Rust",
+      "license": "Apache-2.0",
+      "homepage": "https://nanocode.xyz",
+      "html_url": "https://github.com/nanocodexyz/nanocode",
+      "default_branch": "master",
       "archived": false,
       "search_score": 1.0,
-      "stars_7d_ago": 4954,
+      "stars_7d_ago": 906,
       "star_series": [
         {
-          "d": "10-31",
-          "s": 4954
-        },
-        {
           "d": "11-01",
-          "s": 4954
+          "s": 906
         },
         {
           "d": "11-02",
-          "s": 4954
+          "s": 906
         },
         {
           "d": "11-03",
-          "s": 4954
+          "s": 906
         },
         {
           "d": "11-04",
-          "s": 4954
+          "s": 906
         },
         {
           "d": "11-05",
-          "s": 4954
+          "s": 906
         },
         {
           "d": "11-06",
-          "s": 4954
+          "s": 906
         },
         {
           "d": "11-07",
-          "s": 4954
+          "s": 906
         },
         {
           "d": "11-08",
-          "s": 4954
+          "s": 906
         },
         {
           "d": "11-09",
-          "s": 4954
+          "s": 906
         },
         {
           "d": "11-10",
-          "s": 4954
+          "s": 906
         },
         {
           "d": "11-11",
-          "s": 4954
+          "s": 906
         },
         {
           "d": "11-12",
-          "s": 4954
+          "s": 906
         },
         {
           "d": "11-13",
-          "s": 4954
+          "s": 906
         },
         {
           "d": "11-14",
-          "s": 4954
+          "s": 906
         },
         {
           "d": "11-15",
-          "s": 4954
+          "s": 906
         },
         {
           "d": "11-16",
-          "s": 4954
+          "s": 906
         },
         {
           "d": "11-17",
-          "s": 4954
+          "s": 906
         },
         {
           "d": "11-18",
-          "s": 4954
+          "s": 906
         },
         {
           "d": "11-19",
-          "s": 4954
+          "s": 906
         },
         {
           "d": "11-20",
-          "s": 4954
+          "s": 906
         },
         {
           "d": "11-21",
-          "s": 4954
+          "s": 906
         },
         {
           "d": "11-22",
-          "s": 4954
+          "s": 906
         },
         {
           "d": "11-23",
-          "s": 4954
+          "s": 906
         },
         {
           "d": "11-24",
-          "s": 4954
+          "s": 906
         },
         {
           "d": "11-25",
-          "s": 4954
+          "s": 906
         },
         {
           "d": "11-26",
-          "s": 4954
+          "s": 906
         },
         {
           "d": "11-27",
-          "s": 4958
+          "s": 906
         },
         {
           "d": "11-28",
-          "s": 4985
+          "s": 906
         },
         {
           "d": "11-29",
-          "s": 5000
+          "s": 914
+        },
+        {
+          "d": "11-30",
+          "s": 1000
         }
       ]
     },
     "score": {
-      "score": 79.1,
+      "score": 93.73,
       "breakdown": {
-        "vel": 56,
+        "vel": 79,
         "acc": 99,
-        "health": 94,
-        "fresh": 49,
-        "signal": 70
+        "health": 100,
+        "fresh": 62,
+        "signal": 85
       },
       "stage": "mid_early",
       "stage_multiplier": 1.1,
       "confidence": 1.0,
-      "base_score": 71.91,
-      "explanation": "pstack-claude 是 JavaScript 开源项目，主打「Antigravity, Claude Code, Codex, Copilot, DeepSeek Harness, Gemini, Grok Build, Kimi Code, MiniMax Code, Muse, OMP, OpenCode, Pi, Prime Agent, etc versions of Poteto's pstack. Rigorous agent workflows with Cursor primitives translated for other harnesses.」；处于中早期增长，本周涨速 6.6 star/天，涨速在加快；社区健康（fork/star 比 9.4%，18 个 open issue）。"
+      "base_score": 85.2,
+      "explanation": "nanocode 是 Rust 开源项目，主打「SDK for Frontier Embedded Agents.」；处于中早期增长，本周涨速 13 star/天，涨速在加快；社区健康（fork/star 比 12.0%，2 个 open issue）、项目元数据完整。"
     }
   },
   {
     "repo": {
-      "owner": "duyunzhoudyz",
-      "name": "dyz-gongwen-skills",
-      "full_name": "duyunzhoudyz/dyz-gongwen-skills",
-      "description": "公文写作 Skills｜面向机关、公立医院、国企、高校、中小学与基层的 22 个 AI 公文套件：只用给定素材防编造，三方同源涉密闸门与实名识别遮蔽，300 篇公文语料校准文风，13 类规则机检（覆盖 41 种文书）与行业专检，GB/T 9704 七种版式 Word、零依赖 HTML 排版与 OFD 体检；支持 Claude Code / Codex / Cursor 等 7 种 Agent、网页提示词、Dify/MaxKB 内网知识库及信创本机零联网工具箱。Chinese official-document AI skills for agents, web LLMs & air-gapped intranets.",
+      "owner": "mode-io",
+      "name": "vllm-jev",
+      "full_name": "mode-io/vllm-jev",
+      "description": "Native vLLM serving for Jev decision models",
       "stars": 995,
-      "forks": 48,
-      "open_issues": 0,
-      "created_at": "2026-10-15T19:34:19+00:00",
-      "pushed_at": "2026-11-26T18:09:40+00:00",
-      "updated_at": "2026-11-29T01:27:38+00:00",
-      "topics": [
-        "agent-skills",
-        "ai-writing",
-        "air-gapped",
-        "chinese-official-document",
-        "chinese-writing",
-        "claude-code-skill",
-        "claude-skills",
-        "codex",
-        "cursor",
-        "deepseek",
-        "docx",
-        "gb-t-9704",
-        "gongwen",
-        "government",
-        "llm-prompts",
-        "office-automation",
-        "official-document",
-        "offline",
-        "skills",
-        "xinchuang"
-      ],
+      "forks": 28,
+      "open_issues": 1,
+      "created_at": "2026-09-24T16:11:48+00:00",
+      "pushed_at": "2026-11-24T11:09:19+00:00",
+      "updated_at": "2026-11-30T13:05:31+00:00",
+      "topics": [],
       "language": "Python",
-      "license": "NOASSERTION",
-      "homepage": "https://duyunzhoudyz.github.io/dyz-gongwen-skills/",
-      "html_url": "https://github.com/duyunzhoudyz/dyz-gongwen-skills",
+      "license": "Apache-2.0",
+      "homepage": null,
+      "html_url": "https://github.com/mode-io/vllm-jev",
       "default_branch": "main",
       "archived": false,
       "search_score": 1.0,
-      "stars_7d_ago": 962,
+      "stars_7d_ago": 956,
       "star_series": [
         {
-          "d": "10-31",
-          "s": 722
-        },
-        {
           "d": "11-01",
-          "s": 722
+          "s": 907
         },
         {
           "d": "11-02",
-          "s": 722
+          "s": 920
         },
         {
           "d": "11-03",
-          "s": 722
-        },
-        {
-          "d": "11-04",
-          "s": 722
-        },
-        {
-          "d": "11-05",
-          "s": 722
-        },
-        {
-          "d": "11-06",
-          "s": 722
-        },
-        {
-          "d": "11-07",
-          "s": 722
-        },
-        {
-          "d": "11-08",
-          "s": 722
-        },
-        {
-          "d": "11-09",
-          "s": 722
-        },
-        {
-          "d": "11-10",
-          "s": 722
-        },
-        {
-          "d": "11-11",
-          "s": 722
-        },
-        {
-          "d": "11-12",
-          "s": 739
-        },
-        {
-          "d": "11-13",
-          "s": 775
-        },
-        {
-          "d": "11-14",
-          "s": 808
-        },
-        {
-          "d": "11-15",
-          "s": 847
-        },
-        {
-          "d": "11-16",
-          "s": 882
-        },
-        {
-          "d": "11-17",
-          "s": 903
-        },
-        {
-          "d": "11-18",
-          "s": 914
-        },
-        {
-          "d": "11-19",
-          "s": 925
-        },
-        {
-          "d": "11-20",
           "s": 937
         },
         {
-          "d": "11-21",
+          "d": "11-04",
+          "s": 940
+        },
+        {
+          "d": "11-05",
           "s": 943
         },
         {
+          "d": "11-06",
+          "s": 943
+        },
+        {
+          "d": "11-07",
+          "s": 944
+        },
+        {
+          "d": "11-08",
+          "s": 945
+        },
+        {
+          "d": "11-09",
+          "s": 947
+        },
+        {
+          "d": "11-10",
+          "s": 951
+        },
+        {
+          "d": "11-11",
+          "s": 951
+        },
+        {
+          "d": "11-12",
+          "s": 951
+        },
+        {
+          "d": "11-13",
+          "s": 951
+        },
+        {
+          "d": "11-14",
+          "s": 951
+        },
+        {
+          "d": "11-15",
+          "s": 951
+        },
+        {
+          "d": "11-16",
+          "s": 951
+        },
+        {
+          "d": "11-17",
+          "s": 952
+        },
+        {
+          "d": "11-18",
+          "s": 953
+        },
+        {
+          "d": "11-19",
+          "s": 953
+        },
+        {
+          "d": "11-20",
+          "s": 954
+        },
+        {
+          "d": "11-21",
+          "s": 954
+        },
+        {
           "d": "11-22",
-          "s": 948
+          "s": 954
         },
         {
           "d": "11-23",
-          "s": 962
+          "s": 954
         },
         {
           "d": "11-24",
-          "s": 970
+          "s": 956
         },
         {
           "d": "11-25",
-          "s": 977
+          "s": 959
         },
         {
           "d": "11-26",
-          "s": 984
+          "s": 970
         },
         {
           "d": "11-27",
-          "s": 988
+          "s": 974
         },
         {
           "d": "11-28",
-          "s": 993
+          "s": 983
         },
         {
           "d": "11-29",
+          "s": 987
+        },
+        {
+          "d": "11-30",
           "s": 995
         }
       ]
     },
     "score": {
-      "score": 69.14,
+      "score": 84.95,
       "breakdown": {
-        "vel": 48,
-        "acc": 36,
-        "health": 75,
-        "fresh": 88,
-        "signal": 100
+        "vel": 56,
+        "acc": 99,
+        "health": 68,
+        "fresh": 82,
+        "signal": 55
       },
       "stage": "early",
       "stage_multiplier": 1.2,
       "confidence": 1.0,
-      "base_score": 57.62,
-      "explanation": "dyz-gongwen-skills 是 Python 开源项目，主打「公文写作 Skills｜面向机关、公立医院、国企、高校、中小学与基层的 22 个 AI 公文套件：只用给定素材防编造，三方同源涉密闸门与实名识别遮蔽，300 篇公文语料校准文风，13 类规则机检（覆盖 41 种文书）与行业专检，GB/T 9704 七种版式 Word、零依赖 HTML 排版与 OFD 体检；支持 Claude Code / Codex / Cursor 等 7 种 Agent、网页提示词、Dify/MaxKB 内网知识库及信创本机零联网工具箱。Chinese official-document AI skills for agents, web LLMs & air-gapped intranets.」；处于增长早期，本周涨速 4.7 star/天；社区健康（fork/star 比 4.8%，0 个 open issue）、项目元数据完整、开发活跃。"
+      "base_score": 70.79,
+      "explanation": "vllm-jev 是 Python 开源项目，主打「Native vLLM serving for Jev decision models」；处于增长早期，本周涨速 5.6 star/天，涨速在加快；开发活跃。"
     }
   },
   {
     "repo": {
-      "owner": "liyangpengs",
-      "name": "qq-farm-bot",
-      "full_name": "liyangpengs/qq-farm-bot",
-      "description": null,
-      "stars": 200,
-      "forks": 81,
-      "open_issues": 0,
-      "created_at": "2026-05-09T09:36:59+00:00",
-      "pushed_at": "2026-11-25T11:41:56+00:00",
-      "updated_at": "2026-11-29T06:14:18+00:00",
-      "topics": [],
-      "language": "TypeScript",
-      "license": null,
-      "homepage": null,
-      "html_url": "https://github.com/liyangpengs/qq-farm-bot",
-      "default_branch": "master",
-      "archived": true,
+      "owner": "Tejas-TA",
+      "name": "predikit",
+      "full_name": "Tejas-TA/predikit",
+      "description": "The missing bridge between your ML models and your AI agents.",
+      "stars": 994,
+      "forks": 130,
+      "open_issues": 13,
+      "created_at": "2026-05-25T20:26:22+00:00",
+      "pushed_at": "2026-11-26T16:34:39+00:00",
+      "updated_at": "2026-11-30T16:56:39+00:00",
+      "topics": [
+        "agents",
+        "langchain",
+        "llm",
+        "machine-learning",
+        "model-serving",
+        "openai",
+        "pydantic",
+        "python",
+        "sklearn",
+        "snowflake",
+        "xgboost"
+      ],
+      "language": "Python",
+      "license": "MIT",
+      "homepage": "https://pypi.org/project/predikit/",
+      "html_url": "https://github.com/Tejas-TA/predikit",
+      "default_branch": "main",
+      "archived": false,
       "search_score": 1.0,
-      "stars_7d_ago": 184,
+      "stars_7d_ago": 887,
       "star_series": [
         {
-          "d": "10-31",
-          "s": 176
-        },
-        {
           "d": "11-01",
-          "s": 176
+          "s": 700
         },
         {
           "d": "11-02",
-          "s": 176
+          "s": 700
         },
         {
           "d": "11-03",
-          "s": 176
+          "s": 700
         },
         {
           "d": "11-04",
-          "s": 176
+          "s": 700
         },
         {
           "d": "11-05",
-          "s": 176
+          "s": 700
         },
         {
           "d": "11-06",
-          "s": 176
+          "s": 700
         },
         {
           "d": "11-07",
-          "s": 176
+          "s": 700
         },
         {
           "d": "11-08",
-          "s": 176
+          "s": 700
         },
         {
           "d": "11-09",
-          "s": 176
+          "s": 700
         },
         {
           "d": "11-10",
-          "s": 176
+          "s": 700
         },
         {
           "d": "11-11",
-          "s": 176
+          "s": 700
         },
         {
           "d": "11-12",
-          "s": 176
+          "s": 700
         },
         {
           "d": "11-13",
-          "s": 176
+          "s": 700
         },
         {
           "d": "11-14",
-          "s": 176
+          "s": 700
         },
         {
           "d": "11-15",
-          "s": 176
+          "s": 700
         },
         {
           "d": "11-16",
-          "s": 176
+          "s": 700
         },
         {
           "d": "11-17",
-          "s": 176
+          "s": 706
         },
         {
           "d": "11-18",
-          "s": 176
+          "s": 735
         },
         {
           "d": "11-19",
-          "s": 176
+          "s": 763
         },
         {
           "d": "11-20",
-          "s": 176
+          "s": 779
         },
         {
           "d": "11-21",
-          "s": 176
+          "s": 834
         },
         {
           "d": "11-22",
-          "s": 178
+          "s": 855
         },
         {
           "d": "11-23",
-          "s": 184
+          "s": 866
         },
         {
           "d": "11-24",
-          "s": 186
+          "s": 887
         },
         {
           "d": "11-25",
-          "s": 196
+          "s": 916
         },
         {
           "d": "11-26",
-          "s": 199
+          "s": 939
         },
         {
           "d": "11-27",
-          "s": 199
+          "s": 951
         },
         {
           "d": "11-28",
-          "s": 199
+          "s": 963
         },
         {
           "d": "11-29",
-          "s": 200
+          "s": 980
+        },
+        {
+          "d": "11-30",
+          "s": 994
         }
       ]
     },
     "score": {
-      "score": 59.13,
+      "score": 79.15,
       "breakdown": {
-        "vel": 33,
-        "acc": 73,
-        "health": 92,
-        "fresh": 44,
-        "signal": 20
+        "vel": 82,
+        "acc": 40,
+        "health": 98,
+        "fresh": 48,
+        "signal": 85
       },
       "stage": "early",
       "stage_multiplier": 1.2,
       "confidence": 1.0,
-      "base_score": 49.27,
-      "explanation": "qq-farm-bot 是 TypeScript 方向的开源项目；处于增长早期，涨速在加快；社区健康（fork/star 比 40.5%，0 个 open issue）。"
+      "base_score": 65.96,
+      "explanation": "predikit 是 Python 开源项目，主打「The missing bridge between your ML models and your AI agents.」；处于增长早期，本周涨速 15 star/天；社区健康（fork/star 比 13.1%，13 个 open issue）、项目元数据完整。"
+    }
+  },
+  {
+    "repo": {
+      "owner": "walkinglabs",
+      "name": "hands-on-modern-rl",
+      "full_name": "walkinglabs/hands-on-modern-rl",
+      "description": "🚀 An open-source, hands-on curriculum bridging the gap from basic RL concepts to LLM alignment, RLVR, and advanced Agentic systems. ",
+      "stars": 4997,
+      "forks": 368,
+      "open_issues": 7,
+      "created_at": "2026-04-10T01:25:58+00:00",
+      "pushed_at": "2026-11-26T01:23:27+00:00",
+      "updated_at": "2026-11-30T16:01:58+00:00",
+      "topics": [
+        "agent",
+        "agentic",
+        "agentic-ai",
+        "agentic-rl",
+        "dpo",
+        "grpo",
+        "llm",
+        "llm-alignment",
+        "ppo",
+        "pytorch",
+        "reinforcement",
+        "reinforcement-learning",
+        "rl",
+        "rlhf",
+        "sft",
+        "tutorial"
+      ],
+      "language": "Jupyter Notebook",
+      "license": "NOASSERTION",
+      "homepage": "https://walkinglabs.github.io/hands-on-modern-rl/",
+      "html_url": "https://github.com/walkinglabs/hands-on-modern-rl",
+      "default_branch": "main",
+      "archived": false,
+      "search_score": 1.0,
+      "stars_7d_ago": 4951,
+      "star_series": [
+        {
+          "d": "11-01",
+          "s": 4823
+        },
+        {
+          "d": "11-02",
+          "s": 4834
+        },
+        {
+          "d": "11-03",
+          "s": 4842
+        },
+        {
+          "d": "11-04",
+          "s": 4846
+        },
+        {
+          "d": "11-05",
+          "s": 4850
+        },
+        {
+          "d": "11-06",
+          "s": 4859
+        },
+        {
+          "d": "11-07",
+          "s": 4862
+        },
+        {
+          "d": "11-08",
+          "s": 4864
+        },
+        {
+          "d": "11-09",
+          "s": 4873
+        },
+        {
+          "d": "11-10",
+          "s": 4884
+        },
+        {
+          "d": "11-11",
+          "s": 4886
+        },
+        {
+          "d": "11-12",
+          "s": 4891
+        },
+        {
+          "d": "11-13",
+          "s": 4896
+        },
+        {
+          "d": "11-14",
+          "s": 4905
+        },
+        {
+          "d": "11-15",
+          "s": 4909
+        },
+        {
+          "d": "11-16",
+          "s": 4913
+        },
+        {
+          "d": "11-17",
+          "s": 4919
+        },
+        {
+          "d": "11-18",
+          "s": 4920
+        },
+        {
+          "d": "11-19",
+          "s": 4926
+        },
+        {
+          "d": "11-20",
+          "s": 4930
+        },
+        {
+          "d": "11-21",
+          "s": 4935
+        },
+        {
+          "d": "11-22",
+          "s": 4938
+        },
+        {
+          "d": "11-23",
+          "s": 4945
+        },
+        {
+          "d": "11-24",
+          "s": 4951
+        },
+        {
+          "d": "11-25",
+          "s": 4960
+        },
+        {
+          "d": "11-26",
+          "s": 4968
+        },
+        {
+          "d": "11-27",
+          "s": 4974
+        },
+        {
+          "d": "11-28",
+          "s": 4986
+        },
+        {
+          "d": "11-29",
+          "s": 4989
+        },
+        {
+          "d": "11-30",
+          "s": 4997
+        }
+      ]
+    },
+    "score": {
+      "score": 69.38,
+      "breakdown": {
+        "vel": 60,
+        "acc": 61,
+        "health": 86,
+        "fresh": 36,
+        "signal": 100
+      },
+      "stage": "mid_early",
+      "stage_multiplier": 1.1,
+      "confidence": 1.0,
+      "base_score": 63.07,
+      "explanation": "hands-on-modern-rl 是 Jupyter Notebook 开源项目，主打「🚀 An open-source, hands-on curriculum bridging the gap from basic RL concepts to LLM alignment, RLVR, and advanced Agentic systems.」；处于中早期增长，本周涨速 6.6 star/天；社区健康（fork/star 比 7.4%，7 个 open issue）、项目元数据完整。"
     }
   }
 ]
