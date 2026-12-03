@@ -5,12 +5,12 @@
       "name": "ha-integration",
       "full_name": "panel-assistant/ha-integration",
       "description": "Panel Assistant turns almost any Android wall panel into a fast Home Assistant dashboard and, with a microphone, an Assist voice satellite. Add panels from Settings, update them from Home Assistant, and use the screen, sensors, buttons, relays and LEDs of supported models as entities. Free, open source and local.",
-      "stars": 997,
+      "stars": 998,
       "forks": 2,
       "open_issues": 9,
       "created_at": "2026-09-02T08:10:56+00:00",
       "pushed_at": "2026-11-30T16:10:06+00:00",
-      "updated_at": "2026-12-02T00:15:48+00:00",
+      "updated_at": "2026-12-03T00:53:00+00:00",
       "topics": [
         "adb",
         "android",
@@ -40,127 +40,127 @@
       "default_branch": "main",
       "archived": false,
       "search_score": 1.0,
-      "stars_7d_ago": 698,
+      "stars_7d_ago": 699,
       "star_series": [
         {
-          "d": "11-03",
-          "s": 698
-        },
-        {
           "d": "11-04",
-          "s": 698
+          "s": 699
         },
         {
           "d": "11-05",
-          "s": 698
+          "s": 699
         },
         {
           "d": "11-06",
-          "s": 698
+          "s": 699
         },
         {
           "d": "11-07",
-          "s": 698
+          "s": 699
         },
         {
           "d": "11-08",
-          "s": 698
+          "s": 699
         },
         {
           "d": "11-09",
-          "s": 698
+          "s": 699
         },
         {
           "d": "11-10",
-          "s": 698
+          "s": 699
         },
         {
           "d": "11-11",
-          "s": 698
+          "s": 699
         },
         {
           "d": "11-12",
-          "s": 698
+          "s": 699
         },
         {
           "d": "11-13",
-          "s": 698
+          "s": 699
         },
         {
           "d": "11-14",
-          "s": 698
+          "s": 699
         },
         {
           "d": "11-15",
-          "s": 698
+          "s": 699
         },
         {
           "d": "11-16",
-          "s": 698
+          "s": 699
         },
         {
           "d": "11-17",
-          "s": 698
+          "s": 699
         },
         {
           "d": "11-18",
-          "s": 698
+          "s": 699
         },
         {
           "d": "11-19",
-          "s": 698
+          "s": 699
         },
         {
           "d": "11-20",
-          "s": 698
+          "s": 699
         },
         {
           "d": "11-21",
-          "s": 698
+          "s": 699
         },
         {
           "d": "11-22",
-          "s": 698
+          "s": 699
         },
         {
           "d": "11-23",
-          "s": 698
+          "s": 699
         },
         {
           "d": "11-24",
-          "s": 698
+          "s": 699
         },
         {
           "d": "11-25",
-          "s": 698
+          "s": 699
         },
         {
           "d": "11-26",
-          "s": 698
+          "s": 699
         },
         {
           "d": "11-27",
-          "s": 698
+          "s": 699
         },
         {
           "d": "11-28",
-          "s": 698
+          "s": 699
         },
         {
           "d": "11-29",
-          "s": 698
+          "s": 699
         },
         {
           "d": "11-30",
-          "s": 698
+          "s": 699
         },
         {
           "d": "12-01",
-          "s": 996
+          "s": 993
         },
         {
           "d": "12-02",
-          "s": 997
+          "s": 998
+        },
+        {
+          "d": "12-03",
+          "s": 998
         }
       ]
     },
@@ -176,681 +176,684 @@
       "stage": "early",
       "stage_multiplier": 1.2,
       "confidence": 1.0,
-      "base_score": 86.06,
+      "base_score": 86.02,
       "explanation": "ha-integration 是 Python 开源项目，主打「Panel Assistant turns almost any Android wall panel into a fast Home Assistant dashboard and, with a microphone, an Assist voice satellite. Add panels from Settings, update them from Home Assistant, and use the screen, sensors, buttons, relays and LEDs of supported models as entities. Free, open source and local.」；处于增长早期，本周涨速 43 star/天，涨速在加快；项目元数据完整、开发活跃。"
     }
   },
   {
     "repo": {
-      "owner": "YashwanthKamireddi",
-      "name": "Skykeep",
-      "full_name": "YashwanthKamireddi/Skykeep",
-      "description": "iCloud, set free: Apple Notes, Reminders, Calendar, Contacts, iCloud Drive and Photos as native apps on Windows, Linux and Android. Works offline. Open source, Rust.",
-      "stars": 1000,
-      "forks": 60,
-      "open_issues": 6,
-      "created_at": "2026-10-20T16:25:48+00:00",
-      "pushed_at": "2026-12-01T21:26:39+00:00",
-      "updated_at": "2026-12-01T23:42:31+00:00",
+      "owner": "XinaTian",
+      "name": "MROffice",
+      "full_name": "XinaTian/MROffice",
+      "description": "MR Office — the open-source editors of the AI office suite closest to Microsoft Office: documents, spreadsheets, presentations, PDF and code in the browser. Copilot in every editor edits real Word, Excel and PowerPoint files with you; an MCP server lets Claude, ChatGPT, Cursor and Codex create and edit them; embed it in your app with one line.",
+      "stars": 4994,
+      "forks": 276,
+      "open_issues": 2,
+      "created_at": "2026-11-10T17:54:07+00:00",
+      "pushed_at": "2026-12-01T18:05:03+00:00",
+      "updated_at": "2026-12-03T04:47:23+00:00",
       "topics": [
-        "apple-notes",
-        "apple-reminders",
-        "cloudkit",
-        "icloud",
-        "icloud-calendar",
-        "icloud-client",
-        "icloud-drive",
-        "icloud-linux",
-        "icloud-notes",
-        "icloud-photos",
-        "icloud-windows",
-        "iphone",
-        "linux",
-        "linux-desktop",
-        "local-first",
-        "offline-first",
-        "privacy",
-        "rust",
-        "tauri",
-        "windows"
+        "ai",
+        "ai-agent",
+        "claude-code",
+        "codex",
+        "copilot",
+        "cursor",
+        "document-editor",
+        "docx",
+        "embed",
+        "excel",
+        "mcp",
+        "mcp-server",
+        "microsoft-office-alternative",
+        "office-suite",
+        "pdf-editor",
+        "powerpoint",
+        "pptx",
+        "spreadsheet",
+        "word",
+        "xlsx"
       ],
-      "language": "Rust",
-      "license": "GPL-3.0",
-      "homepage": "https://github.com/YashwanthKamireddi/Skykeep/releases/latest",
-      "html_url": "https://github.com/YashwanthKamireddi/Skykeep",
+      "language": "TypeScript",
+      "license": "AGPL-3.0",
+      "homepage": "https://mroffice.ai",
+      "html_url": "https://github.com/XinaTian/MROffice",
       "default_branch": "main",
       "archived": false,
       "search_score": 1.0,
-      "stars_7d_ago": 951,
+      "stars_7d_ago": 4703,
       "star_series": [
         {
-          "d": "11-03",
-          "s": 951
-        },
-        {
           "d": "11-04",
-          "s": 951
+          "s": 4703
         },
         {
           "d": "11-05",
-          "s": 951
+          "s": 4703
         },
         {
           "d": "11-06",
-          "s": 951
+          "s": 4703
         },
         {
           "d": "11-07",
-          "s": 951
+          "s": 4703
         },
         {
           "d": "11-08",
-          "s": 951
+          "s": 4703
         },
         {
           "d": "11-09",
-          "s": 951
+          "s": 4703
         },
         {
           "d": "11-10",
-          "s": 951
+          "s": 4703
         },
         {
           "d": "11-11",
-          "s": 951
+          "s": 4703
         },
         {
           "d": "11-12",
-          "s": 951
+          "s": 4703
         },
         {
           "d": "11-13",
-          "s": 951
+          "s": 4703
         },
         {
           "d": "11-14",
-          "s": 951
+          "s": 4703
         },
         {
           "d": "11-15",
-          "s": 951
+          "s": 4703
         },
         {
           "d": "11-16",
-          "s": 951
+          "s": 4703
         },
         {
           "d": "11-17",
-          "s": 951
+          "s": 4703
         },
         {
           "d": "11-18",
-          "s": 951
+          "s": 4703
         },
         {
           "d": "11-19",
-          "s": 951
+          "s": 4703
         },
         {
           "d": "11-20",
-          "s": 951
+          "s": 4703
         },
         {
           "d": "11-21",
-          "s": 951
+          "s": 4703
         },
         {
           "d": "11-22",
-          "s": 951
+          "s": 4703
         },
         {
           "d": "11-23",
-          "s": 951
+          "s": 4703
         },
         {
           "d": "11-24",
-          "s": 951
+          "s": 4703
         },
         {
           "d": "11-25",
-          "s": 951
+          "s": 4703
         },
         {
           "d": "11-26",
-          "s": 951
+          "s": 4703
         },
         {
           "d": "11-27",
-          "s": 951
+          "s": 4703
         },
         {
           "d": "11-28",
-          "s": 951
+          "s": 4703
         },
         {
           "d": "11-29",
-          "s": 970
+          "s": 4703
         },
         {
           "d": "11-30",
-          "s": 990
+          "s": 4703
         },
         {
           "d": "12-01",
-          "s": 1000
+          "s": 4881
         },
         {
           "d": "12-02",
-          "s": 1000
+          "s": 4989
+        },
+        {
+          "d": "12-03",
+          "s": 4994
         }
       ]
     },
     "score": {
-      "score": 85.07,
+      "score": 100.0,
       "breakdown": {
-        "vel": 57,
+        "vel": 99,
         "acc": 99,
-        "health": 78,
-        "fresh": 88,
+        "health": 80,
+        "fresh": 94,
         "signal": 85
       },
       "stage": "mid_early",
       "stage_multiplier": 1.1,
       "confidence": 1.0,
-      "base_score": 77.34,
-      "explanation": "Skykeep 是 Rust 开源项目，主打「iCloud, set free: Apple Notes, Reminders, Calendar, Contacts, iCloud Drive and Photos as native apps on Windows, Linux and Android. Works offline. Open source, Rust.」；处于中早期增长，本周涨速 7.0 star/天，涨速在加快；社区健康（fork/star 比 6.0%，6 个 open issue）、项目元数据完整、开发活跃。"
+      "base_score": 92.85,
+      "explanation": "MROffice 是 TypeScript 开源项目，主打「MR Office — the open-source editors of the AI office suite closest to Microsoft Office: documents, spreadsheets, presentations, PDF and code in the browser. Copilot in every editor edits real Word, Excel and PowerPoint files with you; an MCP server lets Claude, ChatGPT, Cursor and Codex create and edit them; embed it in your app with one line.」；处于中早期增长，本周涨速 42 star/天，涨速在加快；社区健康（fork/star 比 5.5%，2 个 open issue）、项目元数据完整、开发活跃。"
     }
   },
   {
     "repo": {
-      "owner": "VallierDev",
-      "name": "uu-remote-linux",
-      "full_name": "VallierDev/uu-remote-linux",
-      "description": "非官方 UU 远程 Linux 被控端 · Unofficial Linux host for NetEase UU Remote",
-      "stars": 995,
-      "forks": 364,
-      "open_issues": 46,
-      "created_at": "2026-10-14T15:53:43+00:00",
-      "pushed_at": "2026-12-01T06:40:55+00:00",
-      "updated_at": "2026-12-01T20:56:35+00:00",
+      "owner": "chris124567",
+      "name": "cfsolve",
+      "full_name": "chris124567/cfsolve",
+      "description": "Cloudflare turnstile and challenge page solver in Rust (full reverse, request based)",
+      "stars": 996,
+      "forks": 281,
+      "open_issues": 9,
+      "created_at": "2026-10-26T02:31:21+00:00",
+      "pushed_at": "2026-12-03T02:44:53+00:00",
+      "updated_at": "2026-12-03T04:41:20+00:00",
       "topics": [],
       "language": "Rust",
-      "license": "GPL-3.0",
+      "license": "MIT",
       "homepage": null,
-      "html_url": "https://github.com/VallierDev/uu-remote-linux",
-      "default_branch": "main",
+      "html_url": "https://github.com/chris124567/cfsolve",
+      "default_branch": "master",
       "archived": false,
       "search_score": 1.0,
-      "stars_7d_ago": 966,
+      "stars_7d_ago": 933,
       "star_series": [
         {
-          "d": "11-03",
-          "s": 966
-        },
-        {
           "d": "11-04",
-          "s": 966
+          "s": 933
         },
         {
           "d": "11-05",
-          "s": 966
+          "s": 933
         },
         {
           "d": "11-06",
-          "s": 966
+          "s": 933
         },
         {
           "d": "11-07",
-          "s": 966
+          "s": 933
         },
         {
           "d": "11-08",
-          "s": 966
+          "s": 933
         },
         {
           "d": "11-09",
-          "s": 966
+          "s": 933
         },
         {
           "d": "11-10",
-          "s": 966
+          "s": 933
         },
         {
           "d": "11-11",
-          "s": 966
+          "s": 933
         },
         {
           "d": "11-12",
-          "s": 966
+          "s": 933
         },
         {
           "d": "11-13",
-          "s": 966
+          "s": 933
         },
         {
           "d": "11-14",
-          "s": 966
+          "s": 933
         },
         {
           "d": "11-15",
-          "s": 966
+          "s": 933
         },
         {
           "d": "11-16",
-          "s": 966
+          "s": 933
         },
         {
           "d": "11-17",
-          "s": 966
+          "s": 933
         },
         {
           "d": "11-18",
-          "s": 966
+          "s": 933
         },
         {
           "d": "11-19",
-          "s": 966
+          "s": 933
         },
         {
           "d": "11-20",
-          "s": 966
+          "s": 933
         },
         {
           "d": "11-21",
-          "s": 966
+          "s": 933
         },
         {
           "d": "11-22",
-          "s": 966
+          "s": 933
         },
         {
           "d": "11-23",
-          "s": 966
+          "s": 933
         },
         {
           "d": "11-24",
-          "s": 966
+          "s": 933
         },
         {
           "d": "11-25",
-          "s": 966
+          "s": 933
         },
         {
           "d": "11-26",
-          "s": 966
+          "s": 933
         },
         {
           "d": "11-27",
-          "s": 968
+          "s": 933
         },
         {
           "d": "11-28",
-          "s": 972
+          "s": 945
         },
         {
           "d": "11-29",
-          "s": 976
+          "s": 957
         },
         {
           "d": "11-30",
-          "s": 985
+          "s": 965
         },
         {
           "d": "12-01",
-          "s": 995
-        },
-        {
-          "d": "12-02",
-          "s": 995
-        }
-      ]
-    },
-    "score": {
-      "score": 76.29,
-      "breakdown": {
-        "vel": 45,
-        "acc": 98,
-        "health": 82,
-        "fresh": 87,
-        "signal": 55
-      },
-      "stage": "mid_early",
-      "stage_multiplier": 1.1,
-      "confidence": 1.0,
-      "base_score": 69.35,
-      "explanation": "uu-remote-linux 是 Rust 开源项目，主打「非官方 UU 远程 Linux 被控端 · Unofficial Linux host for NetEase UU Remote」；处于中早期增长，本周涨速 4.1 star/天，涨速在加快；社区健康（fork/star 比 36.6%，46 个 open issue）、开发活跃。"
-    }
-  },
-  {
-    "repo": {
-      "owner": "OffGridPete",
-      "name": "Fieldwatch",
-      "full_name": "OffGridPete/Fieldwatch",
-      "description": "Receive-only Wi-Fi and Bluetooth LE observer for Android. MIT.",
-      "stars": 4980,
-      "forks": 571,
-      "open_issues": 13,
-      "created_at": "2026-09-15T21:42:26+00:00",
-      "pushed_at": "2026-11-29T16:30:47+00:00",
-      "updated_at": "2026-12-01T23:51:24+00:00",
-      "topics": [],
-      "language": "Kotlin",
-      "license": "MIT",
-      "homepage": null,
-      "html_url": "https://github.com/OffGridPete/Fieldwatch",
-      "default_branch": "main",
-      "archived": false,
-      "search_score": 1.0,
-      "stars_7d_ago": 4913,
-      "star_series": [
-        {
-          "d": "11-03",
-          "s": 4772
-        },
-        {
-          "d": "11-04",
-          "s": 4772
-        },
-        {
-          "d": "11-05",
-          "s": 4772
-        },
-        {
-          "d": "11-06",
-          "s": 4772
-        },
-        {
-          "d": "11-07",
-          "s": 4772
-        },
-        {
-          "d": "11-08",
-          "s": 4772
-        },
-        {
-          "d": "11-09",
-          "s": 4772
-        },
-        {
-          "d": "11-10",
-          "s": 4772
-        },
-        {
-          "d": "11-11",
-          "s": 4772
-        },
-        {
-          "d": "11-12",
-          "s": 4772
-        },
-        {
-          "d": "11-13",
-          "s": 4772
-        },
-        {
-          "d": "11-14",
-          "s": 4772
-        },
-        {
-          "d": "11-15",
-          "s": 4772
-        },
-        {
-          "d": "11-16",
-          "s": 4772
-        },
-        {
-          "d": "11-17",
-          "s": 4772
-        },
-        {
-          "d": "11-18",
-          "s": 4772
-        },
-        {
-          "d": "11-19",
-          "s": 4772
-        },
-        {
-          "d": "11-20",
-          "s": 4772
-        },
-        {
-          "d": "11-21",
-          "s": 4772
-        },
-        {
-          "d": "11-22",
-          "s": 4829
-        },
-        {
-          "d": "11-23",
-          "s": 4865
-        },
-        {
-          "d": "11-24",
-          "s": 4898
-        },
-        {
-          "d": "11-25",
-          "s": 4906
-        },
-        {
-          "d": "11-26",
-          "s": 4913
-        },
-        {
-          "d": "11-27",
-          "s": 4926
-        },
-        {
-          "d": "11-28",
-          "s": 4933
-        },
-        {
-          "d": "11-29",
-          "s": 4939
-        },
-        {
-          "d": "11-30",
-          "s": 4958
-        },
-        {
-          "d": "12-01",
-          "s": 4980
-        },
-        {
-          "d": "12-02",
-          "s": 4980
-        }
-      ]
-    },
-    "score": {
-      "score": 74.55,
-      "breakdown": {
-        "vel": 64,
-        "acc": 37,
-        "health": 100,
-        "fresh": 79,
-        "signal": 55
-      },
-      "stage": "early",
-      "stage_multiplier": 1.2,
-      "confidence": 1.0,
-      "base_score": 62.12,
-      "explanation": "Fieldwatch 是 Kotlin 开源项目，主打「Receive-only Wi-Fi and Bluetooth LE observer for Android. MIT.」；处于增长早期，本周涨速 9.6 star/天；社区健康（fork/star 比 11.5%，13 个 open issue）、开发活跃。"
-    }
-  },
-  {
-    "repo": {
-      "owner": "Tejas-TA",
-      "name": "predikit",
-      "full_name": "Tejas-TA/predikit",
-      "description": "The missing bridge between your ML models and your AI agents.",
-      "stars": 1000,
-      "forks": 130,
-      "open_issues": 13,
-      "created_at": "2026-05-25T20:26:22+00:00",
-      "pushed_at": "2026-11-26T16:34:39+00:00",
-      "updated_at": "2026-12-01T22:20:23+00:00",
-      "topics": [
-        "agents",
-        "langchain",
-        "llm",
-        "machine-learning",
-        "model-serving",
-        "openai",
-        "pydantic",
-        "python",
-        "sklearn",
-        "snowflake",
-        "xgboost"
-      ],
-      "language": "Python",
-      "license": "MIT",
-      "homepage": "https://pypi.org/project/predikit/",
-      "html_url": "https://github.com/Tejas-TA/predikit",
-      "default_branch": "main",
-      "archived": false,
-      "search_score": 1.0,
-      "stars_7d_ago": 936,
-      "star_series": [
-        {
-          "d": "11-03",
-          "s": 706
-        },
-        {
-          "d": "11-04",
-          "s": 706
-        },
-        {
-          "d": "11-05",
-          "s": 706
-        },
-        {
-          "d": "11-06",
-          "s": 706
-        },
-        {
-          "d": "11-07",
-          "s": 706
-        },
-        {
-          "d": "11-08",
-          "s": 706
-        },
-        {
-          "d": "11-09",
-          "s": 706
-        },
-        {
-          "d": "11-10",
-          "s": 706
-        },
-        {
-          "d": "11-11",
-          "s": 706
-        },
-        {
-          "d": "11-12",
-          "s": 706
-        },
-        {
-          "d": "11-13",
-          "s": 706
-        },
-        {
-          "d": "11-14",
-          "s": 706
-        },
-        {
-          "d": "11-15",
-          "s": 706
-        },
-        {
-          "d": "11-16",
-          "s": 706
-        },
-        {
-          "d": "11-17",
-          "s": 706
-        },
-        {
-          "d": "11-18",
-          "s": 732
-        },
-        {
-          "d": "11-19",
-          "s": 760
-        },
-        {
-          "d": "11-20",
-          "s": 776
-        },
-        {
-          "d": "11-21",
-          "s": 831
-        },
-        {
-          "d": "11-22",
-          "s": 852
-        },
-        {
-          "d": "11-23",
-          "s": 863
-        },
-        {
-          "d": "11-24",
-          "s": 884
-        },
-        {
-          "d": "11-25",
-          "s": 913
-        },
-        {
-          "d": "11-26",
-          "s": 936
-        },
-        {
-          "d": "11-27",
-          "s": 948
-        },
-        {
-          "d": "11-28",
-          "s": 960
-        },
-        {
-          "d": "11-29",
           "s": 977
         },
         {
+          "d": "12-02",
+          "s": 988
+        },
+        {
+          "d": "12-03",
+          "s": 996
+        }
+      ]
+    },
+    "score": {
+      "score": 95.5,
+      "breakdown": {
+        "vel": 61,
+        "acc": 99,
+        "health": 99,
+        "fresh": 90,
+        "signal": 55
+      },
+      "stage": "early",
+      "stage_multiplier": 1.2,
+      "confidence": 1.0,
+      "base_score": 79.58,
+      "explanation": "cfsolve 是 Rust 开源项目，主打「Cloudflare turnstile and challenge page solver in Rust (full reverse, request based)」；处于增长早期，本周涨速 9.0 star/天，涨速在加快；社区健康（fork/star 比 28.2%，9 个 open issue）、开发活跃。"
+    }
+  },
+  {
+    "repo": {
+      "owner": "byJoey",
+      "name": "dun",
+      "full_name": "byJoey/dun",
+      "description": "一条命令装好 Reality 偷自己、AnyTLS、CF WS、Hysteria2：sing-box 驱动，自带订阅、分流、防 DNS 泄露和随机伪装站",
+      "stars": 200,
+      "forks": 90,
+      "open_issues": 11,
+      "created_at": "2026-11-25T17:15:17+00:00",
+      "pushed_at": "2026-12-01T21:05:27+00:00",
+      "updated_at": "2026-12-02T16:21:39+00:00",
+      "topics": [],
+      "language": "Go",
+      "license": null,
+      "homepage": null,
+      "html_url": "https://github.com/byJoey/dun",
+      "default_branch": "main",
+      "archived": false,
+      "search_score": 1.0,
+      "stars_7d_ago": 127,
+      "star_series": [
+        {
+          "d": "11-04",
+          "s": 85
+        },
+        {
+          "d": "11-05",
+          "s": 85
+        },
+        {
+          "d": "11-06",
+          "s": 85
+        },
+        {
+          "d": "11-07",
+          "s": 85
+        },
+        {
+          "d": "11-08",
+          "s": 85
+        },
+        {
+          "d": "11-09",
+          "s": 85
+        },
+        {
+          "d": "11-10",
+          "s": 85
+        },
+        {
+          "d": "11-11",
+          "s": 85
+        },
+        {
+          "d": "11-12",
+          "s": 85
+        },
+        {
+          "d": "11-13",
+          "s": 85
+        },
+        {
+          "d": "11-14",
+          "s": 85
+        },
+        {
+          "d": "11-15",
+          "s": 85
+        },
+        {
+          "d": "11-16",
+          "s": 85
+        },
+        {
+          "d": "11-17",
+          "s": 85
+        },
+        {
+          "d": "11-18",
+          "s": 85
+        },
+        {
+          "d": "11-19",
+          "s": 85
+        },
+        {
+          "d": "11-20",
+          "s": 85
+        },
+        {
+          "d": "11-21",
+          "s": 85
+        },
+        {
+          "d": "11-22",
+          "s": 85
+        },
+        {
+          "d": "11-23",
+          "s": 85
+        },
+        {
+          "d": "11-24",
+          "s": 85
+        },
+        {
+          "d": "11-25",
+          "s": 85
+        },
+        {
+          "d": "11-26",
+          "s": 85
+        },
+        {
+          "d": "11-27",
+          "s": 127
+        },
+        {
+          "d": "11-28",
+          "s": 161
+        },
+        {
+          "d": "11-29",
+          "s": 174
+        },
+        {
           "d": "11-30",
-          "s": 991
+          "s": 180
         },
         {
           "d": "12-01",
-          "s": 1000
+          "s": 190
         },
         {
           "d": "12-02",
+          "s": 200
+        },
+        {
+          "d": "12-03",
+          "s": 200
+        }
+      ]
+    },
+    "score": {
+      "score": 80.78,
+      "breakdown": {
+        "vel": 65,
+        "acc": 68,
+        "health": 74,
+        "fresh": 98,
+        "signal": 35
+      },
+      "stage": "early",
+      "stage_multiplier": 1.2,
+      "confidence": 1.0,
+      "base_score": 67.32,
+      "explanation": "dun 是 Go 开源项目，主打「一条命令装好 Reality 偷自己、AnyTLS、CF WS、Hysteria2：sing-box 驱动，自带订阅、分流、防 DNS 泄露和随机伪装站」；处于增长早期，本周涨速 10 star/天；社区健康（fork/star 比 45.0%，11 个 open issue）、开发活跃。"
+    }
+  },
+  {
+    "repo": {
+      "owner": "baidu-baige",
+      "name": "LoongForge",
+      "full_name": "baidu-baige/LoongForge",
+      "description": "A high-performance framework for training LLMs, VLMs, diffusion, and embodied models on NVIDIA GPUs and Kunlun XPUs.  Supports  Pi0.5, GR00T-N1.7, FastWAM, Cosmos3, DreamZero, DeepSeek-V4,  GLM-5.3, Kimi-K3 and more.",
+      "stars": 1000,
+      "forks": 86,
+      "open_issues": 41,
+      "created_at": "2026-04-23T08:45:42+00:00",
+      "pushed_at": "2026-12-03T02:52:03+00:00",
+      "updated_at": "2026-12-03T05:08:03+00:00",
+      "topics": [
+        "gpu",
+        "kunlun",
+        "llm",
+        "lora",
+        "megatron",
+        "mid-training",
+        "pretraining",
+        "sft",
+        "torch",
+        "vla",
+        "vlm",
+        "wam",
+        "wan",
+        "xpu"
+      ],
+      "language": "Python",
+      "license": "Apache-2.0",
+      "homepage": "https://baidu-baige.github.io/LoongForge/",
+      "html_url": "https://github.com/baidu-baige/LoongForge",
+      "default_branch": "master",
+      "archived": false,
+      "search_score": 1.0,
+      "stars_7d_ago": 983,
+      "star_series": [
+        {
+          "d": "11-04",
+          "s": 983
+        },
+        {
+          "d": "11-05",
+          "s": 983
+        },
+        {
+          "d": "11-06",
+          "s": 983
+        },
+        {
+          "d": "11-07",
+          "s": 983
+        },
+        {
+          "d": "11-08",
+          "s": 983
+        },
+        {
+          "d": "11-09",
+          "s": 983
+        },
+        {
+          "d": "11-10",
+          "s": 983
+        },
+        {
+          "d": "11-11",
+          "s": 983
+        },
+        {
+          "d": "11-12",
+          "s": 983
+        },
+        {
+          "d": "11-13",
+          "s": 983
+        },
+        {
+          "d": "11-14",
+          "s": 983
+        },
+        {
+          "d": "11-15",
+          "s": 983
+        },
+        {
+          "d": "11-16",
+          "s": 983
+        },
+        {
+          "d": "11-17",
+          "s": 983
+        },
+        {
+          "d": "11-18",
+          "s": 983
+        },
+        {
+          "d": "11-19",
+          "s": 983
+        },
+        {
+          "d": "11-20",
+          "s": 983
+        },
+        {
+          "d": "11-21",
+          "s": 983
+        },
+        {
+          "d": "11-22",
+          "s": 983
+        },
+        {
+          "d": "11-23",
+          "s": 983
+        },
+        {
+          "d": "11-24",
+          "s": 983
+        },
+        {
+          "d": "11-25",
+          "s": 983
+        },
+        {
+          "d": "11-26",
+          "s": 983
+        },
+        {
+          "d": "11-27",
+          "s": 983
+        },
+        {
+          "d": "11-28",
+          "s": 983
+        },
+        {
+          "d": "11-29",
+          "s": 983
+        },
+        {
+          "d": "11-30",
+          "s": 983
+        },
+        {
+          "d": "12-01",
+          "s": 983
+        },
+        {
+          "d": "12-02",
+          "s": 994
+        },
+        {
+          "d": "12-03",
           "s": 1000
         }
       ]
     },
     "score": {
-      "score": 70.36,
+      "score": 63.88,
       "breakdown": {
-        "vel": 63,
-        "acc": 35,
-        "health": 98,
-        "fresh": 48,
-        "signal": 85
+        "vel": 33,
+        "acc": 92,
+        "health": 79,
+        "fresh": 39,
+        "signal": 100
       },
-      "stage": "early",
-      "stage_multiplier": 1.2,
+      "stage": "mid_early",
+      "stage_multiplier": 1.1,
       "confidence": 1.0,
-      "base_score": 58.63,
-      "explanation": "predikit 是 Python 开源项目，主打「The missing bridge between your ML models and your AI agents.」；处于增长早期，本周涨速 9.1 star/天；社区健康（fork/star 比 13.0%，13 个 open issue）、项目元数据完整。"
+      "base_score": 58.07,
+      "explanation": "LoongForge 是 Python 开源项目，主打「A high-performance framework for training LLMs, VLMs, diffusion, and embodied models on NVIDIA GPUs and Kunlun XPUs.  Supports  Pi0.5, GR00T-N1.7, FastWAM, Cosmos3, DreamZero, DeepSeek-V4,  GLM-5.3, Kimi-K3 and more.」；处于中早期增长，涨速在加快；社区健康（fork/star 比 8.6%，41 个 open issue）、项目元数据完整。"
     }
   }
 ]
