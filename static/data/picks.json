@@ -1,859 +1,862 @@
 [
   {
     "repo": {
-      "owner": "panel-assistant",
-      "name": "ha-integration",
-      "full_name": "panel-assistant/ha-integration",
-      "description": "Panel Assistant turns almost any Android wall panel into a fast Home Assistant dashboard and, with a microphone, an Assist voice satellite. Add panels from Settings, update them from Home Assistant, and use the screen, sensors, buttons, relays and LEDs of supported models as entities. Free, open source and local.",
-      "stars": 998,
-      "forks": 2,
-      "open_issues": 9,
-      "created_at": "2026-09-02T08:10:56+00:00",
-      "pushed_at": "2026-11-30T16:10:06+00:00",
-      "updated_at": "2026-12-03T00:53:00+00:00",
+      "owner": "ThinkWatchProject",
+      "name": "ThinkWatch-Lite",
+      "full_name": "ThinkWatchProject/ThinkWatch-Lite",
+      "description": "Local gateway for Claude Code, Codex and other AI clients on macOS, Windows and Linux: switch upstreams without touching clients, keep API keys from relays, cut off malicious tool calls, trace every request.",
+      "stars": 1000,
+      "forks": 8,
+      "open_issues": 0,
+      "created_at": "2026-09-12T13:48:15+00:00",
+      "pushed_at": "2026-12-04T06:07:39+00:00",
+      "updated_at": "2026-12-03T14:05:33+00:00",
       "topics": [
-        "adb",
-        "android",
-        "assist-satellite",
-        "custom-component",
-        "dashboard",
-        "hacs",
-        "hacs-integration",
-        "home-assistant",
-        "home-assistant-custom-component",
-        "home-assistant-integration",
-        "homeassistant",
-        "kiosk",
-        "media-player",
-        "nspanel-pro",
-        "panel-assistant",
-        "shelly-wall-display",
-        "sonoff",
-        "tuya",
-        "voice-assistant",
-        "wall-panel"
-      ],
-      "language": "Python",
-      "license": "Apache-2.0",
-      "homepage": "https://panel-assistant.io",
-      "html_url": "https://github.com/panel-assistant/ha-integration",
-      "default_branch": "main",
-      "archived": false,
-      "search_score": 1.0,
-      "stars_7d_ago": 699,
-      "star_series": [
-        {
-          "d": "11-04",
-          "s": 699
-        },
-        {
-          "d": "11-05",
-          "s": 699
-        },
-        {
-          "d": "11-06",
-          "s": 699
-        },
-        {
-          "d": "11-07",
-          "s": 699
-        },
-        {
-          "d": "11-08",
-          "s": 699
-        },
-        {
-          "d": "11-09",
-          "s": 699
-        },
-        {
-          "d": "11-10",
-          "s": 699
-        },
-        {
-          "d": "11-11",
-          "s": 699
-        },
-        {
-          "d": "11-12",
-          "s": 699
-        },
-        {
-          "d": "11-13",
-          "s": 699
-        },
-        {
-          "d": "11-14",
-          "s": 699
-        },
-        {
-          "d": "11-15",
-          "s": 699
-        },
-        {
-          "d": "11-16",
-          "s": 699
-        },
-        {
-          "d": "11-17",
-          "s": 699
-        },
-        {
-          "d": "11-18",
-          "s": 699
-        },
-        {
-          "d": "11-19",
-          "s": 699
-        },
-        {
-          "d": "11-20",
-          "s": 699
-        },
-        {
-          "d": "11-21",
-          "s": 699
-        },
-        {
-          "d": "11-22",
-          "s": 699
-        },
-        {
-          "d": "11-23",
-          "s": 699
-        },
-        {
-          "d": "11-24",
-          "s": 699
-        },
-        {
-          "d": "11-25",
-          "s": 699
-        },
-        {
-          "d": "11-26",
-          "s": 699
-        },
-        {
-          "d": "11-27",
-          "s": 699
-        },
-        {
-          "d": "11-28",
-          "s": 699
-        },
-        {
-          "d": "11-29",
-          "s": 699
-        },
-        {
-          "d": "11-30",
-          "s": 699
-        },
-        {
-          "d": "12-01",
-          "s": 993
-        },
-        {
-          "d": "12-02",
-          "s": 998
-        },
-        {
-          "d": "12-03",
-          "s": 998
-        }
-      ]
-    },
-    "score": {
-      "score": 100.0,
-      "breakdown": {
-        "vel": 100,
-        "acc": 99,
-        "health": 59,
-        "fresh": 75,
-        "signal": 100
-      },
-      "stage": "early",
-      "stage_multiplier": 1.2,
-      "confidence": 1.0,
-      "base_score": 86.02,
-      "explanation": "ha-integration 是 Python 开源项目，主打「Panel Assistant turns almost any Android wall panel into a fast Home Assistant dashboard and, with a microphone, an Assist voice satellite. Add panels from Settings, update them from Home Assistant, and use the screen, sensors, buttons, relays and LEDs of supported models as entities. Free, open source and local.」；处于增长早期，本周涨速 43 star/天，涨速在加快；项目元数据完整、开发活跃。"
-    }
-  },
-  {
-    "repo": {
-      "owner": "XinaTian",
-      "name": "MROffice",
-      "full_name": "XinaTian/MROffice",
-      "description": "MR Office — the open-source editors of the AI office suite closest to Microsoft Office: documents, spreadsheets, presentations, PDF and code in the browser. Copilot in every editor edits real Word, Excel and PowerPoint files with you; an MCP server lets Claude, ChatGPT, Cursor and Codex create and edit them; embed it in your app with one line.",
-      "stars": 4994,
-      "forks": 276,
-      "open_issues": 2,
-      "created_at": "2026-11-10T17:54:07+00:00",
-      "pushed_at": "2026-12-01T18:05:03+00:00",
-      "updated_at": "2026-12-03T04:47:23+00:00",
-      "topics": [
-        "ai",
-        "ai-agent",
+        "ai-gateway",
+        "anthropic",
         "claude-code",
         "codex",
-        "copilot",
-        "cursor",
-        "document-editor",
-        "docx",
-        "embed",
-        "excel",
-        "mcp",
-        "mcp-server",
-        "microsoft-office-alternative",
-        "office-suite",
-        "pdf-editor",
-        "powerpoint",
-        "pptx",
-        "spreadsheet",
-        "word",
-        "xlsx"
+        "cost-monitoring",
+        "cost-tracking",
+        "cross-platform",
+        "linux",
+        "llm-cost",
+        "llm-gateway",
+        "llm-observability",
+        "llm-proxy",
+        "llm-usage",
+        "macos",
+        "openai",
+        "secret-redaction",
+        "system-tray",
+        "token-usage",
+        "usage-tracking",
+        "windows"
       ],
       "language": "TypeScript",
-      "license": "AGPL-3.0",
-      "homepage": "https://mroffice.ai",
-      "html_url": "https://github.com/XinaTian/MROffice",
+      "license": "MIT",
+      "homepage": "https://thinkwat.ch/lite/",
+      "html_url": "https://github.com/ThinkWatchProject/ThinkWatch-Lite",
       "default_branch": "main",
       "archived": false,
       "search_score": 1.0,
-      "stars_7d_ago": 4703,
+      "stars_7d_ago": 955,
       "star_series": [
         {
-          "d": "11-04",
-          "s": 4703
-        },
-        {
           "d": "11-05",
-          "s": 4703
+          "s": 911
         },
         {
           "d": "11-06",
-          "s": 4703
+          "s": 911
         },
         {
           "d": "11-07",
-          "s": 4703
+          "s": 911
         },
         {
           "d": "11-08",
-          "s": 4703
+          "s": 911
         },
         {
           "d": "11-09",
-          "s": 4703
+          "s": 911
         },
         {
           "d": "11-10",
-          "s": 4703
+          "s": 911
         },
         {
           "d": "11-11",
-          "s": 4703
+          "s": 911
         },
         {
           "d": "11-12",
-          "s": 4703
+          "s": 931
         },
         {
           "d": "11-13",
-          "s": 4703
+          "s": 938
         },
         {
           "d": "11-14",
-          "s": 4703
+          "s": 938
         },
         {
           "d": "11-15",
-          "s": 4703
+          "s": 938
         },
         {
           "d": "11-16",
-          "s": 4703
+          "s": 938
         },
         {
           "d": "11-17",
-          "s": 4703
+          "s": 939
         },
         {
           "d": "11-18",
-          "s": 4703
+          "s": 940
         },
         {
           "d": "11-19",
-          "s": 4703
+          "s": 941
         },
         {
           "d": "11-20",
-          "s": 4703
+          "s": 941
         },
         {
           "d": "11-21",
-          "s": 4703
+          "s": 941
         },
         {
           "d": "11-22",
-          "s": 4703
+          "s": 942
         },
         {
           "d": "11-23",
-          "s": 4703
+          "s": 949
         },
         {
           "d": "11-24",
-          "s": 4703
+          "s": 951
         },
         {
           "d": "11-25",
-          "s": 4703
+          "s": 951
         },
         {
           "d": "11-26",
-          "s": 4703
+          "s": 951
         },
         {
           "d": "11-27",
-          "s": 4703
+          "s": 952
         },
         {
           "d": "11-28",
-          "s": 4703
+          "s": 955
         },
         {
           "d": "11-29",
-          "s": 4703
+          "s": 963
         },
         {
           "d": "11-30",
-          "s": 4703
+          "s": 964
         },
         {
           "d": "12-01",
-          "s": 4881
-        },
-        {
-          "d": "12-02",
-          "s": 4989
-        },
-        {
-          "d": "12-03",
-          "s": 4994
-        }
-      ]
-    },
-    "score": {
-      "score": 100.0,
-      "breakdown": {
-        "vel": 99,
-        "acc": 99,
-        "health": 80,
-        "fresh": 94,
-        "signal": 85
-      },
-      "stage": "mid_early",
-      "stage_multiplier": 1.1,
-      "confidence": 1.0,
-      "base_score": 92.85,
-      "explanation": "MROffice 是 TypeScript 开源项目，主打「MR Office — the open-source editors of the AI office suite closest to Microsoft Office: documents, spreadsheets, presentations, PDF and code in the browser. Copilot in every editor edits real Word, Excel and PowerPoint files with you; an MCP server lets Claude, ChatGPT, Cursor and Codex create and edit them; embed it in your app with one line.」；处于中早期增长，本周涨速 42 star/天，涨速在加快；社区健康（fork/star 比 5.5%，2 个 open issue）、项目元数据完整、开发活跃。"
-    }
-  },
-  {
-    "repo": {
-      "owner": "chris124567",
-      "name": "cfsolve",
-      "full_name": "chris124567/cfsolve",
-      "description": "Cloudflare turnstile and challenge page solver in Rust (full reverse, request based)",
-      "stars": 996,
-      "forks": 281,
-      "open_issues": 9,
-      "created_at": "2026-10-26T02:31:21+00:00",
-      "pushed_at": "2026-12-03T02:44:53+00:00",
-      "updated_at": "2026-12-03T04:41:20+00:00",
-      "topics": [],
-      "language": "Rust",
-      "license": "MIT",
-      "homepage": null,
-      "html_url": "https://github.com/chris124567/cfsolve",
-      "default_branch": "master",
-      "archived": false,
-      "search_score": 1.0,
-      "stars_7d_ago": 933,
-      "star_series": [
-        {
-          "d": "11-04",
-          "s": 933
-        },
-        {
-          "d": "11-05",
-          "s": 933
-        },
-        {
-          "d": "11-06",
-          "s": 933
-        },
-        {
-          "d": "11-07",
-          "s": 933
-        },
-        {
-          "d": "11-08",
-          "s": 933
-        },
-        {
-          "d": "11-09",
-          "s": 933
-        },
-        {
-          "d": "11-10",
-          "s": 933
-        },
-        {
-          "d": "11-11",
-          "s": 933
-        },
-        {
-          "d": "11-12",
-          "s": 933
-        },
-        {
-          "d": "11-13",
-          "s": 933
-        },
-        {
-          "d": "11-14",
-          "s": 933
-        },
-        {
-          "d": "11-15",
-          "s": 933
-        },
-        {
-          "d": "11-16",
-          "s": 933
-        },
-        {
-          "d": "11-17",
-          "s": 933
-        },
-        {
-          "d": "11-18",
-          "s": 933
-        },
-        {
-          "d": "11-19",
-          "s": 933
-        },
-        {
-          "d": "11-20",
-          "s": 933
-        },
-        {
-          "d": "11-21",
-          "s": 933
-        },
-        {
-          "d": "11-22",
-          "s": 933
-        },
-        {
-          "d": "11-23",
-          "s": 933
-        },
-        {
-          "d": "11-24",
-          "s": 933
-        },
-        {
-          "d": "11-25",
-          "s": 933
-        },
-        {
-          "d": "11-26",
-          "s": 933
-        },
-        {
-          "d": "11-27",
-          "s": 933
-        },
-        {
-          "d": "11-28",
-          "s": 945
-        },
-        {
-          "d": "11-29",
-          "s": 957
-        },
-        {
-          "d": "11-30",
           "s": 965
         },
         {
-          "d": "12-01",
-          "s": 977
-        },
-        {
           "d": "12-02",
-          "s": 988
+          "s": 965
         },
         {
           "d": "12-03",
-          "s": 996
-        }
-      ]
-    },
-    "score": {
-      "score": 95.5,
-      "breakdown": {
-        "vel": 61,
-        "acc": 99,
-        "health": 99,
-        "fresh": 90,
-        "signal": 55
-      },
-      "stage": "early",
-      "stage_multiplier": 1.2,
-      "confidence": 1.0,
-      "base_score": 79.58,
-      "explanation": "cfsolve 是 Rust 开源项目，主打「Cloudflare turnstile and challenge page solver in Rust (full reverse, request based)」；处于增长早期，本周涨速 9.0 star/天，涨速在加快；社区健康（fork/star 比 28.2%，9 个 open issue）、开发活跃。"
-    }
-  },
-  {
-    "repo": {
-      "owner": "byJoey",
-      "name": "dun",
-      "full_name": "byJoey/dun",
-      "description": "一条命令装好 Reality 偷自己、AnyTLS、CF WS、Hysteria2：sing-box 驱动，自带订阅、分流、防 DNS 泄露和随机伪装站",
-      "stars": 200,
-      "forks": 90,
-      "open_issues": 11,
-      "created_at": "2026-11-25T17:15:17+00:00",
-      "pushed_at": "2026-12-01T21:05:27+00:00",
-      "updated_at": "2026-12-02T16:21:39+00:00",
-      "topics": [],
-      "language": "Go",
-      "license": null,
-      "homepage": null,
-      "html_url": "https://github.com/byJoey/dun",
-      "default_branch": "main",
-      "archived": false,
-      "search_score": 1.0,
-      "stars_7d_ago": 127,
-      "star_series": [
-        {
-          "d": "11-04",
-          "s": 85
+          "s": 1000
         },
         {
-          "d": "11-05",
-          "s": 85
-        },
-        {
-          "d": "11-06",
-          "s": 85
-        },
-        {
-          "d": "11-07",
-          "s": 85
-        },
-        {
-          "d": "11-08",
-          "s": 85
-        },
-        {
-          "d": "11-09",
-          "s": 85
-        },
-        {
-          "d": "11-10",
-          "s": 85
-        },
-        {
-          "d": "11-11",
-          "s": 85
-        },
-        {
-          "d": "11-12",
-          "s": 85
-        },
-        {
-          "d": "11-13",
-          "s": 85
-        },
-        {
-          "d": "11-14",
-          "s": 85
-        },
-        {
-          "d": "11-15",
-          "s": 85
-        },
-        {
-          "d": "11-16",
-          "s": 85
-        },
-        {
-          "d": "11-17",
-          "s": 85
-        },
-        {
-          "d": "11-18",
-          "s": 85
-        },
-        {
-          "d": "11-19",
-          "s": 85
-        },
-        {
-          "d": "11-20",
-          "s": 85
-        },
-        {
-          "d": "11-21",
-          "s": 85
-        },
-        {
-          "d": "11-22",
-          "s": 85
-        },
-        {
-          "d": "11-23",
-          "s": 85
-        },
-        {
-          "d": "11-24",
-          "s": 85
-        },
-        {
-          "d": "11-25",
-          "s": 85
-        },
-        {
-          "d": "11-26",
-          "s": 85
-        },
-        {
-          "d": "11-27",
-          "s": 127
-        },
-        {
-          "d": "11-28",
-          "s": 161
-        },
-        {
-          "d": "11-29",
-          "s": 174
-        },
-        {
-          "d": "11-30",
-          "s": 180
-        },
-        {
-          "d": "12-01",
-          "s": 190
-        },
-        {
-          "d": "12-02",
-          "s": 200
-        },
-        {
-          "d": "12-03",
-          "s": 200
-        }
-      ]
-    },
-    "score": {
-      "score": 80.78,
-      "breakdown": {
-        "vel": 65,
-        "acc": 68,
-        "health": 74,
-        "fresh": 98,
-        "signal": 35
-      },
-      "stage": "early",
-      "stage_multiplier": 1.2,
-      "confidence": 1.0,
-      "base_score": 67.32,
-      "explanation": "dun 是 Go 开源项目，主打「一条命令装好 Reality 偷自己、AnyTLS、CF WS、Hysteria2：sing-box 驱动，自带订阅、分流、防 DNS 泄露和随机伪装站」；处于增长早期，本周涨速 10 star/天；社区健康（fork/star 比 45.0%，11 个 open issue）、开发活跃。"
-    }
-  },
-  {
-    "repo": {
-      "owner": "baidu-baige",
-      "name": "LoongForge",
-      "full_name": "baidu-baige/LoongForge",
-      "description": "A high-performance framework for training LLMs, VLMs, diffusion, and embodied models on NVIDIA GPUs and Kunlun XPUs.  Supports  Pi0.5, GR00T-N1.7, FastWAM, Cosmos3, DreamZero, DeepSeek-V4,  GLM-5.3, Kimi-K3 and more.",
-      "stars": 1000,
-      "forks": 86,
-      "open_issues": 41,
-      "created_at": "2026-04-23T08:45:42+00:00",
-      "pushed_at": "2026-12-03T02:52:03+00:00",
-      "updated_at": "2026-12-03T05:08:03+00:00",
-      "topics": [
-        "gpu",
-        "kunlun",
-        "llm",
-        "lora",
-        "megatron",
-        "mid-training",
-        "pretraining",
-        "sft",
-        "torch",
-        "vla",
-        "vlm",
-        "wam",
-        "wan",
-        "xpu"
-      ],
-      "language": "Python",
-      "license": "Apache-2.0",
-      "homepage": "https://baidu-baige.github.io/LoongForge/",
-      "html_url": "https://github.com/baidu-baige/LoongForge",
-      "default_branch": "master",
-      "archived": false,
-      "search_score": 1.0,
-      "stars_7d_ago": 983,
-      "star_series": [
-        {
-          "d": "11-04",
-          "s": 983
-        },
-        {
-          "d": "11-05",
-          "s": 983
-        },
-        {
-          "d": "11-06",
-          "s": 983
-        },
-        {
-          "d": "11-07",
-          "s": 983
-        },
-        {
-          "d": "11-08",
-          "s": 983
-        },
-        {
-          "d": "11-09",
-          "s": 983
-        },
-        {
-          "d": "11-10",
-          "s": 983
-        },
-        {
-          "d": "11-11",
-          "s": 983
-        },
-        {
-          "d": "11-12",
-          "s": 983
-        },
-        {
-          "d": "11-13",
-          "s": 983
-        },
-        {
-          "d": "11-14",
-          "s": 983
-        },
-        {
-          "d": "11-15",
-          "s": 983
-        },
-        {
-          "d": "11-16",
-          "s": 983
-        },
-        {
-          "d": "11-17",
-          "s": 983
-        },
-        {
-          "d": "11-18",
-          "s": 983
-        },
-        {
-          "d": "11-19",
-          "s": 983
-        },
-        {
-          "d": "11-20",
-          "s": 983
-        },
-        {
-          "d": "11-21",
-          "s": 983
-        },
-        {
-          "d": "11-22",
-          "s": 983
-        },
-        {
-          "d": "11-23",
-          "s": 983
-        },
-        {
-          "d": "11-24",
-          "s": 983
-        },
-        {
-          "d": "11-25",
-          "s": 983
-        },
-        {
-          "d": "11-26",
-          "s": 983
-        },
-        {
-          "d": "11-27",
-          "s": 983
-        },
-        {
-          "d": "11-28",
-          "s": 983
-        },
-        {
-          "d": "11-29",
-          "s": 983
-        },
-        {
-          "d": "11-30",
-          "s": 983
-        },
-        {
-          "d": "12-01",
-          "s": 983
-        },
-        {
-          "d": "12-02",
-          "s": 994
-        },
-        {
-          "d": "12-03",
+          "d": "12-04",
           "s": 1000
         }
       ]
     },
     "score": {
-      "score": 63.88,
+      "score": 94.47,
       "breakdown": {
-        "vel": 33,
-        "acc": 92,
-        "health": 79,
-        "fresh": 39,
-        "signal": 100
+        "vel": 81,
+        "acc": 90,
+        "health": 62,
+        "fresh": 78,
+        "signal": 85
       },
-      "stage": "mid_early",
-      "stage_multiplier": 1.1,
+      "stage": "early",
+      "stage_multiplier": 1.2,
       "confidence": 1.0,
-      "base_score": 58.07,
-      "explanation": "LoongForge 是 Python 开源项目，主打「A high-performance framework for training LLMs, VLMs, diffusion, and embodied models on NVIDIA GPUs and Kunlun XPUs.  Supports  Pi0.5, GR00T-N1.7, FastWAM, Cosmos3, DreamZero, DeepSeek-V4,  GLM-5.3, Kimi-K3 and more.」；处于中早期增长，涨速在加快；社区健康（fork/star 比 8.6%，41 个 open issue）、项目元数据完整。"
+      "base_score": 78.73,
+      "explanation": "ThinkWatch-Lite 是 TypeScript 开源项目，主打「Local gateway for Claude Code, Codex and other AI clients on macOS, Windows and Linux: switch upstreams without touching clients, keep API keys from relays, cut off malicious tool calls, trace every request.」；处于增长早期，本周涨速 6.4 star/天，涨速在加快；项目元数据完整、开发活跃。"
+    }
+  },
+  {
+    "repo": {
+      "owner": "Kentucky-ai",
+      "name": "opentakeoff",
+      "full_name": "Kentucky-ai/opentakeoff",
+      "description": "Free, open-source construction takeoff, estimating and bidding that runs on your computer. Add AI models from the Kentucky AI marketplace that read your drawings, or hand the same engine to your own AI agent over MCP.",
+      "stars": 995,
+      "forks": 213,
+      "open_issues": 60,
+      "created_at": "2026-06-17T02:54:38+00:00",
+      "pushed_at": "2026-12-04T06:26:17+00:00",
+      "updated_at": "2026-12-04T03:51:52+00:00",
+      "topics": [
+        "aec",
+        "ai-agent",
+        "blueprint",
+        "construction",
+        "construction-estimating",
+        "construction-tech",
+        "cost-estimation",
+        "estimating",
+        "flooring",
+        "flooring-takeoff",
+        "mcp",
+        "measurement",
+        "model-context-protocol",
+        "pdf",
+        "pdfjs",
+        "project-management",
+        "quantity-surveying",
+        "quantity-takeoff",
+        "self-hosted",
+        "takeoff"
+      ],
+      "language": "Python",
+      "license": "NOASSERTION",
+      "homepage": "https://kentucky-ai.com",
+      "html_url": "https://github.com/Kentucky-ai/opentakeoff",
+      "default_branch": "main",
+      "archived": false,
+      "search_score": 1.0,
+      "stars_7d_ago": 933,
+      "star_series": [
+        {
+          "d": "11-05",
+          "s": 902
+        },
+        {
+          "d": "11-06",
+          "s": 902
+        },
+        {
+          "d": "11-07",
+          "s": 902
+        },
+        {
+          "d": "11-08",
+          "s": 902
+        },
+        {
+          "d": "11-09",
+          "s": 902
+        },
+        {
+          "d": "11-10",
+          "s": 902
+        },
+        {
+          "d": "11-11",
+          "s": 902
+        },
+        {
+          "d": "11-12",
+          "s": 902
+        },
+        {
+          "d": "11-13",
+          "s": 902
+        },
+        {
+          "d": "11-14",
+          "s": 902
+        },
+        {
+          "d": "11-15",
+          "s": 902
+        },
+        {
+          "d": "11-16",
+          "s": 902
+        },
+        {
+          "d": "11-17",
+          "s": 902
+        },
+        {
+          "d": "11-18",
+          "s": 902
+        },
+        {
+          "d": "11-19",
+          "s": 902
+        },
+        {
+          "d": "11-20",
+          "s": 902
+        },
+        {
+          "d": "11-21",
+          "s": 902
+        },
+        {
+          "d": "11-22",
+          "s": 902
+        },
+        {
+          "d": "11-23",
+          "s": 902
+        },
+        {
+          "d": "11-24",
+          "s": 902
+        },
+        {
+          "d": "11-25",
+          "s": 902
+        },
+        {
+          "d": "11-26",
+          "s": 904
+        },
+        {
+          "d": "11-27",
+          "s": 915
+        },
+        {
+          "d": "11-28",
+          "s": 933
+        },
+        {
+          "d": "11-29",
+          "s": 944
+        },
+        {
+          "d": "11-30",
+          "s": 957
+        },
+        {
+          "d": "12-01",
+          "s": 964
+        },
+        {
+          "d": "12-02",
+          "s": 981
+        },
+        {
+          "d": "12-03",
+          "s": 994
+        },
+        {
+          "d": "12-04",
+          "s": 995
+        }
+      ]
+    },
+    "score": {
+      "score": 94.26,
+      "breakdown": {
+        "vel": 93,
+        "acc": 73,
+        "health": 86,
+        "fresh": 53,
+        "signal": 85
+      },
+      "stage": "early",
+      "stage_multiplier": 1.2,
+      "confidence": 1.0,
+      "base_score": 78.55,
+      "explanation": "opentakeoff 是 Python 开源项目，主打「Free, open-source construction takeoff, estimating and bidding that runs on your computer. Add AI models from the Kentucky AI marketplace that read your drawings, or hand the same engine to your own AI agent over MCP.」；处于增长早期，本周涨速 8.9 star/天，涨速在加快；社区健康（fork/star 比 21.4%，60 个 open issue）、项目元数据完整。"
+    }
+  },
+  {
+    "repo": {
+      "owner": "sergebulaev",
+      "name": "instagram-skills",
+      "full_name": "sergebulaev/instagram-skills",
+      "description": "Instagram marketing skills for Claude Code and Codex: captions, carousels, hooks, hashtag strategy, and a weekly plan. Draft, humanize, and publish via Publora. MIT. Content engineering by Creative Content Crafts.",
+      "stars": 998,
+      "forks": 186,
+      "open_issues": 2,
+      "created_at": "2026-07-02T04:37:03+00:00",
+      "pushed_at": "2026-12-02T01:54:08+00:00",
+      "updated_at": "2026-12-04T05:07:26+00:00",
+      "topics": [
+        "agent-skill",
+        "ai-agents",
+        "ai-marketing",
+        "captions",
+        "claude-code",
+        "claude-skills",
+        "codex",
+        "content-creation",
+        "content-engineering",
+        "hashtags",
+        "instagram",
+        "instagram-marketing",
+        "marketing-automation",
+        "openclaw-skill",
+        "publora",
+        "reels",
+        "social-media-marketing"
+      ],
+      "language": "Python",
+      "license": "MIT",
+      "homepage": "https://cccrafts.ai",
+      "html_url": "https://github.com/sergebulaev/instagram-skills",
+      "default_branch": "main",
+      "archived": false,
+      "search_score": 1.0,
+      "stars_7d_ago": 958,
+      "star_series": [
+        {
+          "d": "11-05",
+          "s": 930
+        },
+        {
+          "d": "11-06",
+          "s": 930
+        },
+        {
+          "d": "11-07",
+          "s": 930
+        },
+        {
+          "d": "11-08",
+          "s": 930
+        },
+        {
+          "d": "11-09",
+          "s": 930
+        },
+        {
+          "d": "11-10",
+          "s": 930
+        },
+        {
+          "d": "11-11",
+          "s": 930
+        },
+        {
+          "d": "11-12",
+          "s": 930
+        },
+        {
+          "d": "11-13",
+          "s": 930
+        },
+        {
+          "d": "11-14",
+          "s": 930
+        },
+        {
+          "d": "11-15",
+          "s": 930
+        },
+        {
+          "d": "11-16",
+          "s": 930
+        },
+        {
+          "d": "11-17",
+          "s": 930
+        },
+        {
+          "d": "11-18",
+          "s": 930
+        },
+        {
+          "d": "11-19",
+          "s": 930
+        },
+        {
+          "d": "11-20",
+          "s": 930
+        },
+        {
+          "d": "11-21",
+          "s": 930
+        },
+        {
+          "d": "11-22",
+          "s": 930
+        },
+        {
+          "d": "11-23",
+          "s": 930
+        },
+        {
+          "d": "11-24",
+          "s": 930
+        },
+        {
+          "d": "11-25",
+          "s": 936
+        },
+        {
+          "d": "11-26",
+          "s": 946
+        },
+        {
+          "d": "11-27",
+          "s": 952
+        },
+        {
+          "d": "11-28",
+          "s": 958
+        },
+        {
+          "d": "11-29",
+          "s": 968
+        },
+        {
+          "d": "11-30",
+          "s": 976
+        },
+        {
+          "d": "12-01",
+          "s": 983
+        },
+        {
+          "d": "12-02",
+          "s": 992
+        },
+        {
+          "d": "12-03",
+          "s": 995
+        },
+        {
+          "d": "12-04",
+          "s": 998
+        }
+      ]
+    },
+    "score": {
+      "score": 88.69,
+      "breakdown": {
+        "vel": 77,
+        "acc": 61,
+        "health": 100,
+        "fresh": 58,
+        "signal": 85
+      },
+      "stage": "early",
+      "stage_multiplier": 1.2,
+      "confidence": 1.0,
+      "base_score": 73.91,
+      "explanation": "instagram-skills 是 Python 开源项目，主打「Instagram marketing skills for Claude Code and Codex: captions, carousels, hooks, hashtag strategy, and a weekly plan. Draft, humanize, and publish via Publora. MIT. Content engineering by Creative Content Crafts.」；处于增长早期，本周涨速 5.7 star/天；社区健康（fork/star 比 18.6%，2 个 open issue）、项目元数据完整。"
+    }
+  },
+  {
+    "repo": {
+      "owner": "GaelQuinta",
+      "name": "minecraft-metal-shaders",
+      "full_name": "GaelQuinta/minecraft-metal-shaders",
+      "description": "Native Metal shaders for Minecraft Java on Apple Silicon Macs: shadows, volumetric clouds, god rays, reflective water, HDR. A fork of mcopt.",
+      "stars": 200,
+      "forks": 24,
+      "open_issues": 9,
+      "created_at": "2026-10-12T02:38:33+00:00",
+      "pushed_at": "2026-11-29T23:58:52+00:00",
+      "updated_at": "2026-12-04T01:52:31+00:00",
+      "topics": [],
+      "language": "Java",
+      "license": "Apache-2.0",
+      "homepage": null,
+      "html_url": "https://github.com/GaelQuinta/minecraft-metal-shaders",
+      "default_branch": "main",
+      "archived": false,
+      "search_score": 1.0,
+      "stars_7d_ago": 187,
+      "star_series": [
+        {
+          "d": "11-05",
+          "s": 172
+        },
+        {
+          "d": "11-06",
+          "s": 172
+        },
+        {
+          "d": "11-07",
+          "s": 172
+        },
+        {
+          "d": "11-08",
+          "s": 172
+        },
+        {
+          "d": "11-09",
+          "s": 172
+        },
+        {
+          "d": "11-10",
+          "s": 172
+        },
+        {
+          "d": "11-11",
+          "s": 172
+        },
+        {
+          "d": "11-12",
+          "s": 172
+        },
+        {
+          "d": "11-13",
+          "s": 172
+        },
+        {
+          "d": "11-14",
+          "s": 172
+        },
+        {
+          "d": "11-15",
+          "s": 172
+        },
+        {
+          "d": "11-16",
+          "s": 172
+        },
+        {
+          "d": "11-17",
+          "s": 172
+        },
+        {
+          "d": "11-18",
+          "s": 172
+        },
+        {
+          "d": "11-19",
+          "s": 172
+        },
+        {
+          "d": "11-20",
+          "s": 172
+        },
+        {
+          "d": "11-21",
+          "s": 172
+        },
+        {
+          "d": "11-22",
+          "s": 172
+        },
+        {
+          "d": "11-23",
+          "s": 172
+        },
+        {
+          "d": "11-24",
+          "s": 172
+        },
+        {
+          "d": "11-25",
+          "s": 172
+        },
+        {
+          "d": "11-26",
+          "s": 177
+        },
+        {
+          "d": "11-27",
+          "s": 184
+        },
+        {
+          "d": "11-28",
+          "s": 187
+        },
+        {
+          "d": "11-29",
+          "s": 189
+        },
+        {
+          "d": "11-30",
+          "s": 192
+        },
+        {
+          "d": "12-01",
+          "s": 195
+        },
+        {
+          "d": "12-02",
+          "s": 199
+        },
+        {
+          "d": "12-03",
+          "s": 199
+        },
+        {
+          "d": "12-04",
+          "s": 200
+        }
+      ]
+    },
+    "score": {
+      "score": 68.52,
+      "breakdown": {
+        "vel": 43,
+        "acc": 47,
+        "health": 86,
+        "fresh": 85,
+        "signal": 55
+      },
+      "stage": "early",
+      "stage_multiplier": 1.2,
+      "confidence": 1.0,
+      "base_score": 57.1,
+      "explanation": "minecraft-metal-shaders 是 Java 开源项目，主打「Native Metal shaders for Minecraft Java on Apple Silicon Macs: shadows, volumetric clouds, god rays, reflective water, HDR. A fork of mcopt.」；处于增长早期，本周涨速 1.9 star/天；社区健康（fork/star 比 12.0%，9 个 open issue）、开发活跃。"
+    }
+  },
+  {
+    "repo": {
+      "owner": "microsoft",
+      "name": "Agensh",
+      "full_name": "microsoft/Agensh",
+      "description": "Multiagent Intelligence at Scale",
+      "stars": 1000,
+      "forks": 124,
+      "open_issues": 6,
+      "created_at": "2026-08-27T02:56:13+00:00",
+      "pushed_at": "2026-12-03T08:41:27+00:00",
+      "updated_at": "2026-12-03T07:52:13+00:00",
+      "topics": [],
+      "language": "Python",
+      "license": "MIT",
+      "homepage": "https://aka.ms/Agensh",
+      "html_url": "https://github.com/microsoft/Agensh",
+      "default_branch": "main",
+      "archived": false,
+      "search_score": 1.0,
+      "stars_7d_ago": 986,
+      "star_series": [
+        {
+          "d": "11-05",
+          "s": 958
+        },
+        {
+          "d": "11-06",
+          "s": 958
+        },
+        {
+          "d": "11-07",
+          "s": 958
+        },
+        {
+          "d": "11-08",
+          "s": 958
+        },
+        {
+          "d": "11-09",
+          "s": 958
+        },
+        {
+          "d": "11-10",
+          "s": 958
+        },
+        {
+          "d": "11-11",
+          "s": 958
+        },
+        {
+          "d": "11-12",
+          "s": 958
+        },
+        {
+          "d": "11-13",
+          "s": 958
+        },
+        {
+          "d": "11-14",
+          "s": 958
+        },
+        {
+          "d": "11-15",
+          "s": 958
+        },
+        {
+          "d": "11-16",
+          "s": 958
+        },
+        {
+          "d": "11-17",
+          "s": 958
+        },
+        {
+          "d": "11-18",
+          "s": 958
+        },
+        {
+          "d": "11-19",
+          "s": 958
+        },
+        {
+          "d": "11-20",
+          "s": 958
+        },
+        {
+          "d": "11-21",
+          "s": 958
+        },
+        {
+          "d": "11-22",
+          "s": 958
+        },
+        {
+          "d": "11-23",
+          "s": 958
+        },
+        {
+          "d": "11-24",
+          "s": 964
+        },
+        {
+          "d": "11-25",
+          "s": 973
+        },
+        {
+          "d": "11-26",
+          "s": 979
+        },
+        {
+          "d": "11-27",
+          "s": 983
+        },
+        {
+          "d": "11-28",
+          "s": 986
+        },
+        {
+          "d": "11-29",
+          "s": 991
+        },
+        {
+          "d": "11-30",
+          "s": 993
+        },
+        {
+          "d": "12-01",
+          "s": 995
+        },
+        {
+          "d": "12-02",
+          "s": 998
+        },
+        {
+          "d": "12-03",
+          "s": 1000
+        },
+        {
+          "d": "12-04",
+          "s": 1000
+        }
+      ]
+    },
+    "score": {
+      "score": 67.88,
+      "breakdown": {
+        "vel": 45,
+        "acc": 38,
+        "health": 99,
+        "fresh": 73,
+        "signal": 70
+      },
+      "stage": "early",
+      "stage_multiplier": 1.2,
+      "confidence": 1.0,
+      "base_score": 56.56,
+      "explanation": "Agensh 是 Python 开源项目，主打「Multiagent Intelligence at Scale」；处于增长早期，本周涨速 2.0 star/天；社区健康（fork/star 比 12.4%，6 个 open issue）、开发活跃。"
     }
   }
 ]
