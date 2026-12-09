@@ -1,160 +1,328 @@
 [
   {
     "repo": {
-      "owner": "sherwinvishesh",
-      "name": "clara",
-      "full_name": "sherwinvishesh/clara",
-      "description": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
-      "stars": 995,
-      "forks": 164,
-      "open_issues": 5,
-      "created_at": "2026-11-26T23:46:06+00:00",
-      "pushed_at": "2026-12-08T07:02:13+00:00",
-      "updated_at": "2026-12-08T16:38:11+00:00",
+      "owner": "antfu",
+      "name": "img-auto-parallax",
+      "full_name": "antfu/img-auto-parallax",
+      "description": "An <img> drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device.",
+      "stars": 1000,
+      "forks": 45,
+      "open_issues": 6,
+      "created_at": "2026-11-30T07:59:14+00:00",
+      "pushed_at": "2026-12-03T02:48:14+00:00",
+      "updated_at": "2026-12-09T19:31:51+00:00",
       "topics": [
-        "agile",
-        "ai-agents",
-        "claude-code",
-        "cli",
-        "codex",
-        "coding-agents",
-        "developer-tools",
-        "git-worktree",
-        "kanban",
-        "markdown",
-        "mcp",
-        "model-context-protocol",
-        "project-management",
-        "typescript"
+        "depth-estimation",
+        "photo-gallery",
+        "vgpu",
+        "webcomponents",
+        "webgl",
+        "webgpu"
       ],
       "language": "TypeScript",
-      "license": "Apache-2.0",
-      "homepage": "https://sherwinvishesh.github.io/clara/",
-      "html_url": "https://github.com/sherwinvishesh/clara",
+      "license": "MIT",
+      "homepage": "https://img-auto-parallax.vercel.app",
+      "html_url": "https://github.com/antfu/img-auto-parallax",
       "default_branch": "main",
       "archived": false,
       "search_score": 1.0,
-      "stars_7d_ago": 740,
+      "stars_7d_ago": 833,
       "star_series": [
         {
-          "d": "11-09",
-          "s": 740
-        },
-        {
           "d": "11-10",
-          "s": 740
+          "s": 755
         },
         {
           "d": "11-11",
-          "s": 740
+          "s": 755
         },
         {
           "d": "11-12",
-          "s": 740
+          "s": 755
         },
         {
           "d": "11-13",
-          "s": 740
+          "s": 755
         },
         {
           "d": "11-14",
-          "s": 740
+          "s": 755
         },
         {
           "d": "11-15",
-          "s": 740
+          "s": 755
         },
         {
           "d": "11-16",
-          "s": 740
+          "s": 755
         },
         {
           "d": "11-17",
-          "s": 740
+          "s": 755
         },
         {
           "d": "11-18",
-          "s": 740
+          "s": 755
         },
         {
           "d": "11-19",
-          "s": 740
+          "s": 755
         },
         {
           "d": "11-20",
-          "s": 740
+          "s": 755
         },
         {
           "d": "11-21",
-          "s": 740
+          "s": 755
         },
         {
           "d": "11-22",
-          "s": 740
+          "s": 755
         },
         {
           "d": "11-23",
-          "s": 740
+          "s": 755
         },
         {
           "d": "11-24",
-          "s": 740
+          "s": 755
         },
         {
           "d": "11-25",
-          "s": 740
+          "s": 755
         },
         {
           "d": "11-26",
-          "s": 740
+          "s": 755
         },
         {
           "d": "11-27",
-          "s": 740
+          "s": 755
         },
         {
           "d": "11-28",
-          "s": 740
+          "s": 755
         },
         {
           "d": "11-29",
-          "s": 740
+          "s": 755
         },
         {
           "d": "11-30",
-          "s": 740
+          "s": 755
         },
         {
           "d": "12-01",
-          "s": 740
+          "s": 755
         },
         {
           "d": "12-02",
-          "s": 740
+          "s": 755
         },
         {
           "d": "12-03",
-          "s": 781
+          "s": 833
         },
         {
           "d": "12-04",
-          "s": 845
+          "s": 890
         },
         {
           "d": "12-05",
-          "s": 945
+          "s": 912
         },
         {
           "d": "12-06",
-          "s": 966
+          "s": 930
         },
         {
           "d": "12-07",
-          "s": 986
+          "s": 968
         },
         {
           "d": "12-08",
-          "s": 995
+          "s": 986
+        },
+        {
+          "d": "12-09",
+          "s": 1000
+        }
+      ]
+    },
+    "score": {
+      "score": 100.0,
+      "breakdown": {
+        "vel": 93,
+        "acc": 76,
+        "health": 73,
+        "fresh": 98,
+        "signal": 85
+      },
+      "stage": "early",
+      "stage_multiplier": 1.2,
+      "confidence": 1.0,
+      "base_score": 84.01,
+      "explanation": "img-auto-parallax 是 TypeScript 开源项目，主打「An <img> drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device.」；处于增长早期，本周涨速 24 star/天，涨速在加快；社区健康（fork/star 比 4.5%，6 个 open issue）、项目元数据完整、开发活跃。"
+    }
+  },
+  {
+    "repo": {
+      "owner": "Henglie",
+      "name": "Evihcra",
+      "full_name": "Henglie/Evihcra",
+      "description": "不压缩包 Evihcra：生成更大的标准压缩包，不填充无效数据。C++ / Win32 + GDI+ / CLI。",
+      "stars": 998,
+      "forks": 59,
+      "open_issues": 11,
+      "created_at": "2026-11-28T11:45:22+00:00",
+      "pushed_at": "2026-12-09T14:38:31+00:00",
+      "updated_at": "2026-12-09T19:09:24+00:00",
+      "topics": [
+        "7z",
+        "anti-compression",
+        "archiver",
+        "cli",
+        "compression",
+        "cpp",
+        "deflate",
+        "educational",
+        "encryption",
+        "gdi-plus",
+        "huffman-coding",
+        "lzma2",
+        "win32",
+        "zip",
+        "zip64"
+      ],
+      "language": "C++",
+      "license": "Apache-2.0",
+      "homepage": null,
+      "html_url": "https://github.com/Henglie/Evihcra",
+      "default_branch": "main",
+      "archived": false,
+      "search_score": 1.0,
+      "stars_7d_ago": 766,
+      "star_series": [
+        {
+          "d": "11-10",
+          "s": 766
+        },
+        {
+          "d": "11-11",
+          "s": 766
+        },
+        {
+          "d": "11-12",
+          "s": 766
+        },
+        {
+          "d": "11-13",
+          "s": 766
+        },
+        {
+          "d": "11-14",
+          "s": 766
+        },
+        {
+          "d": "11-15",
+          "s": 766
+        },
+        {
+          "d": "11-16",
+          "s": 766
+        },
+        {
+          "d": "11-17",
+          "s": 766
+        },
+        {
+          "d": "11-18",
+          "s": 766
+        },
+        {
+          "d": "11-19",
+          "s": 766
+        },
+        {
+          "d": "11-20",
+          "s": 766
+        },
+        {
+          "d": "11-21",
+          "s": 766
+        },
+        {
+          "d": "11-22",
+          "s": 766
+        },
+        {
+          "d": "11-23",
+          "s": 766
+        },
+        {
+          "d": "11-24",
+          "s": 766
+        },
+        {
+          "d": "11-25",
+          "s": 766
+        },
+        {
+          "d": "11-26",
+          "s": 766
+        },
+        {
+          "d": "11-27",
+          "s": 766
+        },
+        {
+          "d": "11-28",
+          "s": 766
+        },
+        {
+          "d": "11-29",
+          "s": 766
+        },
+        {
+          "d": "11-30",
+          "s": 766
+        },
+        {
+          "d": "12-01",
+          "s": 766
+        },
+        {
+          "d": "12-02",
+          "s": 766
+        },
+        {
+          "d": "12-03",
+          "s": 766
+        },
+        {
+          "d": "12-04",
+          "s": 766
+        },
+        {
+          "d": "12-05",
+          "s": 766
+        },
+        {
+          "d": "12-06",
+          "s": 766
+        },
+        {
+          "d": "12-07",
+          "s": 804
+        },
+        {
+          "d": "12-08",
+          "s": 920
+        },
+        {
+          "d": "12-09",
+          "s": 998
         }
       ]
     },
@@ -163,709 +331,512 @@
       "breakdown": {
         "vel": 100,
         "acc": 99,
-        "health": 99,
+        "health": 77,
         "fresh": 97,
-        "signal": 100
+        "signal": 70
       },
       "stage": "early",
       "stage_multiplier": 1.2,
       "confidence": 1.0,
-      "base_score": 99.25,
-      "explanation": "clara 是 TypeScript 开源项目，主打「Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.」；处于增长早期，本周涨速 36 star/天，涨速在加快；社区健康（fork/star 比 16.5%，5 个 open issue）、项目元数据完整、开发活跃。"
+      "base_score": 90.92,
+      "explanation": "Evihcra 是 C++ 开源项目，主打「不压缩包 Evihcra：生成更大的标准压缩包，不填充无效数据。C++ / Win32 + GDI+ / CLI。」；处于增长早期，本周涨速 33 star/天，涨速在加快；社区健康（fork/star 比 5.9%，11 个 open issue）、开发活跃。"
     }
   },
   {
     "repo": {
-      "owner": "uernamezzj",
-      "name": "WorkBuddy-Prompt-Patcher",
-      "full_name": "uernamezzj/WorkBuddy-Prompt-Patcher",
-      "description": "WorkBuddy desktop client system prompt backup/patching/customization tool",
-      "stars": 997,
-      "forks": 304,
-      "open_issues": 2,
-      "created_at": "2026-07-23T11:39:33+00:00",
-      "pushed_at": "2026-12-07T04:33:29+00:00",
-      "updated_at": "2026-12-08T17:09:09+00:00",
-      "topics": [],
+      "owner": "phuryn",
+      "name": "product-engineering",
+      "full_name": "phuryn/product-engineering",
+      "description": "38 agent skills from shipping four live products: decide what to build, build it with Claude Code or Codex, have a second model review it, release it.",
+      "stars": 996,
+      "forks": 120,
+      "open_issues": 0,
+      "created_at": "2026-10-29T11:32:54+00:00",
+      "pushed_at": "2026-12-09T17:09:12+00:00",
+      "updated_at": "2026-12-09T14:08:35+00:00",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "claude-code-marketplace",
+        "claude-code-plugins",
+        "claude-skills",
+        "codex",
+        "cursor",
+        "product-engineering",
+        "product-management"
+      ],
       "language": "Python",
-      "license": null,
-      "homepage": null,
-      "html_url": "https://github.com/uernamezzj/WorkBuddy-Prompt-Patcher",
+      "license": "MIT",
+      "homepage": "https://www.productcompass.pm/p/product-engineering-skills",
+      "html_url": "https://github.com/phuryn/product-engineering",
       "default_branch": "main",
       "archived": false,
       "search_score": 1.0,
-      "stars_7d_ago": 917,
+      "stars_7d_ago": 937,
       "star_series": [
         {
-          "d": "11-09",
-          "s": 917
-        },
-        {
           "d": "11-10",
-          "s": 917
+          "s": 937
         },
         {
           "d": "11-11",
-          "s": 917
+          "s": 937
         },
         {
           "d": "11-12",
-          "s": 917
+          "s": 937
         },
         {
           "d": "11-13",
-          "s": 917
+          "s": 937
         },
         {
           "d": "11-14",
-          "s": 917
+          "s": 937
         },
         {
           "d": "11-15",
-          "s": 917
+          "s": 937
         },
         {
           "d": "11-16",
-          "s": 917
+          "s": 937
         },
         {
           "d": "11-17",
-          "s": 917
+          "s": 937
         },
         {
           "d": "11-18",
-          "s": 917
+          "s": 937
         },
         {
           "d": "11-19",
-          "s": 917
+          "s": 937
         },
         {
           "d": "11-20",
-          "s": 917
+          "s": 937
         },
         {
           "d": "11-21",
-          "s": 917
+          "s": 937
         },
         {
           "d": "11-22",
-          "s": 917
+          "s": 937
         },
         {
           "d": "11-23",
-          "s": 917
+          "s": 937
         },
         {
           "d": "11-24",
-          "s": 917
+          "s": 937
         },
         {
           "d": "11-25",
-          "s": 917
+          "s": 937
         },
         {
           "d": "11-26",
-          "s": 917
+          "s": 937
         },
         {
           "d": "11-27",
-          "s": 917
+          "s": 937
         },
         {
           "d": "11-28",
-          "s": 917
+          "s": 937
         },
         {
           "d": "11-29",
-          "s": 917
+          "s": 937
         },
         {
           "d": "11-30",
-          "s": 917
+          "s": 937
         },
         {
           "d": "12-01",
-          "s": 917
+          "s": 937
         },
         {
           "d": "12-02",
-          "s": 917
+          "s": 937
         },
         {
           "d": "12-03",
-          "s": 917
+          "s": 937
         },
         {
           "d": "12-04",
-          "s": 917
+          "s": 937
         },
         {
           "d": "12-05",
-          "s": 917
+          "s": 959
         },
         {
           "d": "12-06",
-          "s": 929
+          "s": 969
         },
         {
           "d": "12-07",
-          "s": 960
+          "s": 983
         },
         {
           "d": "12-08",
-          "s": 997
+          "s": 995
+        },
+        {
+          "d": "12-09",
+          "s": 996
         }
       ]
     },
     "score": {
-      "score": 83.23,
+      "score": 100.0,
       "breakdown": {
-        "vel": 71,
+        "vel": 65,
         "acc": 99,
         "health": 100,
-        "fresh": 62,
-        "signal": 35
+        "fresh": 89,
+        "signal": 85
       },
-      "stage": "mid_early",
-      "stage_multiplier": 1.1,
+      "stage": "early",
+      "stage_multiplier": 1.2,
       "confidence": 1.0,
-      "base_score": 75.66,
-      "explanation": "WorkBuddy-Prompt-Patcher 是 Python 开源项目，主打「WorkBuddy desktop client system prompt backup/patching/customization tool」；处于中早期增长，本周涨速 11 star/天，涨速在加快；社区健康（fork/star 比 30.5%，2 个 open issue）。"
+      "base_score": 84.83,
+      "explanation": "product-engineering 是 Python 开源项目，主打「38 agent skills from shipping four live products: decide what to build, build it with Claude Code or Codex, have a second model review it, release it.」；处于增长早期，本周涨速 8.4 star/天，涨速在加快；社区健康（fork/star 比 12.0%，0 个 open issue）、项目元数据完整、开发活跃。"
     }
   },
   {
     "repo": {
-      "owner": "ThinkWatchProject",
-      "name": "ThinkWatch-Lite",
-      "full_name": "ThinkWatchProject/ThinkWatch-Lite",
-      "description": "Local gateway for Claude Code, Codex and other AI clients on macOS, Windows and Linux: switch upstreams without touching clients, keep API keys from relays, cut off malicious tool calls, trace every request.",
+      "owner": "xiaoerofficial021-collab",
+      "name": "FlowHMR-Windows",
+      "full_name": "xiaoerofficial021-collab/FlowHMR-Windows",
+      "description": "FlowHMR for Windows: video-based motion capture, 3D preview, and motion export.",
       "stars": 1000,
-      "forks": 8,
-      "open_issues": 1,
-      "created_at": "2026-09-12T13:48:15+00:00",
-      "pushed_at": "2026-12-07T10:46:23+00:00",
-      "updated_at": "2026-12-07T07:01:27+00:00",
-      "topics": [
-        "ai-gateway",
-        "anthropic",
-        "claude-code",
-        "codex",
-        "cost-monitoring",
-        "cost-tracking",
-        "cross-platform",
-        "linux",
-        "llm-cost",
-        "llm-gateway",
-        "llm-observability",
-        "llm-proxy",
-        "llm-usage",
-        "macos",
-        "openai",
-        "secret-redaction",
-        "system-tray",
-        "token-usage",
-        "usage-tracking",
-        "windows"
-      ],
-      "language": "TypeScript",
-      "license": "MIT",
-      "homepage": "https://thinkwat.ch/lite/",
-      "html_url": "https://github.com/ThinkWatchProject/ThinkWatch-Lite",
+      "forks": 95,
+      "open_issues": 9,
+      "created_at": "2026-11-09T06:00:11+00:00",
+      "pushed_at": "2026-12-03T13:45:12+00:00",
+      "updated_at": "2026-12-09T19:01:34+00:00",
+      "topics": [],
+      "language": "Python",
+      "license": "Apache-2.0",
+      "homepage": null,
+      "html_url": "https://github.com/xiaoerofficial021-collab/FlowHMR-Windows",
       "default_branch": "main",
       "archived": false,
       "search_score": 1.0,
-      "stars_7d_ago": 964,
+      "stars_7d_ago": 928,
       "star_series": [
         {
-          "d": "11-09",
-          "s": 922
-        },
-        {
           "d": "11-10",
-          "s": 922
+          "s": 844
         },
         {
           "d": "11-11",
-          "s": 922
+          "s": 844
         },
         {
           "d": "11-12",
-          "s": 930
+          "s": 844
         },
         {
           "d": "11-13",
-          "s": 937
+          "s": 844
         },
         {
           "d": "11-14",
-          "s": 937
+          "s": 844
         },
         {
           "d": "11-15",
-          "s": 937
+          "s": 844
         },
         {
           "d": "11-16",
-          "s": 937
+          "s": 844
         },
         {
           "d": "11-17",
-          "s": 938
+          "s": 844
         },
         {
           "d": "11-18",
-          "s": 939
+          "s": 844
         },
         {
           "d": "11-19",
-          "s": 940
+          "s": 844
         },
         {
           "d": "11-20",
-          "s": 940
+          "s": 844
         },
         {
           "d": "11-21",
-          "s": 940
+          "s": 844
         },
         {
           "d": "11-22",
-          "s": 941
+          "s": 844
         },
         {
           "d": "11-23",
-          "s": 948
+          "s": 844
         },
         {
           "d": "11-24",
-          "s": 950
+          "s": 844
         },
         {
           "d": "11-25",
-          "s": 950
+          "s": 844
         },
         {
           "d": "11-26",
-          "s": 950
+          "s": 844
         },
         {
           "d": "11-27",
-          "s": 951
+          "s": 844
         },
         {
           "d": "11-28",
-          "s": 954
+          "s": 844
         },
         {
           "d": "11-29",
+          "s": 845
+        },
+        {
+          "d": "11-30",
+          "s": 873
+        },
+        {
+          "d": "12-01",
+          "s": 889
+        },
+        {
+          "d": "12-02",
+          "s": 908
+        },
+        {
+          "d": "12-03",
+          "s": 928
+        },
+        {
+          "d": "12-04",
+          "s": 947
+        },
+        {
+          "d": "12-05",
+          "s": 955
+        },
+        {
+          "d": "12-06",
           "s": 962
         },
         {
-          "d": "11-30",
-          "s": 963
-        },
-        {
-          "d": "12-01",
-          "s": 964
-        },
-        {
-          "d": "12-02",
-          "s": 964
-        },
-        {
-          "d": "12-03",
-          "s": 999
-        },
-        {
-          "d": "12-04",
-          "s": 999
-        },
-        {
-          "d": "12-05",
-          "s": 1000
-        },
-        {
-          "d": "12-06",
-          "s": 1000
-        },
-        {
           "d": "12-07",
-          "s": 1000
+          "s": 971
         },
         {
           "d": "12-08",
+          "s": 981
+        },
+        {
+          "d": "12-09",
           "s": 1000
         }
       ]
     },
     "score": {
-      "score": 80.38,
+      "score": 81.17,
       "breakdown": {
-        "vel": 51,
-        "acc": 83,
-        "health": 62,
-        "fresh": 76,
-        "signal": 85
+        "vel": 70,
+        "acc": 46,
+        "health": 90,
+        "fresh": 92,
+        "signal": 55
       },
       "stage": "early",
       "stage_multiplier": 1.2,
       "confidence": 1.0,
-      "base_score": 66.98,
-      "explanation": "ThinkWatch-Lite 是 TypeScript 开源项目，主打「Local gateway for Claude Code, Codex and other AI clients on macOS, Windows and Linux: switch upstreams without touching clients, keep API keys from relays, cut off malicious tool calls, trace every request.」；处于增长早期，本周涨速 5.1 star/天，涨速在加快；项目元数据完整、开发活跃。"
+      "base_score": 67.64,
+      "explanation": "FlowHMR-Windows 是 Python 开源项目，主打「FlowHMR for Windows: video-based motion capture, 3D preview, and motion export.」；处于增长早期，本周涨速 10 star/天；社区健康（fork/star 比 9.5%，9 个 open issue）、开发活跃。"
     }
   },
   {
     "repo": {
-      "owner": "Johnson-Durui",
-      "name": "Companion-Space",
-      "full_name": "Johnson-Durui/Companion-Space",
-      "description": "Local-first 1v1 anime AI tutor — 1 API key or local sub (Antigravity/Codex/Ollama), 16 tutors (4 Flow HD 720p), online/offline mode, Qwen3-TTS, interactive board & live 40-min robotics demo. 本地二次元1v1 AI导师。",
-      "stars": 1000,
-      "forks": 111,
-      "open_issues": 0,
-      "created_at": "2026-08-18T13:35:32+00:00",
-      "pushed_at": "2026-12-05T07:52:37+00:00",
-      "updated_at": "2026-12-08T10:04:51+00:00",
+      "owner": "umputun",
+      "name": "revdiff",
+      "full_name": "umputun/revdiff",
+      "description": "TUI for reviewing diffs, files, and documents with inline annotations",
+      "stars": 995,
+      "forks": 113,
+      "open_issues": 2,
+      "created_at": "2026-04-01T07:59:06+00:00",
+      "pushed_at": "2026-12-09T07:56:37+00:00",
+      "updated_at": "2026-12-09T14:47:15+00:00",
       "topics": [
-        "ai-companion",
-        "ai-tutor",
-        "anime-avatar",
-        "fastapi",
-        "fsrs",
-        "local-first",
-        "rag",
-        "react",
-        "self-hosted",
-        "video-avatar",
-        "voice-ai"
+        "agentic-workflow",
+        "claude-code",
+        "code-review",
+        "diff",
+        "tui"
       ],
-      "language": "Python",
-      "license": "Apache-2.0",
-      "homepage": "https://johnson-durui.github.io/Companion-Space/",
-      "html_url": "https://github.com/Johnson-Durui/Companion-Space",
-      "default_branch": "main",
+      "language": "Go",
+      "license": "MIT",
+      "homepage": "https://revdiff.com",
+      "html_url": "https://github.com/umputun/revdiff",
+      "default_branch": "master",
       "archived": false,
       "search_score": 1.0,
-      "stars_7d_ago": 931,
+      "stars_7d_ago": 977,
       "star_series": [
         {
-          "d": "11-09",
-          "s": 717
-        },
-        {
           "d": "11-10",
-          "s": 717
+          "s": 950
         },
         {
           "d": "11-11",
-          "s": 717
+          "s": 950
         },
         {
           "d": "11-12",
-          "s": 717
+          "s": 950
         },
         {
           "d": "11-13",
-          "s": 717
-        },
-        {
-          "d": "11-14",
-          "s": 717
-        },
-        {
-          "d": "11-15",
-          "s": 717
-        },
-        {
-          "d": "11-16",
-          "s": 717
-        },
-        {
-          "d": "11-17",
-          "s": 717
-        },
-        {
-          "d": "11-18",
-          "s": 717
-        },
-        {
-          "d": "11-19",
-          "s": 717
-        },
-        {
-          "d": "11-20",
-          "s": 717
-        },
-        {
-          "d": "11-21",
-          "s": 717
-        },
-        {
-          "d": "11-22",
-          "s": 717
-        },
-        {
-          "d": "11-23",
-          "s": 717
-        },
-        {
-          "d": "11-24",
-          "s": 717
-        },
-        {
-          "d": "11-25",
-          "s": 717
-        },
-        {
-          "d": "11-26",
-          "s": 745
-        },
-        {
-          "d": "11-27",
-          "s": 795
-        },
-        {
-          "d": "11-28",
-          "s": 840
-        },
-        {
-          "d": "11-29",
-          "s": 875
-        },
-        {
-          "d": "11-30",
-          "s": 918
-        },
-        {
-          "d": "12-01",
-          "s": 922
-        },
-        {
-          "d": "12-02",
-          "s": 931
-        },
-        {
-          "d": "12-03",
-          "s": 935
-        },
-        {
-          "d": "12-04",
-          "s": 942
-        },
-        {
-          "d": "12-05",
           "s": 952
         },
         {
-          "d": "12-06",
+          "d": "11-14",
+          "s": 952
+        },
+        {
+          "d": "11-15",
+          "s": 952
+        },
+        {
+          "d": "11-16",
           "s": 954
         },
         {
+          "d": "11-17",
+          "s": 954
+        },
+        {
+          "d": "11-18",
+          "s": 957
+        },
+        {
+          "d": "11-19",
+          "s": 960
+        },
+        {
+          "d": "11-20",
+          "s": 963
+        },
+        {
+          "d": "11-21",
+          "s": 964
+        },
+        {
+          "d": "11-22",
+          "s": 965
+        },
+        {
+          "d": "11-23",
+          "s": 966
+        },
+        {
+          "d": "11-24",
+          "s": 968
+        },
+        {
+          "d": "11-25",
+          "s": 969
+        },
+        {
+          "d": "11-26",
+          "s": 972
+        },
+        {
+          "d": "11-27",
+          "s": 972
+        },
+        {
+          "d": "11-28",
+          "s": 972
+        },
+        {
+          "d": "11-29",
+          "s": 974
+        },
+        {
+          "d": "11-30",
+          "s": 974
+        },
+        {
+          "d": "12-01",
+          "s": 974
+        },
+        {
+          "d": "12-02",
+          "s": 976
+        },
+        {
+          "d": "12-03",
+          "s": 977
+        },
+        {
+          "d": "12-04",
+          "s": 977
+        },
+        {
+          "d": "12-05",
+          "s": 978
+        },
+        {
+          "d": "12-06",
+          "s": 981
+        },
+        {
           "d": "12-07",
-          "s": 987
+          "s": 982
         },
         {
           "d": "12-08",
-          "s": 1000
+          "s": 993
+        },
+        {
+          "d": "12-09",
+          "s": 995
         }
       ]
     },
     "score": {
-      "score": 76.57,
+      "score": 70.67,
       "breakdown": {
-        "vel": 67,
-        "acc": 34,
-        "health": 97,
-        "fresh": 69,
-        "signal": 100
+        "vel": 37,
+        "acc": 86,
+        "health": 98,
+        "fresh": 31,
+        "signal": 85
       },
       "stage": "early",
       "stage_multiplier": 1.2,
       "confidence": 1.0,
-      "base_score": 63.81,
-      "explanation": "Companion-Space 是 Python 开源项目，主打「Local-first 1v1 anime AI tutor — 1 API key or local sub (Antigravity/Codex/Ollama), 16 tutors (4 Flow HD 720p), online/offline mode, Qwen3-TTS, interactive board & live 40-min robotics demo. 本地二次元1v1 AI导师。」；处于增长早期，本周涨速 9.9 star/天；社区健康（fork/star 比 11.1%，0 个 open issue）、项目元数据完整。"
-    }
-  },
-  {
-    "repo": {
-      "owner": "ZingerLittleBee",
-      "name": "Heeler",
-      "full_name": "ZingerLittleBee/Heeler",
-      "description": "iPhone & iPad agent console for Claude Code, Codex and other coding agents on your own machines, over SSH. Works with Herdr TUI, Herdr desktop (Herdr Core), Tmux and Rex. Free and open source.",
-      "stars": 1000,
-      "forks": 118,
-      "open_issues": 29,
-      "created_at": "2026-07-18T01:49:37+00:00",
-      "pushed_at": "2026-12-08T14:24:16+00:00",
-      "updated_at": "2026-12-08T16:36:00+00:00",
-      "topics": [
-        "claude-code",
-        "codex",
-        "coding-agents",
-        "herdr",
-        "herdr-core",
-        "herdr-desktop",
-        "herdr-plugin",
-        "ios",
-        "ipad",
-        "iphone",
-        "libghostty",
-        "live-activities",
-        "opencode",
-        "push-notifications",
-        "rex",
-        "ssh",
-        "ssh-client",
-        "swift",
-        "terminal",
-        "tmux"
-      ],
-      "language": "Swift",
-      "license": "Apache-2.0",
-      "homepage": "https://heelerapp.com",
-      "html_url": "https://github.com/ZingerLittleBee/Heeler",
-      "default_branch": "main",
-      "archived": false,
-      "search_score": 1.0,
-      "stars_7d_ago": 982,
-      "star_series": [
-        {
-          "d": "11-09",
-          "s": 982
-        },
-        {
-          "d": "11-10",
-          "s": 982
-        },
-        {
-          "d": "11-11",
-          "s": 982
-        },
-        {
-          "d": "11-12",
-          "s": 982
-        },
-        {
-          "d": "11-13",
-          "s": 982
-        },
-        {
-          "d": "11-14",
-          "s": 982
-        },
-        {
-          "d": "11-15",
-          "s": 982
-        },
-        {
-          "d": "11-16",
-          "s": 982
-        },
-        {
-          "d": "11-17",
-          "s": 982
-        },
-        {
-          "d": "11-18",
-          "s": 982
-        },
-        {
-          "d": "11-19",
-          "s": 982
-        },
-        {
-          "d": "11-20",
-          "s": 982
-        },
-        {
-          "d": "11-21",
-          "s": 982
-        },
-        {
-          "d": "11-22",
-          "s": 982
-        },
-        {
-          "d": "11-23",
-          "s": 982
-        },
-        {
-          "d": "11-24",
-          "s": 982
-        },
-        {
-          "d": "11-25",
-          "s": 982
-        },
-        {
-          "d": "11-26",
-          "s": 982
-        },
-        {
-          "d": "11-27",
-          "s": 982
-        },
-        {
-          "d": "11-28",
-          "s": 982
-        },
-        {
-          "d": "11-29",
-          "s": 982
-        },
-        {
-          "d": "11-30",
-          "s": 982
-        },
-        {
-          "d": "12-01",
-          "s": 982
-        },
-        {
-          "d": "12-02",
-          "s": 982
-        },
-        {
-          "d": "12-03",
-          "s": 982
-        },
-        {
-          "d": "12-04",
-          "s": 982
-        },
-        {
-          "d": "12-05",
-          "s": 982
-        },
-        {
-          "d": "12-06",
-          "s": 985
-        },
-        {
-          "d": "12-07",
-          "s": 989
-        },
-        {
-          "d": "12-08",
-          "s": 1000
-        }
-      ]
-    },
-    "score": {
-      "score": 71.76,
-      "breakdown": {
-        "vel": 36,
-        "acc": 93,
-        "health": 94,
-        "fresh": 61,
-        "signal": 85
-      },
-      "stage": "mid_early",
-      "stage_multiplier": 1.1,
-      "confidence": 1.0,
-      "base_score": 65.24,
-      "explanation": "Heeler 是 Swift 开源项目，主打「iPhone & iPad agent console for Claude Code, Codex and other coding agents on your own machines, over SSH. Works with Herdr TUI, Herdr desktop (Herdr Core), Tmux and Rex. Free and open source.」；处于中早期增长，涨速在加快；社区健康（fork/star 比 11.8%，29 个 open issue）、项目元数据完整。"
+      "base_score": 58.89,
+      "explanation": "revdiff 是 Go 开源项目，主打「TUI for reviewing diffs, files, and documents with inline annotations」；处于增长早期，涨速在加快；社区健康（fork/star 比 11.4%，2 个 open issue）、项目元数据完整。"
     }
   }
 ]
