@@ -1,325 +1,152 @@
 [
   {
     "repo": {
-      "owner": "zhenbai123",
-      "name": "GPT-code-video-skills",
-      "full_name": "zhenbai123/GPT-code-video-skills",
-      "description": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本",
-      "stars": 1000,
-      "forks": 126,
-      "open_issues": 3,
-      "created_at": "2026-12-12T08:03:30+00:00",
-      "pushed_at": "2026-12-12T10:33:25+00:00",
-      "updated_at": "2026-12-16T16:02:03+00:00",
-      "topics": [],
-      "language": "Python",
-      "license": "MIT",
-      "homepage": null,
-      "html_url": "https://github.com/zhenbai123/GPT-code-video-skills",
-      "default_branch": "main",
-      "archived": false,
-      "search_score": 1.0,
-      "stars_7d_ago": 734,
-      "star_series": [
-        {
-          "d": "11-17",
-          "s": 734
-        },
-        {
-          "d": "11-18",
-          "s": 734
-        },
-        {
-          "d": "11-19",
-          "s": 734
-        },
-        {
-          "d": "11-20",
-          "s": 734
-        },
-        {
-          "d": "11-21",
-          "s": 734
-        },
-        {
-          "d": "11-22",
-          "s": 734
-        },
-        {
-          "d": "11-23",
-          "s": 734
-        },
-        {
-          "d": "11-24",
-          "s": 734
-        },
-        {
-          "d": "11-25",
-          "s": 734
-        },
-        {
-          "d": "11-26",
-          "s": 734
-        },
-        {
-          "d": "11-27",
-          "s": 734
-        },
-        {
-          "d": "11-28",
-          "s": 734
-        },
-        {
-          "d": "11-29",
-          "s": 734
-        },
-        {
-          "d": "11-30",
-          "s": 734
-        },
-        {
-          "d": "12-01",
-          "s": 734
-        },
-        {
-          "d": "12-02",
-          "s": 734
-        },
-        {
-          "d": "12-03",
-          "s": 734
-        },
-        {
-          "d": "12-04",
-          "s": 734
-        },
-        {
-          "d": "12-05",
-          "s": 734
-        },
-        {
-          "d": "12-06",
-          "s": 734
-        },
-        {
-          "d": "12-07",
-          "s": 734
-        },
-        {
-          "d": "12-08",
-          "s": 734
-        },
-        {
-          "d": "12-09",
-          "s": 734
-        },
-        {
-          "d": "12-10",
-          "s": 734
-        },
-        {
-          "d": "12-11",
-          "s": 734
-        },
-        {
-          "d": "12-12",
-          "s": 734
-        },
-        {
-          "d": "12-13",
-          "s": 734
-        },
-        {
-          "d": "12-14",
-          "s": 734
-        },
-        {
-          "d": "12-15",
-          "s": 931
-        },
-        {
-          "d": "12-16",
-          "s": 1000
-        }
-      ]
-    },
-    "score": {
-      "score": 100.0,
-      "breakdown": {
-        "vel": 100,
-        "acc": 99,
-        "health": 100,
-        "fresh": 99,
-        "signal": 55
-      },
-      "stage": "early",
-      "stage_multiplier": 1.2,
-      "confidence": 1.0,
-      "base_score": 93.84,
-      "explanation": "GPT-code-video-skills 是 Python 开源项目，主打「GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本」；处于增长早期，本周涨速 38 star/天，涨速在加快；社区健康（fork/star 比 12.6%，3 个 open issue）、开发活跃。"
-    }
-  },
-  {
-    "repo": {
-      "owner": "allswebtech",
-      "name": "hoprig",
-      "full_name": "allswebtech/hoprig",
-      "description": "Hoprig sets up and keeps Claude Code and OpenCode on any computer or server, syncs projects through GitHub, and runs it all from one dashboard, also on a phone.",
+      "owner": "jojodogm-ctrl",
+      "name": "emufii",
+      "full_name": "jojodogm-ctrl/emufii",
+      "description": "One code, and you're in the same room. Remote multiplayer between Android emulators: 3DS, Switch, PSP, PS2, DS and WII.",
       "stars": 999,
-      "forks": 104,
-      "open_issues": 1,
-      "created_at": "2026-11-14T15:18:37+00:00",
-      "pushed_at": "2026-12-16T12:26:17+00:00",
-      "updated_at": "2026-12-16T16:10:19+00:00",
+      "forks": 23,
+      "open_issues": 3,
+      "created_at": "2026-08-31T19:41:43+00:00",
+      "pushed_at": "2026-12-12T16:32:52+00:00",
+      "updated_at": "2026-12-17T11:34:48+00:00",
       "topics": [
-        "agent-skills",
-        "ai-coding",
-        "claude",
-        "claude-code",
-        "cli",
-        "coding-agent",
-        "dashboard",
-        "dev-environment",
-        "developer-tools",
-        "llm-gateway",
-        "mcp",
-        "mobile",
-        "multi-machine",
-        "nodejs",
-        "opencode",
-        "remote-development",
-        "self-hosted",
-        "tmux",
-        "usage-limits",
-        "web-terminal"
+        "android",
+        "coop-emufii",
+        "emulation",
+        "multiplayer",
+        "netplay",
+        "retrogaming",
+        "wireguard"
       ],
-      "language": "JavaScript",
-      "license": "Apache-2.0",
-      "homepage": "https://www.hoprig.com",
-      "html_url": "https://github.com/allswebtech/hoprig",
+      "language": "Kotlin",
+      "license": "AGPL-3.0",
+      "homepage": "https://discord.gg/tvWcb28vBZ",
+      "html_url": "https://github.com/jojodogm-ctrl/emufii",
       "default_branch": "main",
       "archived": false,
       "search_score": 1.0,
-      "stars_7d_ago": 738,
+      "stars_7d_ago": 908,
       "star_series": [
         {
-          "d": "11-17",
-          "s": 738
-        },
-        {
           "d": "11-18",
-          "s": 738
+          "s": 890
         },
         {
           "d": "11-19",
-          "s": 738
+          "s": 890
         },
         {
           "d": "11-20",
-          "s": 738
+          "s": 891
         },
         {
           "d": "11-21",
-          "s": 738
+          "s": 892
         },
         {
           "d": "11-22",
-          "s": 738
+          "s": 894
         },
         {
           "d": "11-23",
-          "s": 738
+          "s": 895
         },
         {
           "d": "11-24",
-          "s": 738
+          "s": 896
         },
         {
           "d": "11-25",
-          "s": 738
+          "s": 896
         },
         {
           "d": "11-26",
-          "s": 738
+          "s": 896
         },
         {
           "d": "11-27",
-          "s": 738
+          "s": 897
         },
         {
           "d": "11-28",
-          "s": 738
+          "s": 897
         },
         {
           "d": "11-29",
-          "s": 738
+          "s": 897
         },
         {
           "d": "11-30",
-          "s": 738
+          "s": 899
         },
         {
           "d": "12-01",
-          "s": 738
+          "s": 899
         },
         {
           "d": "12-02",
-          "s": 738
+          "s": 901
         },
         {
           "d": "12-03",
-          "s": 738
+          "s": 903
         },
         {
           "d": "12-04",
-          "s": 738
+          "s": 903
         },
         {
           "d": "12-05",
-          "s": 738
+          "s": 904
         },
         {
           "d": "12-06",
-          "s": 738
+          "s": 906
         },
         {
           "d": "12-07",
-          "s": 738
+          "s": 906
         },
         {
           "d": "12-08",
-          "s": 738
+          "s": 907
         },
         {
           "d": "12-09",
-          "s": 738
+          "s": 907
         },
         {
           "d": "12-10",
-          "s": 738
+          "s": 908
         },
         {
           "d": "12-11",
-          "s": 738
+          "s": 908
         },
         {
           "d": "12-12",
-          "s": 738
+          "s": 908
         },
         {
           "d": "12-13",
-          "s": 738
+          "s": 909
         },
         {
           "d": "12-14",
-          "s": 738
+          "s": 909
         },
         {
           "d": "12-15",
-          "s": 738
+          "s": 910
         },
         {
           "d": "12-16",
+          "s": 963
+        },
+        {
+          "d": "12-17",
           "s": 999
         }
       ]
@@ -329,491 +156,498 @@
       "breakdown": {
         "vel": 100,
         "acc": 99,
-        "health": 95,
-        "fresh": 91,
+        "health": 66,
+        "fresh": 71,
         "signal": 85
       },
       "stage": "early",
       "stage_multiplier": 1.2,
       "confidence": 1.0,
-      "base_score": 95.71,
-      "explanation": "hoprig 是 JavaScript 开源项目，主打「Hoprig sets up and keeps Claude Code and OpenCode on any computer or server, syncs projects through GitHub, and runs it all from one dashboard, also on a phone.」；处于增长早期，本周涨速 37 star/天，涨速在加快；社区健康（fork/star 比 10.4%，1 个 open issue）、项目元数据完整、开发活跃。"
+      "base_score": 85.78,
+      "explanation": "emufii 是 Kotlin 开源项目，主打「One code, and you're in the same room. Remote multiplayer between Android emulators: 3DS, Switch, PSP, PS2, DS and WII.」；处于增长早期，本周涨速 13 star/天，涨速在加快；项目元数据完整、开发活跃。"
     }
   },
   {
     "repo": {
-      "owner": "MobAI-App",
-      "name": "simslim",
-      "full_name": "MobAI-App/simslim",
-      "description": "Run more iOS simulators on one Mac by disabling background daemons a simulator doesn't need",
-      "stars": 4991,
-      "forks": 193,
-      "open_issues": 0,
-      "created_at": "2026-07-20T15:55:18+00:00",
-      "pushed_at": "2026-12-16T13:22:26+00:00",
-      "updated_at": "2026-12-16T16:21:51+00:00",
-      "topics": [],
-      "language": "Go",
+      "owner": "Elaine-Lynn",
+      "name": "GenTV",
+      "full_name": "Elaine-Lynn/GenTV",
+      "description": "给电视换一块没广告的桌面，用手机就能安装、清理预装应用和遥控。Free, open-source ad-free Android TV / Google TV launcher with a phone companion — install, debloat & control your TV from your phone. No PC, no root, no account.",
+      "stars": 996,
+      "forks": 75,
+      "open_issues": 12,
+      "created_at": "2026-10-28T15:04:39+00:00",
+      "pushed_at": "2026-12-17T11:55:53+00:00",
+      "updated_at": "2026-12-17T10:48:28+00:00",
+      "topics": [
+        "ad-free",
+        "adb",
+        "adblock",
+        "android-tv",
+        "android-tv-launcher",
+        "bloatware-removal",
+        "debloat",
+        "google-tv",
+        "launcher",
+        "no-root",
+        "phone-remote",
+        "privacy",
+        "private-dns",
+        "remote-control",
+        "smart-tv",
+        "sony-bravia",
+        "tcl",
+        "tv-box",
+        "tv-launcher",
+        "xiaomi"
+      ],
+      "language": "Java",
       "license": "MIT",
-      "homepage": null,
-      "html_url": "https://github.com/MobAI-App/simslim",
+      "homepage": "https://www.gentv.me",
+      "html_url": "https://github.com/Elaine-Lynn/GenTV",
       "default_branch": "main",
       "archived": false,
       "search_score": 1.0,
-      "stars_7d_ago": 4852,
+      "stars_7d_ago": 960,
       "star_series": [
         {
-          "d": "11-17",
-          "s": 4727
-        },
-        {
           "d": "11-18",
-          "s": 4727
+          "s": 960
         },
         {
           "d": "11-19",
-          "s": 4727
+          "s": 960
         },
         {
           "d": "11-20",
-          "s": 4727
+          "s": 960
         },
         {
           "d": "11-21",
-          "s": 4727
+          "s": 960
         },
         {
           "d": "11-22",
-          "s": 4727
+          "s": 960
         },
         {
           "d": "11-23",
-          "s": 4727
+          "s": 960
         },
         {
           "d": "11-24",
-          "s": 4727
+          "s": 960
         },
         {
           "d": "11-25",
-          "s": 4727
+          "s": 960
         },
         {
           "d": "11-26",
-          "s": 4727
+          "s": 960
         },
         {
           "d": "11-27",
-          "s": 4727
+          "s": 960
         },
         {
           "d": "11-28",
-          "s": 4727
+          "s": 960
         },
         {
           "d": "11-29",
-          "s": 4727
+          "s": 960
         },
         {
           "d": "11-30",
-          "s": 4727
+          "s": 960
         },
         {
           "d": "12-01",
-          "s": 4727
+          "s": 960
         },
         {
           "d": "12-02",
-          "s": 4727
+          "s": 960
         },
         {
           "d": "12-03",
-          "s": 4727
+          "s": 960
         },
         {
           "d": "12-04",
-          "s": 4727
+          "s": 960
         },
         {
           "d": "12-05",
-          "s": 4727
+          "s": 960
         },
         {
           "d": "12-06",
-          "s": 4727
+          "s": 960
         },
         {
           "d": "12-07",
-          "s": 4727
+          "s": 960
         },
         {
           "d": "12-08",
-          "s": 4727
+          "s": 960
         },
         {
           "d": "12-09",
-          "s": 4749
+          "s": 960
         },
         {
           "d": "12-10",
-          "s": 4852
+          "s": 960
         },
         {
           "d": "12-11",
-          "s": 4884
+          "s": 960
         },
         {
           "d": "12-12",
-          "s": 4898
+          "s": 960
         },
         {
           "d": "12-13",
-          "s": 4928
+          "s": 960
         },
         {
           "d": "12-14",
-          "s": 4953
+          "s": 960
         },
         {
           "d": "12-15",
-          "s": 4966
+          "s": 971
         },
         {
           "d": "12-16",
-          "s": 4991
+          "s": 985
+        },
+        {
+          "d": "12-17",
+          "s": 996
         }
       ]
     },
     "score": {
-      "score": 79.22,
+      "score": 91.57,
       "breakdown": {
-        "vel": 83,
-        "acc": 53,
-        "health": 73,
-        "fresh": 59,
-        "signal": 55
+        "vel": 71,
+        "acc": 99,
+        "health": 82,
+        "fresh": 87,
+        "signal": 85
       },
-      "stage": "early",
-      "stage_multiplier": 1.2,
+      "stage": "mid_early",
+      "stage_multiplier": 1.1,
       "confidence": 1.0,
-      "base_score": 66.01,
-      "explanation": "simslim 是 Go 开源项目，主打「Run more iOS simulators on one Mac by disabling background daemons a simulator doesn't need」；处于增长早期，本周涨速 20 star/天；社区健康（fork/star 比 3.9%，0 个 open issue）。"
+      "base_score": 83.25,
+      "explanation": "GenTV 是 Java 开源项目，主打「给电视换一块没广告的桌面，用手机就能安装、清理预装应用和遥控。Free, open-source ad-free Android TV / Google TV launcher with a phone companion — install, debloat & control your TV from your phone. No PC, no root, no account.」；处于中早期增长，本周涨速 5.1 star/天，涨速在加快；社区健康（fork/star 比 7.5%，12 个 open issue）、项目元数据完整、开发活跃。"
     }
   },
   {
     "repo": {
-      "owner": "Emrodev",
-      "name": "IPVIO-Stream",
-      "full_name": "Emrodev/IPVIO-Stream",
-      "description": "Vibecoded with Claude: a free, open-source IPTV player for Android TV & Fire TV. Skip intro, cast pages, IMDb/RT ratings, profiles. No account, no content – bring your own playlist.",
-      "stars": 998,
-      "forks": 155,
-      "open_issues": 26,
-      "created_at": "2026-11-05T14:06:48+00:00",
-      "pushed_at": "2026-12-16T16:21:35+00:00",
-      "updated_at": "2026-12-15T21:59:28+00:00",
-      "topics": [],
-      "language": "Kotlin",
-      "license": "GPL-3.0",
-      "homepage": "reddit.com/r/ipvio",
-      "html_url": "https://github.com/Emrodev/IPVIO-Stream",
+      "owner": "Skyvern-AI",
+      "name": "rustwright",
+      "full_name": "Skyvern-AI/rustwright",
+      "description": "Playwright's API on a Rust CDP engine — Chromium browser automation for Python & Node, no driver subprocess. (Alpha)",
+      "stars": 996,
+      "forks": 71,
+      "open_issues": 28,
+      "created_at": "2026-07-07T16:00:40+00:00",
+      "pushed_at": "2026-12-16T17:03:50+00:00",
+      "updated_at": "2026-12-16T20:44:06+00:00",
+      "topics": [
+        "browser-automation",
+        "cdp",
+        "chrome-devtools-protocol",
+        "chromium",
+        "napi-rs",
+        "nodejs",
+        "playwright",
+        "pyo3",
+        "python",
+        "rust"
+      ],
+      "language": "Python",
+      "license": "MIT",
+      "homepage": null,
+      "html_url": "https://github.com/Skyvern-AI/rustwright",
       "default_branch": "main",
       "archived": false,
       "search_score": 1.0,
-      "stars_7d_ago": 993,
+      "stars_7d_ago": 987,
       "star_series": [
         {
-          "d": "11-17",
-          "s": 993
-        },
-        {
           "d": "11-18",
-          "s": 993
+          "s": 959
         },
         {
           "d": "11-19",
-          "s": 993
+          "s": 961
         },
         {
           "d": "11-20",
-          "s": 993
+          "s": 961
         },
         {
           "d": "11-21",
-          "s": 993
+          "s": 962
         },
         {
           "d": "11-22",
-          "s": 993
+          "s": 962
         },
         {
           "d": "11-23",
-          "s": 993
+          "s": 962
         },
         {
           "d": "11-24",
-          "s": 993
+          "s": 966
         },
         {
           "d": "11-25",
-          "s": 993
+          "s": 967
         },
         {
           "d": "11-26",
-          "s": 993
+          "s": 967
         },
         {
           "d": "11-27",
-          "s": 993
+          "s": 970
         },
         {
           "d": "11-28",
-          "s": 993
+          "s": 972
         },
         {
           "d": "11-29",
-          "s": 993
+          "s": 973
         },
         {
           "d": "11-30",
-          "s": 993
+          "s": 973
         },
         {
           "d": "12-01",
-          "s": 993
+          "s": 974
         },
         {
           "d": "12-02",
-          "s": 993
+          "s": 976
         },
         {
           "d": "12-03",
-          "s": 993
+          "s": 979
         },
         {
           "d": "12-04",
-          "s": 993
+          "s": 980
         },
         {
           "d": "12-05",
-          "s": 993
+          "s": 981
         },
         {
           "d": "12-06",
-          "s": 993
+          "s": 983
         },
         {
           "d": "12-07",
-          "s": 993
+          "s": 984
         },
         {
           "d": "12-08",
-          "s": 993
+          "s": 985
         },
         {
           "d": "12-09",
-          "s": 993
+          "s": 985
         },
         {
           "d": "12-10",
-          "s": 993
+          "s": 986
         },
         {
           "d": "12-11",
-          "s": 993
+          "s": 987
         },
         {
           "d": "12-12",
-          "s": 993
+          "s": 988
         },
         {
           "d": "12-13",
-          "s": 993
+          "s": 990
         },
         {
           "d": "12-14",
+          "s": 993
+        },
+        {
+          "d": "12-15",
           "s": 994
         },
         {
-          "d": "12-15",
-          "s": 998
+          "d": "12-16",
+          "s": 996
         },
         {
-          "d": "12-16",
-          "s": 998
+          "d": "12-17",
+          "s": 996
         }
       ]
     },
     "score": {
-      "score": 48.16,
+      "score": 62.29,
       "breakdown": {
-        "vel": 15,
-        "acc": 67,
-        "health": 95,
-        "fresh": 89,
+        "vel": 32,
+        "acc": 57,
+        "health": 77,
+        "fresh": 56,
         "signal": 70
       },
-      "stage": "mid_late",
-      "stage_multiplier": 1.0,
+      "stage": "early",
+      "stage_multiplier": 1.2,
       "confidence": 1.0,
-      "base_score": 48.16,
-      "explanation": "IPVIO-Stream 是 Kotlin 开源项目，主打「Vibecoded with Claude: a free, open-source IPTV player for Android TV & Fire TV. Skip intro, cast pages, IMDb/RT ratings, profiles. No account, no content – bring your own playlist.」；处于中后期增长；社区健康（fork/star 比 15.5%，26 个 open issue）、开发活跃。"
+      "base_score": 51.91,
+      "explanation": "rustwright 是 Python 开源项目，主打「Playwright's API on a Rust CDP engine — Chromium browser automation for Python & Node, no driver subprocess. (Alpha)」；处于增长早期；社区健康（fork/star 比 7.1%，28 个 open issue）。"
     }
   },
   {
     "repo": {
-      "owner": "Speicherstadt",
-      "name": "haben",
-      "full_name": "Speicherstadt/haben",
-      "description": "Selbst gehostete Buchhaltung für Freiberufler, Selbstständige, Kleinunternehmer, GmbH und UG: E-Rechnung (ZUGFeRD, XRechnung), Belege, Bankabgleich, EÜR oder Bilanz, E-Bilanz und Steuererklärungen an ELSTER. Für die GoBD gebaut, DATEV-Export. Open-Source-Alternative zu Lexware Office (lexoffice) und sevDesk. Docker-Image für den eigenen Server.",
-      "stars": 997,
-      "forks": 130,
-      "open_issues": 467,
-      "created_at": "2026-10-02T00:15:12+00:00",
-      "pushed_at": "2026-12-16T16:20:28+00:00",
-      "updated_at": "2026-12-16T15:52:23+00:00",
-      "topics": [
-        "accounting",
-        "bookkeeping",
-        "buchhaltung",
-        "buchhaltungssoftware",
-        "datev",
-        "docker",
-        "e-rechnung",
-        "elster",
-        "euer",
-        "freelancer",
-        "gobd",
-        "invoicing",
-        "lexoffice-alternative",
-        "rechnungen",
-        "self-hosted",
-        "sevdesk-alternative",
-        "typescript",
-        "ustva",
-        "xrechnung",
-        "zugferd"
-      ],
-      "language": "TypeScript",
-      "license": "AGPL-3.0",
-      "homepage": "https://haben.app/",
-      "html_url": "https://github.com/Speicherstadt/haben",
-      "default_branch": "main",
+      "owner": "zhouchentao666",
+      "name": "Fluent-Install",
+      "full_name": "zhouchentao666/Fluent-Install",
+      "description": "一个免费开源的由cai-install的后端改编的前端自制的fluent，基于steamtools的入库工具 中文名：流畅入库 英文名：FluentInstall",
+      "stars": 996,
+      "forks": 79,
+      "open_issues": 3,
+      "created_at": "2026-03-08T12:03:33+00:00",
+      "pushed_at": "2026-12-13T04:30:15+00:00",
+      "updated_at": "2026-12-17T07:13:54+00:00",
+      "topics": [],
+      "language": "JavaScript",
+      "license": "GPL-3.0",
+      "homepage": "https://zhouchentao666.github.io/Fluent-Install/",
+      "html_url": "https://github.com/zhouchentao666/Fluent-Install",
+      "default_branch": "master",
       "archived": false,
       "search_score": 1.0,
-      "stars_7d_ago": 993,
+      "stars_7d_ago": 984,
       "star_series": [
         {
-          "d": "11-17",
-          "s": 993
-        },
-        {
           "d": "11-18",
-          "s": 993
+          "s": 950
         },
         {
           "d": "11-19",
-          "s": 993
+          "s": 950
         },
         {
           "d": "11-20",
-          "s": 993
+          "s": 951
         },
         {
           "d": "11-21",
-          "s": 993
+          "s": 955
         },
         {
           "d": "11-22",
-          "s": 993
+          "s": 957
         },
         {
           "d": "11-23",
-          "s": 993
+          "s": 960
         },
         {
           "d": "11-24",
-          "s": 993
+          "s": 962
         },
         {
           "d": "11-25",
-          "s": 993
+          "s": 962
         },
         {
           "d": "11-26",
-          "s": 993
+          "s": 963
         },
         {
           "d": "11-27",
-          "s": 993
+          "s": 965
         },
         {
           "d": "11-28",
-          "s": 993
+          "s": 967
         },
         {
           "d": "11-29",
-          "s": 993
+          "s": 969
         },
         {
           "d": "11-30",
-          "s": 993
+          "s": 970
         },
         {
           "d": "12-01",
-          "s": 993
+          "s": 970
         },
         {
           "d": "12-02",
-          "s": 993
+          "s": 970
         },
         {
           "d": "12-03",
-          "s": 993
+          "s": 971
         },
         {
           "d": "12-04",
-          "s": 993
+          "s": 973
         },
         {
           "d": "12-05",
-          "s": 993
+          "s": 976
         },
         {
           "d": "12-06",
-          "s": 993
+          "s": 978
         },
         {
           "d": "12-07",
-          "s": 993
+          "s": 978
         },
         {
           "d": "12-08",
-          "s": 993
+          "s": 979
         },
         {
           "d": "12-09",
-          "s": 993
+          "s": 980
         },
         {
           "d": "12-10",
-          "s": 993
+          "s": 982
         },
         {
           "d": "12-11",
-          "s": 993
+          "s": 984
         },
         {
           "d": "12-12",
-          "s": 993
+          "s": 985
         },
         {
           "d": "12-13",
-          "s": 993
+          "s": 989
         },
         {
           "d": "12-14",
-          "s": 993
+          "s": 990
         },
         {
           "d": "12-15",
@@ -821,24 +655,194 @@
         },
         {
           "d": "12-16",
-          "s": 997
+          "s": 995
+        },
+        {
+          "d": "12-17",
+          "s": 996
         }
       ]
     },
     "score": {
-      "score": 42.68,
+      "score": 58.66,
       "breakdown": {
-        "vel": 12,
-        "acc": 64,
-        "health": 70,
-        "fresh": 79,
+        "vel": 39,
+        "acc": 52,
+        "health": 85,
+        "fresh": 22,
         "signal": 85
       },
-      "stage": "mid_late",
-      "stage_multiplier": 1.0,
+      "stage": "early",
+      "stage_multiplier": 1.2,
       "confidence": 1.0,
-      "base_score": 42.68,
-      "explanation": "haben 是 TypeScript 开源项目，主打「Selbst gehostete Buchhaltung für Freiberufler, Selbstständige, Kleinunternehmer, GmbH und UG: E-Rechnung (ZUGFeRD, XRechnung), Belege, Bankabgleich, EÜR oder Bilanz, E-Bilanz und Steuererklärungen an ELSTER. Für die GoBD gebaut, DATEV-Export. Open-Source-Alternative zu Lexware Office (lexoffice) und sevDesk. Docker-Image für den eigenen Server.」；处于中后期增长；项目元数据完整、开发活跃。"
+      "base_score": 48.88,
+      "explanation": "Fluent-Install 是 JavaScript 开源项目，主打「一个免费开源的由cai-install的后端改编的前端自制的fluent，基于steamtools的入库工具 中文名：流畅入库 英文名：FluentInstall」；处于增长早期；社区健康（fork/star 比 7.9%，3 个 open issue）、项目元数据完整。"
+    }
+  },
+  {
+    "repo": {
+      "owner": "LanQin996",
+      "name": "LanQin-Email",
+      "full_name": "LanQin996/LanQin-Email",
+      "description": "自托管邮件系统，提供现代化 Webmail 与管理后台，支持多域名、外部 IMAP、邮箱共享、细粒度权限和简繁英三语言。",
+      "stars": 200,
+      "forks": 65,
+      "open_issues": 3,
+      "created_at": "2026-06-14T16:39:26+00:00",
+      "pushed_at": "2026-12-14T04:35:33+00:00",
+      "updated_at": "2026-12-17T03:01:54+00:00",
+      "topics": [
+        "email",
+        "imap",
+        "self-hosted",
+        "smtp",
+        "webmail"
+      ],
+      "language": "Go",
+      "license": "GPL-3.0",
+      "homepage": "https://sswx.de",
+      "html_url": "https://github.com/LanQin996/LanQin-Email",
+      "default_branch": "main",
+      "archived": false,
+      "search_score": 1.0,
+      "stars_7d_ago": 195,
+      "star_series": [
+        {
+          "d": "11-18",
+          "s": 183
+        },
+        {
+          "d": "11-19",
+          "s": 183
+        },
+        {
+          "d": "11-20",
+          "s": 185
+        },
+        {
+          "d": "11-21",
+          "s": 185
+        },
+        {
+          "d": "11-22",
+          "s": 185
+        },
+        {
+          "d": "11-23",
+          "s": 185
+        },
+        {
+          "d": "11-24",
+          "s": 185
+        },
+        {
+          "d": "11-25",
+          "s": 185
+        },
+        {
+          "d": "11-26",
+          "s": 185
+        },
+        {
+          "d": "11-27",
+          "s": 187
+        },
+        {
+          "d": "11-28",
+          "s": 187
+        },
+        {
+          "d": "11-29",
+          "s": 187
+        },
+        {
+          "d": "11-30",
+          "s": 187
+        },
+        {
+          "d": "12-01",
+          "s": 188
+        },
+        {
+          "d": "12-02",
+          "s": 188
+        },
+        {
+          "d": "12-03",
+          "s": 188
+        },
+        {
+          "d": "12-04",
+          "s": 188
+        },
+        {
+          "d": "12-05",
+          "s": 188
+        },
+        {
+          "d": "12-06",
+          "s": 189
+        },
+        {
+          "d": "12-07",
+          "s": 189
+        },
+        {
+          "d": "12-08",
+          "s": 193
+        },
+        {
+          "d": "12-09",
+          "s": 194
+        },
+        {
+          "d": "12-10",
+          "s": 195
+        },
+        {
+          "d": "12-11",
+          "s": 195
+        },
+        {
+          "d": "12-12",
+          "s": 196
+        },
+        {
+          "d": "12-13",
+          "s": 196
+        },
+        {
+          "d": "12-14",
+          "s": 198
+        },
+        {
+          "d": "12-15",
+          "s": 198
+        },
+        {
+          "d": "12-16",
+          "s": 199
+        },
+        {
+          "d": "12-17",
+          "s": 200
+        }
+      ]
+    },
+    "score": {
+      "score": 53.82,
+      "breakdown": {
+        "vel": 21,
+        "acc": 43,
+        "health": 98,
+        "fresh": 49,
+        "signal": 85
+      },
+      "stage": "early",
+      "stage_multiplier": 1.2,
+      "confidence": 1.0,
+      "base_score": 44.85,
+      "explanation": "LanQin-Email 是 Go 开源项目，主打「自托管邮件系统，提供现代化 Webmail 与管理后台，支持多域名、外部 IMAP、邮箱共享、细粒度权限和简繁英三语言。」；处于增长早期；社区健康（fork/star 比 32.5%，3 个 open issue）、项目元数据完整。"
     }
   }
 ]
