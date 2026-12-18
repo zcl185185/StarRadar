@@ -1,351 +1,356 @@
 [
   {
     "repo": {
-      "owner": "jojodogm-ctrl",
-      "name": "emufii",
-      "full_name": "jojodogm-ctrl/emufii",
-      "description": "One code, and you're in the same room. Remote multiplayer between Android emulators: 3DS, Switch, PSP, PS2, DS and WII.",
-      "stars": 999,
-      "forks": 23,
-      "open_issues": 3,
-      "created_at": "2026-08-31T19:41:43+00:00",
-      "pushed_at": "2026-12-12T16:32:52+00:00",
-      "updated_at": "2026-12-17T11:34:48+00:00",
+      "owner": "Yigder",
+      "name": "Prism",
+      "full_name": "Yigder/Prism",
+      "description": "Free, open-source YouTube Music client for Android: word-by-word lyrics, on-device mixes, karaoke, a DJ mode, Replay and Android Auto. No ads, no tracking.",
+      "stars": 997,
+      "forks": 75,
+      "open_issues": 196,
+      "created_at": "2026-10-04T07:19:25+00:00",
+      "pushed_at": "2026-12-12T13:00:30+00:00",
+      "updated_at": "2026-12-18T10:22:26+00:00",
       "topics": [
         "android",
-        "coop-emufii",
-        "emulation",
-        "multiplayer",
-        "netplay",
-        "retrogaming",
-        "wireguard"
+        "android-auto",
+        "jetpack-compose",
+        "karaoke",
+        "kotlin",
+        "lyrics",
+        "lyrics-player",
+        "material-you",
+        "music",
+        "music-player",
+        "open-source",
+        "youtube-music"
       ],
       "language": "Kotlin",
-      "license": "AGPL-3.0",
-      "homepage": "https://discord.gg/tvWcb28vBZ",
-      "html_url": "https://github.com/jojodogm-ctrl/emufii",
+      "license": "GPL-3.0",
+      "homepage": null,
+      "html_url": "https://github.com/Yigder/Prism",
       "default_branch": "main",
       "archived": false,
       "search_score": 1.0,
-      "stars_7d_ago": 908,
+      "stars_7d_ago": 909,
       "star_series": [
         {
-          "d": "11-18",
-          "s": 890
-        },
-        {
           "d": "11-19",
-          "s": 890
+          "s": 909
         },
         {
           "d": "11-20",
-          "s": 891
+          "s": 909
         },
         {
           "d": "11-21",
-          "s": 892
+          "s": 909
         },
         {
           "d": "11-22",
-          "s": 894
+          "s": 909
         },
         {
           "d": "11-23",
-          "s": 895
+          "s": 909
         },
         {
           "d": "11-24",
-          "s": 896
+          "s": 909
         },
         {
           "d": "11-25",
-          "s": 896
+          "s": 909
         },
         {
           "d": "11-26",
-          "s": 896
+          "s": 909
         },
         {
           "d": "11-27",
-          "s": 897
+          "s": 909
         },
         {
           "d": "11-28",
-          "s": 897
+          "s": 909
         },
         {
           "d": "11-29",
-          "s": 897
+          "s": 909
         },
         {
           "d": "11-30",
-          "s": 899
+          "s": 909
         },
         {
           "d": "12-01",
-          "s": 899
+          "s": 909
         },
         {
           "d": "12-02",
-          "s": 901
+          "s": 909
         },
         {
           "d": "12-03",
-          "s": 903
+          "s": 909
         },
         {
           "d": "12-04",
-          "s": 903
+          "s": 909
         },
         {
           "d": "12-05",
-          "s": 904
+          "s": 909
         },
         {
           "d": "12-06",
-          "s": 906
+          "s": 909
         },
         {
           "d": "12-07",
-          "s": 906
+          "s": 909
         },
         {
           "d": "12-08",
-          "s": 907
+          "s": 909
         },
         {
           "d": "12-09",
-          "s": 907
+          "s": 909
         },
         {
           "d": "12-10",
-          "s": 908
+          "s": 909
         },
         {
           "d": "12-11",
-          "s": 908
+          "s": 909
         },
         {
           "d": "12-12",
-          "s": 908
+          "s": 909
         },
         {
           "d": "12-13",
-          "s": 909
+          "s": 921
         },
         {
           "d": "12-14",
-          "s": 909
+          "s": 946
         },
         {
           "d": "12-15",
-          "s": 910
+          "s": 962
         },
         {
           "d": "12-16",
-          "s": 963
+          "s": 977
         },
         {
           "d": "12-17",
-          "s": 999
+          "s": 992
+        },
+        {
+          "d": "12-18",
+          "s": 997
         }
       ]
     },
     "score": {
-      "score": 100.0,
+      "score": 93.2,
       "breakdown": {
-        "vel": 100,
+        "vel": 82,
         "acc": 99,
-        "health": 66,
-        "fresh": 71,
+        "health": 54,
+        "fresh": 79,
+        "signal": 70
+      },
+      "stage": "early",
+      "stage_multiplier": 1.2,
+      "confidence": 1.0,
+      "base_score": 77.67,
+      "explanation": "Prism 是 Kotlin 开源项目，主打「Free, open-source YouTube Music client for Android: word-by-word lyrics, on-device mixes, karaoke, a DJ mode, Replay and Android Auto. No ads, no tracking.」；处于增长早期，本周涨速 13 star/天，涨速在加快；开发活跃。"
+    }
+  },
+  {
+    "repo": {
+      "owner": "VigoZhao",
+      "name": "AI-Visual-Prompt-Cookbook",
+      "full_name": "VigoZhao/AI-Visual-Prompt-Cookbook",
+      "description": "Plug-and-play JSON style prompts for GPT Image 2 (ChatGPT Images 2.0) & Nano Banana Pro (Gemini 3 Pro Image), with text prompts for Midjourney. Copy one style.json, get a consistent look. New styles every week.",
+      "stars": 997,
+      "forks": 95,
+      "open_issues": 0,
+      "created_at": "2026-05-11T06:39:51+00:00",
+      "pushed_at": "2026-12-15T15:09:16+00:00",
+      "updated_at": "2026-12-18T11:37:04+00:00",
+      "topics": [
+        "ai-art",
+        "ai-prompts",
+        "design-resources",
+        "gemini",
+        "generative-ai",
+        "gpt-image",
+        "gpt-image-2",
+        "graphic-design",
+        "image-generation",
+        "json",
+        "midjourney",
+        "nano-banana",
+        "nano-banana-pro",
+        "poster-design",
+        "prompt-engineering",
+        "prompt-library",
+        "prompt-templates",
+        "prompts",
+        "style-transfer",
+        "text-to-image"
+      ],
+      "language": "HTML",
+      "license": "MIT",
+      "homepage": "https://prompts.vigocreativeai.com/site/",
+      "html_url": "https://github.com/VigoZhao/AI-Visual-Prompt-Cookbook",
+      "default_branch": "main",
+      "archived": false,
+      "search_score": 1.0,
+      "stars_7d_ago": 974,
+      "star_series": [
+        {
+          "d": "11-19",
+          "s": 937
+        },
+        {
+          "d": "11-20",
+          "s": 937
+        },
+        {
+          "d": "11-21",
+          "s": 937
+        },
+        {
+          "d": "11-22",
+          "s": 937
+        },
+        {
+          "d": "11-23",
+          "s": 937
+        },
+        {
+          "d": "11-24",
+          "s": 937
+        },
+        {
+          "d": "11-25",
+          "s": 937
+        },
+        {
+          "d": "11-26",
+          "s": 937
+        },
+        {
+          "d": "11-27",
+          "s": 937
+        },
+        {
+          "d": "11-28",
+          "s": 937
+        },
+        {
+          "d": "11-29",
+          "s": 937
+        },
+        {
+          "d": "11-30",
+          "s": 937
+        },
+        {
+          "d": "12-01",
+          "s": 937
+        },
+        {
+          "d": "12-02",
+          "s": 939
+        },
+        {
+          "d": "12-03",
+          "s": 941
+        },
+        {
+          "d": "12-04",
+          "s": 943
+        },
+        {
+          "d": "12-05",
+          "s": 945
+        },
+        {
+          "d": "12-06",
+          "s": 950
+        },
+        {
+          "d": "12-07",
+          "s": 959
+        },
+        {
+          "d": "12-08",
+          "s": 964
+        },
+        {
+          "d": "12-09",
+          "s": 964
+        },
+        {
+          "d": "12-10",
+          "s": 965
+        },
+        {
+          "d": "12-11",
+          "s": 968
+        },
+        {
+          "d": "12-12",
+          "s": 974
+        },
+        {
+          "d": "12-13",
+          "s": 979
+        },
+        {
+          "d": "12-14",
+          "s": 984
+        },
+        {
+          "d": "12-15",
+          "s": 985
+        },
+        {
+          "d": "12-16",
+          "s": 989
+        },
+        {
+          "d": "12-17",
+          "s": 992
+        },
+        {
+          "d": "12-18",
+          "s": 997
+        }
+      ]
+    },
+    "score": {
+      "score": 65.41,
+      "breakdown": {
+        "vel": 46,
+        "acc": 45,
+        "health": 91,
+        "fresh": 39,
         "signal": 85
       },
       "stage": "early",
       "stage_multiplier": 1.2,
       "confidence": 1.0,
-      "base_score": 85.78,
-      "explanation": "emufii 是 Kotlin 开源项目，主打「One code, and you're in the same room. Remote multiplayer between Android emulators: 3DS, Switch, PSP, PS2, DS and WII.」；处于增长早期，本周涨速 13 star/天，涨速在加快；项目元数据完整、开发活跃。"
-    }
-  },
-  {
-    "repo": {
-      "owner": "Elaine-Lynn",
-      "name": "GenTV",
-      "full_name": "Elaine-Lynn/GenTV",
-      "description": "给电视换一块没广告的桌面，用手机就能安装、清理预装应用和遥控。Free, open-source ad-free Android TV / Google TV launcher with a phone companion — install, debloat & control your TV from your phone. No PC, no root, no account.",
-      "stars": 996,
-      "forks": 75,
-      "open_issues": 12,
-      "created_at": "2026-10-28T15:04:39+00:00",
-      "pushed_at": "2026-12-17T11:55:53+00:00",
-      "updated_at": "2026-12-17T10:48:28+00:00",
-      "topics": [
-        "ad-free",
-        "adb",
-        "adblock",
-        "android-tv",
-        "android-tv-launcher",
-        "bloatware-removal",
-        "debloat",
-        "google-tv",
-        "launcher",
-        "no-root",
-        "phone-remote",
-        "privacy",
-        "private-dns",
-        "remote-control",
-        "smart-tv",
-        "sony-bravia",
-        "tcl",
-        "tv-box",
-        "tv-launcher",
-        "xiaomi"
-      ],
-      "language": "Java",
-      "license": "MIT",
-      "homepage": "https://www.gentv.me",
-      "html_url": "https://github.com/Elaine-Lynn/GenTV",
-      "default_branch": "main",
-      "archived": false,
-      "search_score": 1.0,
-      "stars_7d_ago": 960,
-      "star_series": [
-        {
-          "d": "11-18",
-          "s": 960
-        },
-        {
-          "d": "11-19",
-          "s": 960
-        },
-        {
-          "d": "11-20",
-          "s": 960
-        },
-        {
-          "d": "11-21",
-          "s": 960
-        },
-        {
-          "d": "11-22",
-          "s": 960
-        },
-        {
-          "d": "11-23",
-          "s": 960
-        },
-        {
-          "d": "11-24",
-          "s": 960
-        },
-        {
-          "d": "11-25",
-          "s": 960
-        },
-        {
-          "d": "11-26",
-          "s": 960
-        },
-        {
-          "d": "11-27",
-          "s": 960
-        },
-        {
-          "d": "11-28",
-          "s": 960
-        },
-        {
-          "d": "11-29",
-          "s": 960
-        },
-        {
-          "d": "11-30",
-          "s": 960
-        },
-        {
-          "d": "12-01",
-          "s": 960
-        },
-        {
-          "d": "12-02",
-          "s": 960
-        },
-        {
-          "d": "12-03",
-          "s": 960
-        },
-        {
-          "d": "12-04",
-          "s": 960
-        },
-        {
-          "d": "12-05",
-          "s": 960
-        },
-        {
-          "d": "12-06",
-          "s": 960
-        },
-        {
-          "d": "12-07",
-          "s": 960
-        },
-        {
-          "d": "12-08",
-          "s": 960
-        },
-        {
-          "d": "12-09",
-          "s": 960
-        },
-        {
-          "d": "12-10",
-          "s": 960
-        },
-        {
-          "d": "12-11",
-          "s": 960
-        },
-        {
-          "d": "12-12",
-          "s": 960
-        },
-        {
-          "d": "12-13",
-          "s": 960
-        },
-        {
-          "d": "12-14",
-          "s": 960
-        },
-        {
-          "d": "12-15",
-          "s": 971
-        },
-        {
-          "d": "12-16",
-          "s": 985
-        },
-        {
-          "d": "12-17",
-          "s": 996
-        }
-      ]
-    },
-    "score": {
-      "score": 91.57,
-      "breakdown": {
-        "vel": 71,
-        "acc": 99,
-        "health": 82,
-        "fresh": 87,
-        "signal": 85
-      },
-      "stage": "mid_early",
-      "stage_multiplier": 1.1,
-      "confidence": 1.0,
-      "base_score": 83.25,
-      "explanation": "GenTV 是 Java 开源项目，主打「给电视换一块没广告的桌面，用手机就能安装、清理预装应用和遥控。Free, open-source ad-free Android TV / Google TV launcher with a phone companion — install, debloat & control your TV from your phone. No PC, no root, no account.」；处于中早期增长，本周涨速 5.1 star/天，涨速在加快；社区健康（fork/star 比 7.5%，12 个 open issue）、项目元数据完整、开发活跃。"
+      "base_score": 54.51,
+      "explanation": "AI-Visual-Prompt-Cookbook 是 HTML 开源项目，主打「Plug-and-play JSON style prompts for GPT Image 2 (ChatGPT Images 2.0) & Nano Banana Pro (Gemini 3 Pro Image), with text prompts for Midjourney. Copy one style.json, get a consistent look. New styles every week.」；处于增长早期，本周涨速 3.3 star/天；社区健康（fork/star 比 9.5%，0 个 open issue）、项目元数据完整。"
     }
   },
   {
@@ -354,12 +359,12 @@
       "name": "rustwright",
       "full_name": "Skyvern-AI/rustwright",
       "description": "Playwright's API on a Rust CDP engine — Chromium browser automation for Python & Node, no driver subprocess. (Alpha)",
-      "stars": 996,
-      "forks": 71,
-      "open_issues": 28,
+      "stars": 997,
+      "forks": 72,
+      "open_issues": 29,
       "created_at": "2026-07-07T16:00:40+00:00",
       "pushed_at": "2026-12-16T17:03:50+00:00",
-      "updated_at": "2026-12-16T20:44:06+00:00",
+      "updated_at": "2026-12-17T14:08:39+00:00",
       "topics": [
         "browser-automation",
         "cdp",
@@ -379,12 +384,8 @@
       "default_branch": "main",
       "archived": false,
       "search_score": 1.0,
-      "stars_7d_ago": 987,
+      "stars_7d_ago": 988,
       "star_series": [
-        {
-          "d": "11-18",
-          "s": 959
-        },
         {
           "d": "11-19",
           "s": 961
@@ -499,24 +500,28 @@
         },
         {
           "d": "12-17",
-          "s": 996
+          "s": 997
+        },
+        {
+          "d": "12-18",
+          "s": 997
         }
       ]
     },
     "score": {
-      "score": 62.29,
+      "score": 58.52,
       "breakdown": {
-        "vel": 32,
+        "vel": 26,
         "acc": 57,
         "health": 77,
-        "fresh": 56,
+        "fresh": 55,
         "signal": 70
       },
       "stage": "early",
       "stage_multiplier": 1.2,
       "confidence": 1.0,
-      "base_score": 51.91,
-      "explanation": "rustwright 是 Python 开源项目，主打「Playwright's API on a Rust CDP engine — Chromium browser automation for Python & Node, no driver subprocess. (Alpha)」；处于增长早期；社区健康（fork/star 比 7.1%，28 个 open issue）。"
+      "base_score": 48.77,
+      "explanation": "rustwright 是 Python 开源项目，主打「Playwright's API on a Rust CDP engine — Chromium browser automation for Python & Node, no driver subprocess. (Alpha)」；处于增长早期；社区健康（fork/star 比 7.2%，29 个 open issue）。"
     }
   },
   {
@@ -525,12 +530,12 @@
       "name": "Fluent-Install",
       "full_name": "zhouchentao666/Fluent-Install",
       "description": "一个免费开源的由cai-install的后端改编的前端自制的fluent，基于steamtools的入库工具 中文名：流畅入库 英文名：FluentInstall",
-      "stars": 996,
+      "stars": 997,
       "forks": 79,
       "open_issues": 3,
       "created_at": "2026-03-08T12:03:33+00:00",
       "pushed_at": "2026-12-13T04:30:15+00:00",
-      "updated_at": "2026-12-17T07:13:54+00:00",
+      "updated_at": "2026-12-18T10:14:35+00:00",
       "topics": [],
       "language": "JavaScript",
       "license": "GPL-3.0",
@@ -539,12 +544,8 @@
       "default_branch": "master",
       "archived": false,
       "search_score": 1.0,
-      "stars_7d_ago": 984,
+      "stars_7d_ago": 985,
       "star_series": [
-        {
-          "d": "11-18",
-          "s": 950
-        },
         {
           "d": "11-19",
           "s": 950
@@ -660,14 +661,18 @@
         {
           "d": "12-17",
           "s": 996
+        },
+        {
+          "d": "12-18",
+          "s": 997
         }
       ]
     },
     "score": {
-      "score": 58.66,
+      "score": 56.53,
       "breakdown": {
-        "vel": 39,
-        "acc": 52,
+        "vel": 31,
+        "acc": 58,
         "health": 85,
         "fresh": 22,
         "signal": 85
@@ -675,145 +680,151 @@
       "stage": "early",
       "stage_multiplier": 1.2,
       "confidence": 1.0,
-      "base_score": 48.88,
+      "base_score": 47.11,
       "explanation": "Fluent-Install 是 JavaScript 开源项目，主打「一个免费开源的由cai-install的后端改编的前端自制的fluent，基于steamtools的入库工具 中文名：流畅入库 英文名：FluentInstall」；处于增长早期；社区健康（fork/star 比 7.9%，3 个 open issue）、项目元数据完整。"
     }
   },
   {
     "repo": {
-      "owner": "LanQin996",
-      "name": "LanQin-Email",
-      "full_name": "LanQin996/LanQin-Email",
-      "description": "自托管邮件系统，提供现代化 Webmail 与管理后台，支持多域名、外部 IMAP、邮箱共享、细粒度权限和简繁英三语言。",
+      "owner": "alvinunreal",
+      "name": "awesome-submitlist",
+      "full_name": "alvinunreal/awesome-submitlist",
+      "description": "Junk-free, 300+ directories, launch sites, newsletters, communities, subreddits and marketplaces to submit your startup, with Domain Rating, traffic and pricing. Synced weekly from submitlist.io.",
       "stars": 200,
-      "forks": 65,
-      "open_issues": 3,
-      "created_at": "2026-06-14T16:39:26+00:00",
-      "pushed_at": "2026-12-14T04:35:33+00:00",
-      "updated_at": "2026-12-17T03:01:54+00:00",
+      "forks": 17,
+      "open_issues": 63,
+      "created_at": "2026-09-06T11:37:31+00:00",
+      "pushed_at": "2026-12-14T06:42:34+00:00",
+      "updated_at": "2026-12-17T18:57:33+00:00",
       "topics": [
-        "email",
-        "imap",
-        "self-hosted",
-        "smtp",
-        "webmail"
+        "awesome",
+        "awesome-list",
+        "backlinks",
+        "directories",
+        "directory-submission",
+        "indie-hackers",
+        "launch",
+        "marketing",
+        "newsletters",
+        "product-hunt",
+        "saas",
+        "seo",
+        "startup",
+        "submitlist",
+        "subreddits"
       ],
-      "language": "Go",
-      "license": "GPL-3.0",
-      "homepage": "https://sswx.de",
-      "html_url": "https://github.com/LanQin996/LanQin-Email",
+      "language": "JavaScript",
+      "license": "CC0-1.0",
+      "homepage": "https://submitlist.io/catalog",
+      "html_url": "https://github.com/alvinunreal/awesome-submitlist",
       "default_branch": "main",
       "archived": false,
       "search_score": 1.0,
-      "stars_7d_ago": 195,
+      "stars_7d_ago": 193,
       "star_series": [
         {
-          "d": "11-18",
-          "s": 183
-        },
-        {
           "d": "11-19",
-          "s": 183
+          "s": 179
         },
         {
           "d": "11-20",
-          "s": 185
+          "s": 179
         },
         {
           "d": "11-21",
-          "s": 185
+          "s": 180
         },
         {
           "d": "11-22",
-          "s": 185
+          "s": 180
         },
         {
           "d": "11-23",
-          "s": 185
+          "s": 180
         },
         {
           "d": "11-24",
-          "s": 185
+          "s": 181
         },
         {
           "d": "11-25",
-          "s": 185
+          "s": 181
         },
         {
           "d": "11-26",
-          "s": 185
+          "s": 181
         },
         {
           "d": "11-27",
-          "s": 187
+          "s": 182
         },
         {
           "d": "11-28",
-          "s": 187
+          "s": 183
         },
         {
           "d": "11-29",
-          "s": 187
+          "s": 183
         },
         {
           "d": "11-30",
-          "s": 187
+          "s": 184
         },
         {
           "d": "12-01",
-          "s": 188
+          "s": 185
         },
         {
           "d": "12-02",
-          "s": 188
+          "s": 186
         },
         {
           "d": "12-03",
-          "s": 188
+          "s": 187
         },
         {
           "d": "12-04",
-          "s": 188
+          "s": 187
         },
         {
           "d": "12-05",
-          "s": 188
+          "s": 187
         },
         {
           "d": "12-06",
-          "s": 189
+          "s": 187
         },
         {
           "d": "12-07",
-          "s": 189
+          "s": 187
         },
         {
           "d": "12-08",
-          "s": 193
+          "s": 187
         },
         {
           "d": "12-09",
-          "s": 194
+          "s": 191
         },
         {
           "d": "12-10",
-          "s": 195
+          "s": 191
         },
         {
           "d": "12-11",
-          "s": 195
+          "s": 192
         },
         {
           "d": "12-12",
-          "s": 196
+          "s": 193
         },
         {
           "d": "12-13",
-          "s": 196
+          "s": 194
         },
         {
           "d": "12-14",
-          "s": 198
+          "s": 197
         },
         {
           "d": "12-15",
@@ -821,28 +832,32 @@
         },
         {
           "d": "12-16",
-          "s": 199
+          "s": 198
         },
         {
           "d": "12-17",
+          "s": 200
+        },
+        {
+          "d": "12-18",
           "s": 200
         }
       ]
     },
     "score": {
-      "score": 53.82,
+      "score": 54.38,
       "breakdown": {
-        "vel": 21,
-        "acc": 43,
-        "health": 98,
-        "fresh": 49,
-        "signal": 85
+        "vel": 22,
+        "acc": 54,
+        "health": 51,
+        "fresh": 72,
+        "signal": 100
       },
       "stage": "early",
       "stage_multiplier": 1.2,
       "confidence": 1.0,
-      "base_score": 44.85,
-      "explanation": "LanQin-Email 是 Go 开源项目，主打「自托管邮件系统，提供现代化 Webmail 与管理后台，支持多域名、外部 IMAP、邮箱共享、细粒度权限和简繁英三语言。」；处于增长早期；社区健康（fork/star 比 32.5%，3 个 open issue）、项目元数据完整。"
+      "base_score": 45.32,
+      "explanation": "awesome-submitlist 是 JavaScript 开源项目，主打「Junk-free, 300+ directories, launch sites, newsletters, communities, subreddits and marketplaces to submit your startup, with Domain Rating, traffic and pricing. Synced weekly from submitlist.io.」；处于增长早期；项目元数据完整、开发活跃。"
     }
   }
 ]
