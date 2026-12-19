@@ -1,527 +1,504 @@
 [
   {
     "repo": {
-      "owner": "Yigder",
-      "name": "Prism",
-      "full_name": "Yigder/Prism",
-      "description": "Free, open-source YouTube Music client for Android: word-by-word lyrics, on-device mixes, karaoke, a DJ mode, Replay and Android Auto. No ads, no tracking.",
+      "owner": "abcwyc",
+      "name": "pi-agent-desktop",
+      "full_name": "abcwyc/pi-agent-desktop",
+      "description": "Pi — A cross-platform AI coding agent, bringing the Claude Code experience to your desktop. No environment setup, no terminal commands. Download and start coding right away.",
       "stars": 997,
-      "forks": 75,
-      "open_issues": 196,
-      "created_at": "2026-10-04T07:19:25+00:00",
-      "pushed_at": "2026-12-12T13:00:30+00:00",
-      "updated_at": "2026-12-18T10:22:26+00:00",
+      "forks": 128,
+      "open_issues": 13,
+      "created_at": "2026-07-22T05:09:48+00:00",
+      "pushed_at": "2026-12-15T09:51:27+00:00",
+      "updated_at": "2026-12-19T07:38:43+00:00",
       "topics": [
-        "android",
-        "android-auto",
-        "jetpack-compose",
-        "karaoke",
-        "kotlin",
-        "lyrics",
-        "lyrics-player",
-        "material-you",
-        "music",
-        "music-player",
-        "open-source",
-        "youtube-music"
+        "ai",
+        "ai-agent",
+        "desktop-app",
+        "pi"
       ],
-      "language": "Kotlin",
-      "license": "GPL-3.0",
-      "homepage": null,
-      "html_url": "https://github.com/Yigder/Prism",
+      "language": "TypeScript",
+      "license": "MIT",
+      "homepage": "https://pi.348580.xyz",
+      "html_url": "https://github.com/abcwyc/pi-agent-desktop",
       "default_branch": "main",
       "archived": false,
       "search_score": 1.0,
-      "stars_7d_ago": 909,
+      "stars_7d_ago": 976,
       "star_series": [
         {
-          "d": "11-19",
-          "s": 909
-        },
-        {
           "d": "11-20",
-          "s": 909
+          "s": 975
         },
         {
           "d": "11-21",
-          "s": 909
+          "s": 975
         },
         {
           "d": "11-22",
-          "s": 909
+          "s": 975
         },
         {
           "d": "11-23",
-          "s": 909
+          "s": 975
         },
         {
           "d": "11-24",
-          "s": 909
+          "s": 975
         },
         {
           "d": "11-25",
-          "s": 909
+          "s": 975
         },
         {
           "d": "11-26",
-          "s": 909
+          "s": 975
         },
         {
           "d": "11-27",
-          "s": 909
+          "s": 975
         },
         {
           "d": "11-28",
-          "s": 909
+          "s": 975
         },
         {
           "d": "11-29",
-          "s": 909
+          "s": 975
         },
         {
           "d": "11-30",
-          "s": 909
+          "s": 975
         },
         {
           "d": "12-01",
-          "s": 909
+          "s": 975
         },
         {
           "d": "12-02",
-          "s": 909
+          "s": 975
         },
         {
           "d": "12-03",
-          "s": 909
+          "s": 975
         },
         {
           "d": "12-04",
-          "s": 909
+          "s": 975
         },
         {
           "d": "12-05",
-          "s": 909
+          "s": 975
         },
         {
           "d": "12-06",
-          "s": 909
+          "s": 975
         },
         {
           "d": "12-07",
-          "s": 909
+          "s": 975
         },
         {
           "d": "12-08",
-          "s": 909
+          "s": 975
         },
         {
           "d": "12-09",
-          "s": 909
+          "s": 975
         },
         {
           "d": "12-10",
-          "s": 909
+          "s": 975
         },
         {
           "d": "12-11",
-          "s": 909
+          "s": 975
         },
         {
           "d": "12-12",
-          "s": 909
+          "s": 975
         },
         {
           "d": "12-13",
-          "s": 921
-        },
-        {
-          "d": "12-14",
-          "s": 946
-        },
-        {
-          "d": "12-15",
-          "s": 962
-        },
-        {
-          "d": "12-16",
-          "s": 977
-        },
-        {
-          "d": "12-17",
-          "s": 992
-        },
-        {
-          "d": "12-18",
-          "s": 997
-        }
-      ]
-    },
-    "score": {
-      "score": 93.2,
-      "breakdown": {
-        "vel": 82,
-        "acc": 99,
-        "health": 54,
-        "fresh": 79,
-        "signal": 70
-      },
-      "stage": "early",
-      "stage_multiplier": 1.2,
-      "confidence": 1.0,
-      "base_score": 77.67,
-      "explanation": "Prism 是 Kotlin 开源项目，主打「Free, open-source YouTube Music client for Android: word-by-word lyrics, on-device mixes, karaoke, a DJ mode, Replay and Android Auto. No ads, no tracking.」；处于增长早期，本周涨速 13 star/天，涨速在加快；开发活跃。"
-    }
-  },
-  {
-    "repo": {
-      "owner": "VigoZhao",
-      "name": "AI-Visual-Prompt-Cookbook",
-      "full_name": "VigoZhao/AI-Visual-Prompt-Cookbook",
-      "description": "Plug-and-play JSON style prompts for GPT Image 2 (ChatGPT Images 2.0) & Nano Banana Pro (Gemini 3 Pro Image), with text prompts for Midjourney. Copy one style.json, get a consistent look. New styles every week.",
-      "stars": 997,
-      "forks": 95,
-      "open_issues": 0,
-      "created_at": "2026-05-11T06:39:51+00:00",
-      "pushed_at": "2026-12-15T15:09:16+00:00",
-      "updated_at": "2026-12-18T11:37:04+00:00",
-      "topics": [
-        "ai-art",
-        "ai-prompts",
-        "design-resources",
-        "gemini",
-        "generative-ai",
-        "gpt-image",
-        "gpt-image-2",
-        "graphic-design",
-        "image-generation",
-        "json",
-        "midjourney",
-        "nano-banana",
-        "nano-banana-pro",
-        "poster-design",
-        "prompt-engineering",
-        "prompt-library",
-        "prompt-templates",
-        "prompts",
-        "style-transfer",
-        "text-to-image"
-      ],
-      "language": "HTML",
-      "license": "MIT",
-      "homepage": "https://prompts.vigocreativeai.com/site/",
-      "html_url": "https://github.com/VigoZhao/AI-Visual-Prompt-Cookbook",
-      "default_branch": "main",
-      "archived": false,
-      "search_score": 1.0,
-      "stars_7d_ago": 974,
-      "star_series": [
-        {
-          "d": "11-19",
-          "s": 937
-        },
-        {
-          "d": "11-20",
-          "s": 937
-        },
-        {
-          "d": "11-21",
-          "s": 937
-        },
-        {
-          "d": "11-22",
-          "s": 937
-        },
-        {
-          "d": "11-23",
-          "s": 937
-        },
-        {
-          "d": "11-24",
-          "s": 937
-        },
-        {
-          "d": "11-25",
-          "s": 937
-        },
-        {
-          "d": "11-26",
-          "s": 937
-        },
-        {
-          "d": "11-27",
-          "s": 937
-        },
-        {
-          "d": "11-28",
-          "s": 937
-        },
-        {
-          "d": "11-29",
-          "s": 937
-        },
-        {
-          "d": "11-30",
-          "s": 937
-        },
-        {
-          "d": "12-01",
-          "s": 937
-        },
-        {
-          "d": "12-02",
-          "s": 939
-        },
-        {
-          "d": "12-03",
-          "s": 941
-        },
-        {
-          "d": "12-04",
-          "s": 943
-        },
-        {
-          "d": "12-05",
-          "s": 945
-        },
-        {
-          "d": "12-06",
-          "s": 950
-        },
-        {
-          "d": "12-07",
-          "s": 959
-        },
-        {
-          "d": "12-08",
-          "s": 964
-        },
-        {
-          "d": "12-09",
-          "s": 964
-        },
-        {
-          "d": "12-10",
-          "s": 965
-        },
-        {
-          "d": "12-11",
-          "s": 968
-        },
-        {
-          "d": "12-12",
-          "s": 974
-        },
-        {
-          "d": "12-13",
-          "s": 979
-        },
-        {
-          "d": "12-14",
-          "s": 984
-        },
-        {
-          "d": "12-15",
-          "s": 985
-        },
-        {
-          "d": "12-16",
-          "s": 989
-        },
-        {
-          "d": "12-17",
-          "s": 992
-        },
-        {
-          "d": "12-18",
-          "s": 997
-        }
-      ]
-    },
-    "score": {
-      "score": 65.41,
-      "breakdown": {
-        "vel": 46,
-        "acc": 45,
-        "health": 91,
-        "fresh": 39,
-        "signal": 85
-      },
-      "stage": "early",
-      "stage_multiplier": 1.2,
-      "confidence": 1.0,
-      "base_score": 54.51,
-      "explanation": "AI-Visual-Prompt-Cookbook 是 HTML 开源项目，主打「Plug-and-play JSON style prompts for GPT Image 2 (ChatGPT Images 2.0) & Nano Banana Pro (Gemini 3 Pro Image), with text prompts for Midjourney. Copy one style.json, get a consistent look. New styles every week.」；处于增长早期，本周涨速 3.3 star/天；社区健康（fork/star 比 9.5%，0 个 open issue）、项目元数据完整。"
-    }
-  },
-  {
-    "repo": {
-      "owner": "Skyvern-AI",
-      "name": "rustwright",
-      "full_name": "Skyvern-AI/rustwright",
-      "description": "Playwright's API on a Rust CDP engine — Chromium browser automation for Python & Node, no driver subprocess. (Alpha)",
-      "stars": 997,
-      "forks": 72,
-      "open_issues": 29,
-      "created_at": "2026-07-07T16:00:40+00:00",
-      "pushed_at": "2026-12-16T17:03:50+00:00",
-      "updated_at": "2026-12-17T14:08:39+00:00",
-      "topics": [
-        "browser-automation",
-        "cdp",
-        "chrome-devtools-protocol",
-        "chromium",
-        "napi-rs",
-        "nodejs",
-        "playwright",
-        "pyo3",
-        "python",
-        "rust"
-      ],
-      "language": "Python",
-      "license": "MIT",
-      "homepage": null,
-      "html_url": "https://github.com/Skyvern-AI/rustwright",
-      "default_branch": "main",
-      "archived": false,
-      "search_score": 1.0,
-      "stars_7d_ago": 988,
-      "star_series": [
-        {
-          "d": "11-19",
-          "s": 961
-        },
-        {
-          "d": "11-20",
-          "s": 961
-        },
-        {
-          "d": "11-21",
-          "s": 962
-        },
-        {
-          "d": "11-22",
-          "s": 962
-        },
-        {
-          "d": "11-23",
-          "s": 962
-        },
-        {
-          "d": "11-24",
-          "s": 966
-        },
-        {
-          "d": "11-25",
-          "s": 967
-        },
-        {
-          "d": "11-26",
-          "s": 967
-        },
-        {
-          "d": "11-27",
-          "s": 970
-        },
-        {
-          "d": "11-28",
-          "s": 972
-        },
-        {
-          "d": "11-29",
-          "s": 973
-        },
-        {
-          "d": "11-30",
-          "s": 973
-        },
-        {
-          "d": "12-01",
-          "s": 974
-        },
-        {
-          "d": "12-02",
           "s": 976
         },
         {
-          "d": "12-03",
-          "s": 979
-        },
-        {
-          "d": "12-04",
-          "s": 980
-        },
-        {
-          "d": "12-05",
-          "s": 981
-        },
-        {
-          "d": "12-06",
-          "s": 983
-        },
-        {
-          "d": "12-07",
-          "s": 984
-        },
-        {
-          "d": "12-08",
-          "s": 985
-        },
-        {
-          "d": "12-09",
-          "s": 985
-        },
-        {
-          "d": "12-10",
-          "s": 986
-        },
-        {
-          "d": "12-11",
-          "s": 987
-        },
-        {
-          "d": "12-12",
-          "s": 988
-        },
-        {
-          "d": "12-13",
-          "s": 990
-        },
-        {
           "d": "12-14",
-          "s": 993
+          "s": 978
         },
         {
           "d": "12-15",
-          "s": 994
+          "s": 984
         },
         {
           "d": "12-16",
-          "s": 996
+          "s": 991
         },
         {
           "d": "12-17",
-          "s": 997
+          "s": 992
         },
         {
           "d": "12-18",
+          "s": 995
+        },
+        {
+          "d": "12-19",
           "s": 997
         }
       ]
     },
     "score": {
-      "score": 58.52,
+      "score": 73.3,
       "breakdown": {
-        "vel": 26,
-        "acc": 57,
-        "health": 77,
-        "fresh": 55,
-        "signal": 70
+        "vel": 38,
+        "acc": 95,
+        "health": 98,
+        "fresh": 59,
+        "signal": 85
       },
-      "stage": "early",
-      "stage_multiplier": 1.2,
+      "stage": "mid_early",
+      "stage_multiplier": 1.1,
       "confidence": 1.0,
-      "base_score": 48.77,
-      "explanation": "rustwright 是 Python 开源项目，主打「Playwright's API on a Rust CDP engine — Chromium browser automation for Python & Node, no driver subprocess. (Alpha)」；处于增长早期；社区健康（fork/star 比 7.2%，29 个 open issue）。"
+      "base_score": 66.64,
+      "explanation": "pi-agent-desktop 是 TypeScript 开源项目，主打「Pi — A cross-platform AI coding agent, bringing the Claude Code experience to your desktop. No environment setup, no terminal commands. Download and start coding right away.」；处于中早期增长，涨速在加快；社区健康（fork/star 比 12.8%，13 个 open issue）、项目元数据完整。"
+    }
+  },
+  {
+    "repo": {
+      "owner": "ArnasDon",
+      "name": "wacrm",
+      "full_name": "ArnasDon/wacrm",
+      "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+      "stars": 5000,
+      "forks": 8117,
+      "open_issues": 34,
+      "created_at": "2026-04-16T14:04:40+00:00",
+      "pushed_at": "2026-12-16T14:40:41+00:00",
+      "updated_at": "2026-12-19T10:16:44+00:00",
+      "topics": [
+        "crm",
+        "crm-template",
+        "mcp-server",
+        "nextjs",
+        "no-code",
+        "open-source-crm",
+        "sales-pipeline",
+        "self-hosted",
+        "shared-inbox",
+        "supabase",
+        "team-inbox",
+        "typescript",
+        "whatsapp",
+        "whatsapp-business-api",
+        "whatsapp-cloud-api",
+        "whatsapp-crm"
+      ],
+      "language": "TypeScript",
+      "license": "MIT",
+      "homepage": "https://fabulacrm.tech",
+      "html_url": "https://github.com/ArnasDon/wacrm",
+      "default_branch": "main",
+      "archived": false,
+      "search_score": 1.0,
+      "stars_7d_ago": 4954,
+      "star_series": [
+        {
+          "d": "11-20",
+          "s": 4954
+        },
+        {
+          "d": "11-21",
+          "s": 4954
+        },
+        {
+          "d": "11-22",
+          "s": 4954
+        },
+        {
+          "d": "11-23",
+          "s": 4954
+        },
+        {
+          "d": "11-24",
+          "s": 4954
+        },
+        {
+          "d": "11-25",
+          "s": 4954
+        },
+        {
+          "d": "11-26",
+          "s": 4954
+        },
+        {
+          "d": "11-27",
+          "s": 4954
+        },
+        {
+          "d": "11-28",
+          "s": 4954
+        },
+        {
+          "d": "11-29",
+          "s": 4954
+        },
+        {
+          "d": "11-30",
+          "s": 4954
+        },
+        {
+          "d": "12-01",
+          "s": 4954
+        },
+        {
+          "d": "12-02",
+          "s": 4954
+        },
+        {
+          "d": "12-03",
+          "s": 4954
+        },
+        {
+          "d": "12-04",
+          "s": 4954
+        },
+        {
+          "d": "12-05",
+          "s": 4954
+        },
+        {
+          "d": "12-06",
+          "s": 4954
+        },
+        {
+          "d": "12-07",
+          "s": 4954
+        },
+        {
+          "d": "12-08",
+          "s": 4954
+        },
+        {
+          "d": "12-09",
+          "s": 4954
+        },
+        {
+          "d": "12-10",
+          "s": 4954
+        },
+        {
+          "d": "12-11",
+          "s": 4954
+        },
+        {
+          "d": "12-12",
+          "s": 4954
+        },
+        {
+          "d": "12-13",
+          "s": 4954
+        },
+        {
+          "d": "12-14",
+          "s": 4954
+        },
+        {
+          "d": "12-15",
+          "s": 4954
+        },
+        {
+          "d": "12-16",
+          "s": 4954
+        },
+        {
+          "d": "12-17",
+          "s": 4966
+        },
+        {
+          "d": "12-18",
+          "s": 4985
+        },
+        {
+          "d": "12-19",
+          "s": 5000
+        }
+      ]
+    },
+    "score": {
+      "score": 68.65,
+      "breakdown": {
+        "vel": 55,
+        "acc": 99,
+        "health": 59,
+        "fresh": 33,
+        "signal": 85
+      },
+      "stage": "mid_early",
+      "stage_multiplier": 1.1,
+      "confidence": 1.0,
+      "base_score": 62.41,
+      "explanation": "wacrm 是 TypeScript 开源项目，主打「Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.」；处于中早期增长，本周涨速 6.6 star/天，涨速在加快；项目元数据完整。"
+    }
+  },
+  {
+    "repo": {
+      "owner": "emberian",
+      "name": "swarmholler",
+      "full_name": "emberian/swarmholler",
+      "description": "Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.",
+      "stars": 200,
+      "forks": 5,
+      "open_issues": 1,
+      "created_at": "2026-12-16T21:24:57+00:00",
+      "pushed_at": "2026-12-17T01:41:57+00:00",
+      "updated_at": "2026-12-19T11:03:07+00:00",
+      "topics": [],
+      "language": "Python",
+      "license": null,
+      "homepage": null,
+      "html_url": "https://github.com/emberian/swarmholler",
+      "default_branch": "main",
+      "archived": false,
+      "search_score": 1.0,
+      "stars_7d_ago": 0,
+      "star_series": [
+        {
+          "d": "11-20",
+          "s": 0
+        },
+        {
+          "d": "11-21",
+          "s": 0
+        },
+        {
+          "d": "11-22",
+          "s": 0
+        },
+        {
+          "d": "11-23",
+          "s": 0
+        },
+        {
+          "d": "11-24",
+          "s": 0
+        },
+        {
+          "d": "11-25",
+          "s": 0
+        },
+        {
+          "d": "11-26",
+          "s": 0
+        },
+        {
+          "d": "11-27",
+          "s": 0
+        },
+        {
+          "d": "11-28",
+          "s": 0
+        },
+        {
+          "d": "11-29",
+          "s": 0
+        },
+        {
+          "d": "11-30",
+          "s": 0
+        },
+        {
+          "d": "12-01",
+          "s": 0
+        },
+        {
+          "d": "12-02",
+          "s": 0
+        },
+        {
+          "d": "12-03",
+          "s": 0
+        },
+        {
+          "d": "12-04",
+          "s": 0
+        },
+        {
+          "d": "12-05",
+          "s": 0
+        },
+        {
+          "d": "12-06",
+          "s": 0
+        },
+        {
+          "d": "12-07",
+          "s": 0
+        },
+        {
+          "d": "12-08",
+          "s": 0
+        },
+        {
+          "d": "12-09",
+          "s": 0
+        },
+        {
+          "d": "12-10",
+          "s": 0
+        },
+        {
+          "d": "12-11",
+          "s": 0
+        },
+        {
+          "d": "12-12",
+          "s": 0
+        },
+        {
+          "d": "12-13",
+          "s": 0
+        },
+        {
+          "d": "12-14",
+          "s": 0
+        },
+        {
+          "d": "12-15",
+          "s": 0
+        },
+        {
+          "d": "12-16",
+          "s": 0
+        },
+        {
+          "d": "12-17",
+          "s": 8
+        },
+        {
+          "d": "12-18",
+          "s": 109
+        },
+        {
+          "d": "12-19",
+          "s": 200
+        }
+      ]
+    },
+    "score": {
+      "score": 68.15,
+      "breakdown": {
+        "vel": 92,
+        "acc": 99,
+        "health": 64,
+        "fresh": 99,
+        "signal": 35
+      },
+      "stage": "late",
+      "stage_multiplier": 0.85,
+      "confidence": 1.0,
+      "base_score": 80.18,
+      "explanation": "swarmholler 是 Python 开源项目，主打「Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.」；接近增长天花板，本周涨速 29 star/天，涨速在加快；开发活跃。"
     }
   },
   {
@@ -530,12 +507,12 @@
       "name": "Fluent-Install",
       "full_name": "zhouchentao666/Fluent-Install",
       "description": "一个免费开源的由cai-install的后端改编的前端自制的fluent，基于steamtools的入库工具 中文名：流畅入库 英文名：FluentInstall",
-      "stars": 997,
+      "stars": 999,
       "forks": 79,
       "open_issues": 3,
       "created_at": "2026-03-08T12:03:33+00:00",
       "pushed_at": "2026-12-13T04:30:15+00:00",
-      "updated_at": "2026-12-18T10:14:35+00:00",
+      "updated_at": "2026-12-18T15:06:43+00:00",
       "topics": [],
       "language": "JavaScript",
       "license": "GPL-3.0",
@@ -544,12 +521,8 @@
       "default_branch": "master",
       "archived": false,
       "search_score": 1.0,
-      "stars_7d_ago": 985,
+      "stars_7d_ago": 989,
       "star_series": [
-        {
-          "d": "11-19",
-          "s": 950
-        },
         {
           "d": "11-20",
           "s": 951
@@ -664,15 +637,19 @@
         },
         {
           "d": "12-18",
-          "s": 997
+          "s": 999
+        },
+        {
+          "d": "12-19",
+          "s": 999
         }
       ]
     },
     "score": {
-      "score": 56.53,
+      "score": 49.58,
       "breakdown": {
-        "vel": 31,
-        "acc": 58,
+        "vel": 24,
+        "acc": 48,
         "health": 85,
         "fresh": 22,
         "signal": 85
@@ -680,7 +657,7 @@
       "stage": "early",
       "stage_multiplier": 1.2,
       "confidence": 1.0,
-      "base_score": 47.11,
+      "base_score": 41.31,
       "explanation": "Fluent-Install 是 JavaScript 开源项目，主打「一个免费开源的由cai-install的后端改编的前端自制的fluent，基于steamtools的入库工具 中文名：流畅入库 英文名：FluentInstall」；处于增长早期；社区健康（fork/star 比 7.9%，3 个 open issue）、项目元数据完整。"
     }
   },
@@ -720,12 +697,8 @@
       "default_branch": "main",
       "archived": false,
       "search_score": 1.0,
-      "stars_7d_ago": 193,
+      "stars_7d_ago": 194,
       "star_series": [
-        {
-          "d": "11-19",
-          "s": 179
-        },
         {
           "d": "11-20",
           "s": 179
@@ -841,14 +814,18 @@
         {
           "d": "12-18",
           "s": 200
+        },
+        {
+          "d": "12-19",
+          "s": 200
         }
       ]
     },
     "score": {
-      "score": 54.38,
+      "score": 48.6,
       "breakdown": {
-        "vel": 22,
-        "acc": 54,
+        "vel": 17,
+        "acc": 46,
         "health": 51,
         "fresh": 72,
         "signal": 100
@@ -856,7 +833,7 @@
       "stage": "early",
       "stage_multiplier": 1.2,
       "confidence": 1.0,
-      "base_score": 45.32,
+      "base_score": 40.5,
       "explanation": "awesome-submitlist 是 JavaScript 开源项目，主打「Junk-free, 300+ directories, launch sites, newsletters, communities, subreddits and marketplaces to submit your startup, with Domain Rating, traffic and pricing. Synced weekly from submitlist.io.」；处于增长早期；项目元数据完整、开发活跃。"
     }
   }
