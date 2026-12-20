@@ -1,16 +1,686 @@
 [
   {
     "repo": {
+      "owner": "EveningStudy",
+      "name": "verre",
+      "full_name": "EveningStudy/verre",
+      "description": "Lightweight native UI (~14 MB Rust) for 22 built-in coding agents (Claude Code, Codex, Cursor, Antigravity, Gemini & more) + any ACP. Zero injection, zero footprint, mobile remote.",
+      "stars": 200,
+      "forks": 25,
+      "open_issues": 0,
+      "created_at": "2026-11-23T10:05:16+00:00",
+      "pushed_at": "2026-12-20T00:00:51+00:00",
+      "updated_at": "2026-12-20T10:38:07+00:00",
+      "topics": [
+        "acp",
+        "ai-coding",
+        "antigravity",
+        "claude-code",
+        "codex",
+        "coding-agent",
+        "cursor",
+        "deepseek-harness",
+        "desktop-app",
+        "developer-tools",
+        "devin",
+        "kimi-code",
+        "kiro",
+        "local-first",
+        "rust",
+        "tailscale",
+        "tauri",
+        "whisper",
+        "workbuddy"
+      ],
+      "language": "Rust",
+      "license": "MIT",
+      "homepage": null,
+      "html_url": "https://github.com/EveningStudy/verre",
+      "default_branch": "main",
+      "archived": false,
+      "search_score": 1.0,
+      "stars_7d_ago": 166,
+      "star_series": [
+        {
+          "d": "11-21",
+          "s": 161
+        },
+        {
+          "d": "11-22",
+          "s": 161
+        },
+        {
+          "d": "11-23",
+          "s": 161
+        },
+        {
+          "d": "11-24",
+          "s": 161
+        },
+        {
+          "d": "11-25",
+          "s": 161
+        },
+        {
+          "d": "11-26",
+          "s": 161
+        },
+        {
+          "d": "11-27",
+          "s": 161
+        },
+        {
+          "d": "11-28",
+          "s": 161
+        },
+        {
+          "d": "11-29",
+          "s": 161
+        },
+        {
+          "d": "11-30",
+          "s": 161
+        },
+        {
+          "d": "12-01",
+          "s": 161
+        },
+        {
+          "d": "12-02",
+          "s": 161
+        },
+        {
+          "d": "12-03",
+          "s": 161
+        },
+        {
+          "d": "12-04",
+          "s": 161
+        },
+        {
+          "d": "12-05",
+          "s": 161
+        },
+        {
+          "d": "12-06",
+          "s": 161
+        },
+        {
+          "d": "12-07",
+          "s": 161
+        },
+        {
+          "d": "12-08",
+          "s": 161
+        },
+        {
+          "d": "12-09",
+          "s": 161
+        },
+        {
+          "d": "12-10",
+          "s": 161
+        },
+        {
+          "d": "12-11",
+          "s": 161
+        },
+        {
+          "d": "12-12",
+          "s": 161
+        },
+        {
+          "d": "12-13",
+          "s": 161
+        },
+        {
+          "d": "12-14",
+          "s": 166
+        },
+        {
+          "d": "12-15",
+          "s": 176
+        },
+        {
+          "d": "12-16",
+          "s": 181
+        },
+        {
+          "d": "12-17",
+          "s": 192
+        },
+        {
+          "d": "12-18",
+          "s": 195
+        },
+        {
+          "d": "12-19",
+          "s": 197
+        },
+        {
+          "d": "12-20",
+          "s": 200
+        }
+      ]
+    },
+    "score": {
+      "score": 95.07,
+      "breakdown": {
+        "vel": 57,
+        "acc": 98,
+        "health": 94,
+        "fresh": 93,
+        "signal": 70
+      },
+      "stage": "early",
+      "stage_multiplier": 1.2,
+      "confidence": 1.0,
+      "base_score": 79.23,
+      "explanation": "verre 是 Rust 开源项目，主打「Lightweight native UI (~14 MB Rust) for 22 built-in coding agents (Claude Code, Codex, Cursor, Antigravity, Gemini & more) + any ACP. Zero injection, zero footprint, mobile remote.」；处于增长早期，本周涨速 4.9 star/天，涨速在加快；社区健康（fork/star 比 12.5%，0 个 open issue）、开发活跃。"
+    }
+  },
+  {
+    "repo": {
+      "owner": "arixbit",
+      "name": "xiaomu-desktop",
+      "full_name": "arixbit/xiaomu-desktop",
+      "description": "小幕：一个入口，聚合你的所有片源。简洁好用的桌面影视播放器。",
+      "stars": 200,
+      "forks": 21,
+      "open_issues": 2,
+      "created_at": "2026-11-11T08:52:29+00:00",
+      "pushed_at": "2026-12-20T09:04:54+00:00",
+      "updated_at": "2026-12-20T09:09:11+00:00",
+      "topics": [
+        "danmaku",
+        "desktop-app",
+        "go",
+        "iptv",
+        "macos-windows-tvbox",
+        "media-player",
+        "mygo",
+        "tvbox",
+        "video-player"
+      ],
+      "language": "Go",
+      "license": "MIT",
+      "homepage": "https://arixbit.github.io/xiaomu-desktop/",
+      "html_url": "https://github.com/arixbit/xiaomu-desktop",
+      "default_branch": "main",
+      "archived": false,
+      "search_score": 1.0,
+      "stars_7d_ago": 166,
+      "star_series": [
+        {
+          "d": "11-21",
+          "s": 105
+        },
+        {
+          "d": "11-22",
+          "s": 105
+        },
+        {
+          "d": "11-23",
+          "s": 105
+        },
+        {
+          "d": "11-24",
+          "s": 105
+        },
+        {
+          "d": "11-25",
+          "s": 105
+        },
+        {
+          "d": "11-26",
+          "s": 105
+        },
+        {
+          "d": "11-27",
+          "s": 105
+        },
+        {
+          "d": "11-28",
+          "s": 105
+        },
+        {
+          "d": "11-29",
+          "s": 105
+        },
+        {
+          "d": "11-30",
+          "s": 105
+        },
+        {
+          "d": "12-01",
+          "s": 105
+        },
+        {
+          "d": "12-02",
+          "s": 105
+        },
+        {
+          "d": "12-03",
+          "s": 105
+        },
+        {
+          "d": "12-04",
+          "s": 105
+        },
+        {
+          "d": "12-05",
+          "s": 105
+        },
+        {
+          "d": "12-06",
+          "s": 108
+        },
+        {
+          "d": "12-07",
+          "s": 117
+        },
+        {
+          "d": "12-08",
+          "s": 123
+        },
+        {
+          "d": "12-09",
+          "s": 131
+        },
+        {
+          "d": "12-10",
+          "s": 140
+        },
+        {
+          "d": "12-11",
+          "s": 147
+        },
+        {
+          "d": "12-12",
+          "s": 156
+        },
+        {
+          "d": "12-13",
+          "s": 161
+        },
+        {
+          "d": "12-14",
+          "s": 166
+        },
+        {
+          "d": "12-15",
+          "s": 172
+        },
+        {
+          "d": "12-16",
+          "s": 178
+        },
+        {
+          "d": "12-17",
+          "s": 187
+        },
+        {
+          "d": "12-18",
+          "s": 196
+        },
+        {
+          "d": "12-19",
+          "s": 197
+        },
+        {
+          "d": "12-20",
+          "s": 200
+        }
+      ]
+    },
+    "score": {
+      "score": 78.14,
+      "breakdown": {
+        "vel": 57,
+        "acc": 42,
+        "health": 87,
+        "fresh": 89,
+        "signal": 100
+      },
+      "stage": "early",
+      "stage_multiplier": 1.2,
+      "confidence": 1.0,
+      "base_score": 65.12,
+      "explanation": "xiaomu-desktop 是 Go 开源项目，主打「小幕：一个入口，聚合你的所有片源。简洁好用的桌面影视播放器。」；处于增长早期，本周涨速 4.9 star/天；社区健康（fork/star 比 10.5%，2 个 open issue）、项目元数据完整、开发活跃。"
+    }
+  },
+  {
+    "repo": {
+      "owner": "Kendoismebutmaybenot",
+      "name": "wondershot",
+      "full_name": "Kendoismebutmaybenot/wondershot",
+      "description": "Super Mario Bros. Wonder (Switch 2 Edition) recompilation for PC, built on Longshot. Get WondershotBuilder from Releases. No game files included.",
+      "stars": 200,
+      "forks": 5,
+      "open_issues": 17,
+      "created_at": "2026-11-23T23:58:26+00:00",
+      "pushed_at": "2026-12-20T09:48:05+00:00",
+      "updated_at": "2026-12-20T03:50:26+00:00",
+      "topics": [],
+      "language": "Python",
+      "license": "GPL-3.0",
+      "homepage": "https://github.com/Kendoismebutmaybenot/wondershot/releases",
+      "html_url": "https://github.com/Kendoismebutmaybenot/wondershot",
+      "default_branch": "main",
+      "archived": false,
+      "search_score": 1.0,
+      "stars_7d_ago": 182,
+      "star_series": [
+        {
+          "d": "11-21",
+          "s": 177
+        },
+        {
+          "d": "11-22",
+          "s": 177
+        },
+        {
+          "d": "11-23",
+          "s": 177
+        },
+        {
+          "d": "11-24",
+          "s": 177
+        },
+        {
+          "d": "11-25",
+          "s": 177
+        },
+        {
+          "d": "11-26",
+          "s": 177
+        },
+        {
+          "d": "11-27",
+          "s": 177
+        },
+        {
+          "d": "11-28",
+          "s": 177
+        },
+        {
+          "d": "11-29",
+          "s": 177
+        },
+        {
+          "d": "11-30",
+          "s": 177
+        },
+        {
+          "d": "12-01",
+          "s": 177
+        },
+        {
+          "d": "12-02",
+          "s": 177
+        },
+        {
+          "d": "12-03",
+          "s": 177
+        },
+        {
+          "d": "12-04",
+          "s": 177
+        },
+        {
+          "d": "12-05",
+          "s": 177
+        },
+        {
+          "d": "12-06",
+          "s": 177
+        },
+        {
+          "d": "12-07",
+          "s": 177
+        },
+        {
+          "d": "12-08",
+          "s": 177
+        },
+        {
+          "d": "12-09",
+          "s": 177
+        },
+        {
+          "d": "12-10",
+          "s": 178
+        },
+        {
+          "d": "12-11",
+          "s": 180
+        },
+        {
+          "d": "12-12",
+          "s": 181
+        },
+        {
+          "d": "12-13",
+          "s": 182
+        },
+        {
+          "d": "12-14",
+          "s": 182
+        },
+        {
+          "d": "12-15",
+          "s": 187
+        },
+        {
+          "d": "12-16",
+          "s": 189
+        },
+        {
+          "d": "12-17",
+          "s": 191
+        },
+        {
+          "d": "12-18",
+          "s": 191
+        },
+        {
+          "d": "12-19",
+          "s": 197
+        },
+        {
+          "d": "12-20",
+          "s": 200
+        }
+      ]
+    },
+    "score": {
+      "score": 72.98,
+      "breakdown": {
+        "vel": 41,
+        "acc": 86,
+        "health": 48,
+        "fresh": 93,
+        "signal": 70
+      },
+      "stage": "early",
+      "stage_multiplier": 1.2,
+      "confidence": 1.0,
+      "base_score": 60.82,
+      "explanation": "wondershot 是 Python 开源项目，主打「Super Mario Bros. Wonder (Switch 2 Edition) recompilation for PC, built on Longshot. Get WondershotBuilder from Releases. No game files included.」；处于增长早期，本周涨速 2.6 star/天，涨速在加快；开发活跃。"
+    }
+  },
+  {
+    "repo": {
+      "owner": "anomalyco",
+      "name": "deadbolt",
+      "full_name": "anomalyco/deadbolt",
+      "description": null,
+      "stars": 997,
+      "forks": 39,
+      "open_issues": 50,
+      "created_at": "2026-10-15T17:49:45+00:00",
+      "pushed_at": "2026-12-19T23:01:50+00:00",
+      "updated_at": "2026-12-20T08:52:47+00:00",
+      "topics": [],
+      "language": "Rust",
+      "license": "MIT",
+      "homepage": null,
+      "html_url": "https://github.com/anomalyco/deadbolt",
+      "default_branch": "dev",
+      "archived": false,
+      "search_score": 1.0,
+      "stars_7d_ago": 963,
+      "star_series": [
+        {
+          "d": "11-21",
+          "s": 931
+        },
+        {
+          "d": "11-22",
+          "s": 931
+        },
+        {
+          "d": "11-23",
+          "s": 931
+        },
+        {
+          "d": "11-24",
+          "s": 931
+        },
+        {
+          "d": "11-25",
+          "s": 931
+        },
+        {
+          "d": "11-26",
+          "s": 931
+        },
+        {
+          "d": "11-27",
+          "s": 931
+        },
+        {
+          "d": "11-28",
+          "s": 931
+        },
+        {
+          "d": "11-29",
+          "s": 931
+        },
+        {
+          "d": "11-30",
+          "s": 931
+        },
+        {
+          "d": "12-01",
+          "s": 931
+        },
+        {
+          "d": "12-02",
+          "s": 931
+        },
+        {
+          "d": "12-03",
+          "s": 931
+        },
+        {
+          "d": "12-04",
+          "s": 931
+        },
+        {
+          "d": "12-05",
+          "s": 931
+        },
+        {
+          "d": "12-06",
+          "s": 931
+        },
+        {
+          "d": "12-07",
+          "s": 931
+        },
+        {
+          "d": "12-08",
+          "s": 931
+        },
+        {
+          "d": "12-09",
+          "s": 931
+        },
+        {
+          "d": "12-10",
+          "s": 931
+        },
+        {
+          "d": "12-11",
+          "s": 938
+        },
+        {
+          "d": "12-12",
+          "s": 947
+        },
+        {
+          "d": "12-13",
+          "s": 954
+        },
+        {
+          "d": "12-14",
+          "s": 963
+        },
+        {
+          "d": "12-15",
+          "s": 968
+        },
+        {
+          "d": "12-16",
+          "s": 975
+        },
+        {
+          "d": "12-17",
+          "s": 978
+        },
+        {
+          "d": "12-18",
+          "s": 982
+        },
+        {
+          "d": "12-19",
+          "s": 995
+        },
+        {
+          "d": "12-20",
+          "s": 997
+        }
+      ]
+    },
+    "score": {
+      "score": 68.61,
+      "breakdown": {
+        "vel": 57,
+        "acc": 52,
+        "health": 60,
+        "fresh": 82,
+        "signal": 40
+      },
+      "stage": "early",
+      "stage_multiplier": 1.2,
+      "confidence": 1.0,
+      "base_score": 57.17,
+      "explanation": "deadbolt 是 Rust 方向的开源项目；处于增长早期，本周涨速 4.9 star/天；开发活跃。"
+    }
+  },
+  {
+    "repo": {
       "owner": "abcwyc",
       "name": "pi-agent-desktop",
       "full_name": "abcwyc/pi-agent-desktop",
       "description": "Pi — A cross-platform AI coding agent, bringing the Claude Code experience to your desktop. No environment setup, no terminal commands. Download and start coding right away.",
-      "stars": 997,
-      "forks": 128,
-      "open_issues": 13,
+      "stars": 999,
+      "forks": 129,
+      "open_issues": 6,
       "created_at": "2026-07-22T05:09:48+00:00",
-      "pushed_at": "2026-12-15T09:51:27+00:00",
-      "updated_at": "2026-12-19T07:38:43+00:00",
+      "pushed_at": "2026-12-20T07:51:53+00:00",
+      "updated_at": "2026-12-20T06:55:41+00:00",
       "topics": [
         "ai",
         "ai-agent",
@@ -24,95 +694,91 @@
       "default_branch": "main",
       "archived": false,
       "search_score": 1.0,
-      "stars_7d_ago": 976,
+      "stars_7d_ago": 978,
       "star_series": [
         {
-          "d": "11-20",
-          "s": 975
-        },
-        {
           "d": "11-21",
-          "s": 975
+          "s": 962
         },
         {
           "d": "11-22",
-          "s": 975
+          "s": 962
         },
         {
           "d": "11-23",
-          "s": 975
+          "s": 962
         },
         {
           "d": "11-24",
-          "s": 975
+          "s": 962
         },
         {
           "d": "11-25",
-          "s": 975
+          "s": 962
         },
         {
           "d": "11-26",
-          "s": 975
+          "s": 962
         },
         {
           "d": "11-27",
-          "s": 975
+          "s": 962
         },
         {
           "d": "11-28",
-          "s": 975
+          "s": 962
         },
         {
           "d": "11-29",
-          "s": 975
+          "s": 962
         },
         {
           "d": "11-30",
-          "s": 975
+          "s": 962
         },
         {
           "d": "12-01",
-          "s": 975
+          "s": 962
         },
         {
           "d": "12-02",
-          "s": 975
+          "s": 962
         },
         {
           "d": "12-03",
-          "s": 975
+          "s": 962
         },
         {
           "d": "12-04",
-          "s": 975
+          "s": 962
         },
         {
           "d": "12-05",
-          "s": 975
+          "s": 962
         },
         {
           "d": "12-06",
-          "s": 975
+          "s": 962
         },
         {
           "d": "12-07",
-          "s": 975
+          "s": 962
         },
         {
           "d": "12-08",
-          "s": 975
+          "s": 962
         },
         {
           "d": "12-09",
-          "s": 975
+          "s": 967
         },
         {
           "d": "12-10",
-          "s": 975
+          "s": 971
         },
         {
           "d": "12-11",
-          "s": 975
+          "s": 974
         },
         {
           "d": "12-12",
@@ -144,697 +810,28 @@
         },
         {
           "d": "12-19",
-          "s": 997
+          "s": 998
+        },
+        {
+          "d": "12-20",
+          "s": 999
         }
       ]
     },
     "score": {
-      "score": 73.3,
+      "score": 68.19,
       "breakdown": {
-        "vel": 38,
-        "acc": 95,
-        "health": 98,
+        "vel": 44,
+        "acc": 58,
+        "health": 99,
         "fresh": 59,
         "signal": 85
       },
       "stage": "mid_early",
       "stage_multiplier": 1.1,
       "confidence": 1.0,
-      "base_score": 66.64,
-      "explanation": "pi-agent-desktop 是 TypeScript 开源项目，主打「Pi — A cross-platform AI coding agent, bringing the Claude Code experience to your desktop. No environment setup, no terminal commands. Download and start coding right away.」；处于中早期增长，涨速在加快；社区健康（fork/star 比 12.8%，13 个 open issue）、项目元数据完整。"
-    }
-  },
-  {
-    "repo": {
-      "owner": "ArnasDon",
-      "name": "wacrm",
-      "full_name": "ArnasDon/wacrm",
-      "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
-      "stars": 5000,
-      "forks": 8117,
-      "open_issues": 34,
-      "created_at": "2026-04-16T14:04:40+00:00",
-      "pushed_at": "2026-12-16T14:40:41+00:00",
-      "updated_at": "2026-12-19T10:16:44+00:00",
-      "topics": [
-        "crm",
-        "crm-template",
-        "mcp-server",
-        "nextjs",
-        "no-code",
-        "open-source-crm",
-        "sales-pipeline",
-        "self-hosted",
-        "shared-inbox",
-        "supabase",
-        "team-inbox",
-        "typescript",
-        "whatsapp",
-        "whatsapp-business-api",
-        "whatsapp-cloud-api",
-        "whatsapp-crm"
-      ],
-      "language": "TypeScript",
-      "license": "MIT",
-      "homepage": "https://fabulacrm.tech",
-      "html_url": "https://github.com/ArnasDon/wacrm",
-      "default_branch": "main",
-      "archived": false,
-      "search_score": 1.0,
-      "stars_7d_ago": 4954,
-      "star_series": [
-        {
-          "d": "11-20",
-          "s": 4954
-        },
-        {
-          "d": "11-21",
-          "s": 4954
-        },
-        {
-          "d": "11-22",
-          "s": 4954
-        },
-        {
-          "d": "11-23",
-          "s": 4954
-        },
-        {
-          "d": "11-24",
-          "s": 4954
-        },
-        {
-          "d": "11-25",
-          "s": 4954
-        },
-        {
-          "d": "11-26",
-          "s": 4954
-        },
-        {
-          "d": "11-27",
-          "s": 4954
-        },
-        {
-          "d": "11-28",
-          "s": 4954
-        },
-        {
-          "d": "11-29",
-          "s": 4954
-        },
-        {
-          "d": "11-30",
-          "s": 4954
-        },
-        {
-          "d": "12-01",
-          "s": 4954
-        },
-        {
-          "d": "12-02",
-          "s": 4954
-        },
-        {
-          "d": "12-03",
-          "s": 4954
-        },
-        {
-          "d": "12-04",
-          "s": 4954
-        },
-        {
-          "d": "12-05",
-          "s": 4954
-        },
-        {
-          "d": "12-06",
-          "s": 4954
-        },
-        {
-          "d": "12-07",
-          "s": 4954
-        },
-        {
-          "d": "12-08",
-          "s": 4954
-        },
-        {
-          "d": "12-09",
-          "s": 4954
-        },
-        {
-          "d": "12-10",
-          "s": 4954
-        },
-        {
-          "d": "12-11",
-          "s": 4954
-        },
-        {
-          "d": "12-12",
-          "s": 4954
-        },
-        {
-          "d": "12-13",
-          "s": 4954
-        },
-        {
-          "d": "12-14",
-          "s": 4954
-        },
-        {
-          "d": "12-15",
-          "s": 4954
-        },
-        {
-          "d": "12-16",
-          "s": 4954
-        },
-        {
-          "d": "12-17",
-          "s": 4966
-        },
-        {
-          "d": "12-18",
-          "s": 4985
-        },
-        {
-          "d": "12-19",
-          "s": 5000
-        }
-      ]
-    },
-    "score": {
-      "score": 68.65,
-      "breakdown": {
-        "vel": 55,
-        "acc": 99,
-        "health": 59,
-        "fresh": 33,
-        "signal": 85
-      },
-      "stage": "mid_early",
-      "stage_multiplier": 1.1,
-      "confidence": 1.0,
-      "base_score": 62.41,
-      "explanation": "wacrm 是 TypeScript 开源项目，主打「Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.」；处于中早期增长，本周涨速 6.6 star/天，涨速在加快；项目元数据完整。"
-    }
-  },
-  {
-    "repo": {
-      "owner": "emberian",
-      "name": "swarmholler",
-      "full_name": "emberian/swarmholler",
-      "description": "Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.",
-      "stars": 200,
-      "forks": 5,
-      "open_issues": 1,
-      "created_at": "2026-12-16T21:24:57+00:00",
-      "pushed_at": "2026-12-17T01:41:57+00:00",
-      "updated_at": "2026-12-19T11:03:07+00:00",
-      "topics": [],
-      "language": "Python",
-      "license": null,
-      "homepage": null,
-      "html_url": "https://github.com/emberian/swarmholler",
-      "default_branch": "main",
-      "archived": false,
-      "search_score": 1.0,
-      "stars_7d_ago": 0,
-      "star_series": [
-        {
-          "d": "11-20",
-          "s": 0
-        },
-        {
-          "d": "11-21",
-          "s": 0
-        },
-        {
-          "d": "11-22",
-          "s": 0
-        },
-        {
-          "d": "11-23",
-          "s": 0
-        },
-        {
-          "d": "11-24",
-          "s": 0
-        },
-        {
-          "d": "11-25",
-          "s": 0
-        },
-        {
-          "d": "11-26",
-          "s": 0
-        },
-        {
-          "d": "11-27",
-          "s": 0
-        },
-        {
-          "d": "11-28",
-          "s": 0
-        },
-        {
-          "d": "11-29",
-          "s": 0
-        },
-        {
-          "d": "11-30",
-          "s": 0
-        },
-        {
-          "d": "12-01",
-          "s": 0
-        },
-        {
-          "d": "12-02",
-          "s": 0
-        },
-        {
-          "d": "12-03",
-          "s": 0
-        },
-        {
-          "d": "12-04",
-          "s": 0
-        },
-        {
-          "d": "12-05",
-          "s": 0
-        },
-        {
-          "d": "12-06",
-          "s": 0
-        },
-        {
-          "d": "12-07",
-          "s": 0
-        },
-        {
-          "d": "12-08",
-          "s": 0
-        },
-        {
-          "d": "12-09",
-          "s": 0
-        },
-        {
-          "d": "12-10",
-          "s": 0
-        },
-        {
-          "d": "12-11",
-          "s": 0
-        },
-        {
-          "d": "12-12",
-          "s": 0
-        },
-        {
-          "d": "12-13",
-          "s": 0
-        },
-        {
-          "d": "12-14",
-          "s": 0
-        },
-        {
-          "d": "12-15",
-          "s": 0
-        },
-        {
-          "d": "12-16",
-          "s": 0
-        },
-        {
-          "d": "12-17",
-          "s": 8
-        },
-        {
-          "d": "12-18",
-          "s": 109
-        },
-        {
-          "d": "12-19",
-          "s": 200
-        }
-      ]
-    },
-    "score": {
-      "score": 68.15,
-      "breakdown": {
-        "vel": 92,
-        "acc": 99,
-        "health": 64,
-        "fresh": 99,
-        "signal": 35
-      },
-      "stage": "late",
-      "stage_multiplier": 0.85,
-      "confidence": 1.0,
-      "base_score": 80.18,
-      "explanation": "swarmholler 是 Python 开源项目，主打「Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.」；接近增长天花板，本周涨速 29 star/天，涨速在加快；开发活跃。"
-    }
-  },
-  {
-    "repo": {
-      "owner": "zhouchentao666",
-      "name": "Fluent-Install",
-      "full_name": "zhouchentao666/Fluent-Install",
-      "description": "一个免费开源的由cai-install的后端改编的前端自制的fluent，基于steamtools的入库工具 中文名：流畅入库 英文名：FluentInstall",
-      "stars": 999,
-      "forks": 79,
-      "open_issues": 3,
-      "created_at": "2026-03-08T12:03:33+00:00",
-      "pushed_at": "2026-12-13T04:30:15+00:00",
-      "updated_at": "2026-12-18T15:06:43+00:00",
-      "topics": [],
-      "language": "JavaScript",
-      "license": "GPL-3.0",
-      "homepage": "https://zhouchentao666.github.io/Fluent-Install/",
-      "html_url": "https://github.com/zhouchentao666/Fluent-Install",
-      "default_branch": "master",
-      "archived": false,
-      "search_score": 1.0,
-      "stars_7d_ago": 989,
-      "star_series": [
-        {
-          "d": "11-20",
-          "s": 951
-        },
-        {
-          "d": "11-21",
-          "s": 955
-        },
-        {
-          "d": "11-22",
-          "s": 957
-        },
-        {
-          "d": "11-23",
-          "s": 960
-        },
-        {
-          "d": "11-24",
-          "s": 962
-        },
-        {
-          "d": "11-25",
-          "s": 962
-        },
-        {
-          "d": "11-26",
-          "s": 963
-        },
-        {
-          "d": "11-27",
-          "s": 965
-        },
-        {
-          "d": "11-28",
-          "s": 967
-        },
-        {
-          "d": "11-29",
-          "s": 969
-        },
-        {
-          "d": "11-30",
-          "s": 970
-        },
-        {
-          "d": "12-01",
-          "s": 970
-        },
-        {
-          "d": "12-02",
-          "s": 970
-        },
-        {
-          "d": "12-03",
-          "s": 971
-        },
-        {
-          "d": "12-04",
-          "s": 973
-        },
-        {
-          "d": "12-05",
-          "s": 976
-        },
-        {
-          "d": "12-06",
-          "s": 978
-        },
-        {
-          "d": "12-07",
-          "s": 978
-        },
-        {
-          "d": "12-08",
-          "s": 979
-        },
-        {
-          "d": "12-09",
-          "s": 980
-        },
-        {
-          "d": "12-10",
-          "s": 982
-        },
-        {
-          "d": "12-11",
-          "s": 984
-        },
-        {
-          "d": "12-12",
-          "s": 985
-        },
-        {
-          "d": "12-13",
-          "s": 989
-        },
-        {
-          "d": "12-14",
-          "s": 990
-        },
-        {
-          "d": "12-15",
-          "s": 993
-        },
-        {
-          "d": "12-16",
-          "s": 995
-        },
-        {
-          "d": "12-17",
-          "s": 996
-        },
-        {
-          "d": "12-18",
-          "s": 999
-        },
-        {
-          "d": "12-19",
-          "s": 999
-        }
-      ]
-    },
-    "score": {
-      "score": 49.58,
-      "breakdown": {
-        "vel": 24,
-        "acc": 48,
-        "health": 85,
-        "fresh": 22,
-        "signal": 85
-      },
-      "stage": "early",
-      "stage_multiplier": 1.2,
-      "confidence": 1.0,
-      "base_score": 41.31,
-      "explanation": "Fluent-Install 是 JavaScript 开源项目，主打「一个免费开源的由cai-install的后端改编的前端自制的fluent，基于steamtools的入库工具 中文名：流畅入库 英文名：FluentInstall」；处于增长早期；社区健康（fork/star 比 7.9%，3 个 open issue）、项目元数据完整。"
-    }
-  },
-  {
-    "repo": {
-      "owner": "alvinunreal",
-      "name": "awesome-submitlist",
-      "full_name": "alvinunreal/awesome-submitlist",
-      "description": "Junk-free, 300+ directories, launch sites, newsletters, communities, subreddits and marketplaces to submit your startup, with Domain Rating, traffic and pricing. Synced weekly from submitlist.io.",
-      "stars": 200,
-      "forks": 17,
-      "open_issues": 63,
-      "created_at": "2026-09-06T11:37:31+00:00",
-      "pushed_at": "2026-12-14T06:42:34+00:00",
-      "updated_at": "2026-12-17T18:57:33+00:00",
-      "topics": [
-        "awesome",
-        "awesome-list",
-        "backlinks",
-        "directories",
-        "directory-submission",
-        "indie-hackers",
-        "launch",
-        "marketing",
-        "newsletters",
-        "product-hunt",
-        "saas",
-        "seo",
-        "startup",
-        "submitlist",
-        "subreddits"
-      ],
-      "language": "JavaScript",
-      "license": "CC0-1.0",
-      "homepage": "https://submitlist.io/catalog",
-      "html_url": "https://github.com/alvinunreal/awesome-submitlist",
-      "default_branch": "main",
-      "archived": false,
-      "search_score": 1.0,
-      "stars_7d_ago": 194,
-      "star_series": [
-        {
-          "d": "11-20",
-          "s": 179
-        },
-        {
-          "d": "11-21",
-          "s": 180
-        },
-        {
-          "d": "11-22",
-          "s": 180
-        },
-        {
-          "d": "11-23",
-          "s": 180
-        },
-        {
-          "d": "11-24",
-          "s": 181
-        },
-        {
-          "d": "11-25",
-          "s": 181
-        },
-        {
-          "d": "11-26",
-          "s": 181
-        },
-        {
-          "d": "11-27",
-          "s": 182
-        },
-        {
-          "d": "11-28",
-          "s": 183
-        },
-        {
-          "d": "11-29",
-          "s": 183
-        },
-        {
-          "d": "11-30",
-          "s": 184
-        },
-        {
-          "d": "12-01",
-          "s": 185
-        },
-        {
-          "d": "12-02",
-          "s": 186
-        },
-        {
-          "d": "12-03",
-          "s": 187
-        },
-        {
-          "d": "12-04",
-          "s": 187
-        },
-        {
-          "d": "12-05",
-          "s": 187
-        },
-        {
-          "d": "12-06",
-          "s": 187
-        },
-        {
-          "d": "12-07",
-          "s": 187
-        },
-        {
-          "d": "12-08",
-          "s": 187
-        },
-        {
-          "d": "12-09",
-          "s": 191
-        },
-        {
-          "d": "12-10",
-          "s": 191
-        },
-        {
-          "d": "12-11",
-          "s": 192
-        },
-        {
-          "d": "12-12",
-          "s": 193
-        },
-        {
-          "d": "12-13",
-          "s": 194
-        },
-        {
-          "d": "12-14",
-          "s": 197
-        },
-        {
-          "d": "12-15",
-          "s": 198
-        },
-        {
-          "d": "12-16",
-          "s": 198
-        },
-        {
-          "d": "12-17",
-          "s": 200
-        },
-        {
-          "d": "12-18",
-          "s": 200
-        },
-        {
-          "d": "12-19",
-          "s": 200
-        }
-      ]
-    },
-    "score": {
-      "score": 48.6,
-      "breakdown": {
-        "vel": 17,
-        "acc": 46,
-        "health": 51,
-        "fresh": 72,
-        "signal": 100
-      },
-      "stage": "early",
-      "stage_multiplier": 1.2,
-      "confidence": 1.0,
-      "base_score": 40.5,
-      "explanation": "awesome-submitlist 是 JavaScript 开源项目，主打「Junk-free, 300+ directories, launch sites, newsletters, communities, subreddits and marketplaces to submit your startup, with Domain Rating, traffic and pricing. Synced weekly from submitlist.io.」；处于增长早期；项目元数据完整、开发活跃。"
+      "base_score": 61.99,
+      "explanation": "pi-agent-desktop 是 TypeScript 开源项目，主打「Pi — A cross-platform AI coding agent, bringing the Claude Code experience to your desktop. No environment setup, no terminal commands. Download and start coding right away.」；处于中早期增长，本周涨速 3.0 star/天；社区健康（fork/star 比 12.9%，6 个 open issue）、项目元数据完整。"
     }
   }
 ]
