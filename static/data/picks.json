@@ -1,793 +1,478 @@
 [
   {
     "repo": {
-      "owner": "hongye007",
-      "name": "open-pose-costume",
-      "full_name": "hongye007/open-pose-costume",
-      "description": "A bilingual reference studio for poses, costumes, and AI character creation.",
-      "stars": 998,
-      "forks": 252,
-      "open_issues": 1,
-      "created_at": "2026-10-29T22:05:35+00:00",
-      "pushed_at": "2026-12-20T10:39:33+00:00",
-      "updated_at": "2026-12-26T09:21:20+00:00",
-      "topics": [],
-      "language": "TypeScript",
-      "license": "NOASSERTION",
-      "homepage": "https://omilic.com",
-      "html_url": "https://github.com/hongye007/open-pose-costume",
+      "owner": "wangwanjie",
+      "name": "gately",
+      "full_name": "wangwanjie/gately",
+      "description": "Self-hosted gateway with a web UI: reverse proxy, automatic HTTPS, DDNS, NAT traversal, WAF and fail2ban-style bans in one binary.",
+      "stars": 996,
+      "forks": 125,
+      "open_issues": 0,
+      "created_at": "2026-10-15T23:10:45+00:00",
+      "pushed_at": "2026-12-26T08:51:44+00:00",
+      "updated_at": "2026-12-27T11:16:23+00:00",
+      "topics": [
+        "acme",
+        "cloudflare-tunnel",
+        "ddns",
+        "docker",
+        "fail2ban",
+        "fnos",
+        "frp",
+        "go",
+        "homelab",
+        "letsencrypt",
+        "nas",
+        "nat-traversal",
+        "openwrt",
+        "port-forwarding",
+        "reverse-proxy",
+        "self-hosted",
+        "selfhosted",
+        "stun",
+        "tailscale",
+        "waf"
+      ],
+      "language": "Go",
+      "license": "Apache-2.0",
+      "homepage": "https://gately.cn",
+      "html_url": "https://github.com/wangwanjie/gately",
       "default_branch": "main",
       "archived": false,
       "search_score": 1.0,
-      "stars_7d_ago": 917,
+      "stars_7d_ago": 957,
       "star_series": [
         {
-          "d": "11-27",
-          "s": 870
-        },
-        {
           "d": "11-28",
-          "s": 876
+          "s": 939
         },
         {
           "d": "11-29",
-          "s": 877
+          "s": 939
         },
         {
           "d": "11-30",
-          "s": 881
+          "s": 939
         },
         {
           "d": "12-01",
-          "s": 882
+          "s": 939
         },
         {
           "d": "12-02",
-          "s": 888
+          "s": 939
         },
         {
           "d": "12-03",
-          "s": 889
+          "s": 939
         },
         {
           "d": "12-04",
-          "s": 892
+          "s": 939
         },
         {
           "d": "12-05",
-          "s": 893
+          "s": 939
         },
         {
           "d": "12-06",
-          "s": 896
+          "s": 939
         },
         {
           "d": "12-07",
-          "s": 900
+          "s": 939
         },
         {
           "d": "12-08",
-          "s": 903
+          "s": 939
         },
         {
           "d": "12-09",
-          "s": 905
+          "s": 939
         },
         {
           "d": "12-10",
-          "s": 906
+          "s": 939
         },
         {
           "d": "12-11",
-          "s": 909
+          "s": 939
         },
         {
           "d": "12-12",
-          "s": 911
+          "s": 939
         },
         {
           "d": "12-13",
-          "s": 911
+          "s": 939
         },
         {
           "d": "12-14",
-          "s": 912
+          "s": 939
         },
         {
           "d": "12-15",
-          "s": 913
+          "s": 939
         },
         {
           "d": "12-16",
-          "s": 914
+          "s": 939
         },
         {
           "d": "12-17",
-          "s": 914
+          "s": 939
         },
         {
           "d": "12-18",
-          "s": 914
+          "s": 939
         },
         {
           "d": "12-19",
-          "s": 915
+          "s": 943
         },
         {
           "d": "12-20",
-          "s": 917
+          "s": 948
         },
         {
           "d": "12-21",
-          "s": 920
-        },
-        {
-          "d": "12-22",
           "s": 957
         },
         {
+          "d": "12-22",
+          "s": 970
+        },
+        {
           "d": "12-23",
-          "s": 982
+          "s": 973
         },
         {
           "d": "12-24",
-          "s": 993
+          "s": 976
         },
         {
           "d": "12-25",
-          "s": 995
+          "s": 984
+        },
+        {
+          "d": "12-26",
+          "s": 992
+        },
+        {
+          "d": "12-27",
+          "s": 996
+        }
+      ]
+    },
+    "score": {
+      "score": 91.18,
+      "breakdown": {
+        "vel": 59,
+        "acc": 76,
+        "health": 100,
+        "fresh": 80,
+        "signal": 85
+      },
+      "stage": "early",
+      "stage_multiplier": 1.2,
+      "confidence": 1.0,
+      "base_score": 75.98,
+      "explanation": "gately 是 Go 开源项目，主打「Self-hosted gateway with a web UI: reverse proxy, automatic HTTPS, DDNS, NAT traversal, WAF and fail2ban-style bans in one binary.」；处于增长早期，本周涨速 5.6 star/天，涨速在加快；社区健康（fork/star 比 12.6%，0 个 open issue）、项目元数据完整、开发活跃。"
+    }
+  },
+  {
+    "repo": {
+      "owner": "since2006",
+      "name": "shell-rs",
+      "full_name": "since2006/shell-rs",
+      "description": "High-performance native SSH client in Rust, GPU-rendered with GPUI: host manager, terminal, WinSCP-style SFTP and port forwarding. Rust 编写、GPU 渲染的原生 SSH 客户端。",
+      "stars": 1000,
+      "forks": 119,
+      "open_issues": 38,
+      "created_at": "2026-09-11T12:41:59+00:00",
+      "pushed_at": "2026-12-25T15:04:54+00:00",
+      "updated_at": "2026-12-27T04:38:07+00:00",
+      "topics": [
+        "ai-agents",
+        "cross-platform",
+        "desktop-app",
+        "devops",
+        "gpu",
+        "gpui",
+        "jump-host",
+        "port-forwarding",
+        "rust",
+        "sftp",
+        "sftp-client",
+        "ssh",
+        "ssh-client",
+        "terminal",
+        "terminal-emulator",
+        "winscp",
+        "xshell"
+      ],
+      "language": "Rust",
+      "license": "GPL-3.0",
+      "homepage": "https://shellrs.com",
+      "html_url": "https://github.com/since2006/shell-rs",
+      "default_branch": "main",
+      "archived": false,
+      "search_score": 1.0,
+      "stars_7d_ago": 976,
+      "star_series": [
+        {
+          "d": "11-28",
+          "s": 965
+        },
+        {
+          "d": "11-29",
+          "s": 965
+        },
+        {
+          "d": "11-30",
+          "s": 965
+        },
+        {
+          "d": "12-01",
+          "s": 965
+        },
+        {
+          "d": "12-02",
+          "s": 965
+        },
+        {
+          "d": "12-03",
+          "s": 965
+        },
+        {
+          "d": "12-04",
+          "s": 965
+        },
+        {
+          "d": "12-05",
+          "s": 965
+        },
+        {
+          "d": "12-06",
+          "s": 965
+        },
+        {
+          "d": "12-07",
+          "s": 965
+        },
+        {
+          "d": "12-08",
+          "s": 965
+        },
+        {
+          "d": "12-09",
+          "s": 965
+        },
+        {
+          "d": "12-10",
+          "s": 965
+        },
+        {
+          "d": "12-11",
+          "s": 965
+        },
+        {
+          "d": "12-12",
+          "s": 965
+        },
+        {
+          "d": "12-13",
+          "s": 965
+        },
+        {
+          "d": "12-14",
+          "s": 965
+        },
+        {
+          "d": "12-15",
+          "s": 965
+        },
+        {
+          "d": "12-16",
+          "s": 965
+        },
+        {
+          "d": "12-17",
+          "s": 965
+        },
+        {
+          "d": "12-18",
+          "s": 965
+        },
+        {
+          "d": "12-19",
+          "s": 965
+        },
+        {
+          "d": "12-20",
+          "s": 968
+        },
+        {
+          "d": "12-21",
+          "s": 976
+        },
+        {
+          "d": "12-22",
+          "s": 978
+        },
+        {
+          "d": "12-23",
+          "s": 984
+        },
+        {
+          "d": "12-24",
+          "s": 987
+        },
+        {
+          "d": "12-25",
+          "s": 991
         },
         {
           "d": "12-26",
           "s": 998
-        }
-      ]
-    },
-    "score": {
-      "score": 100.0,
-      "breakdown": {
-        "vel": 73,
-        "acc": 99,
-        "health": 100,
-        "fresh": 84,
-        "signal": 70
-      },
-      "stage": "early",
-      "stage_multiplier": 1.2,
-      "confidence": 1.0,
-      "base_score": 85.41,
-      "explanation": "open-pose-costume 是 TypeScript 开源项目，主打「A bilingual reference studio for poses, costumes, and AI character creation.」；处于增长早期，本周涨速 12 star/天，涨速在加快；社区健康（fork/star 比 25.3%，1 个 open issue）、开发活跃。"
-    }
-  },
-  {
-    "repo": {
-      "owner": "Symbolia-Assurance",
-      "name": "hybrid-cls-v2",
-      "full_name": "Symbolia-Assurance/hybrid-cls-v2",
-      "description": "Efficient KV-Cache & Fast-Weight Prefill for coding and language",
-      "stars": 997,
-      "forks": 98,
-      "open_issues": 4,
-      "created_at": "2026-12-25T01:54:16+00:00",
-      "pushed_at": "2026-12-26T09:46:31+00:00",
-      "updated_at": "2026-12-26T11:57:01+00:00",
-      "topics": [],
-      "language": "Python",
-      "license": "NOASSERTION",
-      "homepage": null,
-      "html_url": "https://github.com/Symbolia-Assurance/hybrid-cls-v2",
-      "default_branch": "main",
-      "archived": false,
-      "search_score": 1.0,
-      "stars_7d_ago": 833,
-      "star_series": [
-        {
-          "d": "11-27",
-          "s": 833
-        },
-        {
-          "d": "11-28",
-          "s": 833
-        },
-        {
-          "d": "11-29",
-          "s": 833
-        },
-        {
-          "d": "11-30",
-          "s": 833
-        },
-        {
-          "d": "12-01",
-          "s": 833
-        },
-        {
-          "d": "12-02",
-          "s": 833
-        },
-        {
-          "d": "12-03",
-          "s": 833
-        },
-        {
-          "d": "12-04",
-          "s": 833
-        },
-        {
-          "d": "12-05",
-          "s": 833
-        },
-        {
-          "d": "12-06",
-          "s": 833
-        },
-        {
-          "d": "12-07",
-          "s": 833
-        },
-        {
-          "d": "12-08",
-          "s": 833
-        },
-        {
-          "d": "12-09",
-          "s": 833
-        },
-        {
-          "d": "12-10",
-          "s": 833
-        },
-        {
-          "d": "12-11",
-          "s": 833
-        },
-        {
-          "d": "12-12",
-          "s": 833
-        },
-        {
-          "d": "12-13",
-          "s": 833
-        },
-        {
-          "d": "12-14",
-          "s": 833
-        },
-        {
-          "d": "12-15",
-          "s": 833
-        },
-        {
-          "d": "12-16",
-          "s": 833
-        },
-        {
-          "d": "12-17",
-          "s": 833
-        },
-        {
-          "d": "12-18",
-          "s": 833
-        },
-        {
-          "d": "12-19",
-          "s": 833
-        },
-        {
-          "d": "12-20",
-          "s": 833
-        },
-        {
-          "d": "12-21",
-          "s": 833
-        },
-        {
-          "d": "12-22",
-          "s": 833
-        },
-        {
-          "d": "12-23",
-          "s": 833
-        },
-        {
-          "d": "12-24",
-          "s": 833
-        },
-        {
-          "d": "12-25",
-          "s": 904
-        },
-        {
-          "d": "12-26",
-          "s": 997
-        }
-      ]
-    },
-    "score": {
-      "score": 100.0,
-      "breakdown": {
-        "vel": 92,
-        "acc": 99,
-        "health": 92,
-        "fresh": 100,
-        "signal": 55
-      },
-      "stage": "early",
-      "stage_multiplier": 1.2,
-      "confidence": 1.0,
-      "base_score": 90.19,
-      "explanation": "hybrid-cls-v2 是 Python 开源项目，主打「Efficient KV-Cache & Fast-Weight Prefill for coding and language」；处于增长早期，本周涨速 23 star/天，涨速在加快；社区健康（fork/star 比 9.8%，4 个 open issue）、开发活跃。"
-    }
-  },
-  {
-    "repo": {
-      "owner": "nano-muse",
-      "name": "nanoMuse",
-      "full_name": "nano-muse/nanoMuse",
-      "description": "nanoMuse: an open-source personal agent for every device you own. One agent with a name and a look of its own that does things, keeps working while the app is closed, remembers you, and asks before anything you cannot undo. On Android, iPhone and iPad, Windows / macOS / Linux and in the browser; your phone's screen and your computer as its hands.",
-      "stars": 4995,
-      "forks": 647,
-      "open_issues": 246,
-      "created_at": "2026-09-23T06:13:06+00:00",
-      "pushed_at": "2026-12-26T08:49:42+00:00",
-      "updated_at": "2026-12-26T10:59:46+00:00",
-      "topics": [
-        "agent-skills",
-        "ai-agent",
-        "android",
-        "computer-use",
-        "cross-device",
-        "desktop-app",
-        "gui-agent",
-        "ios",
-        "linux",
-        "llm",
-        "mcp",
-        "meta-muse",
-        "mobile-agent",
-        "muse",
-        "nanomuse",
-        "openminis",
-        "openmuse",
-        "personal-agent"
-      ],
-      "language": "Kotlin",
-      "license": "GPL-3.0",
-      "homepage": "https://nanomuse.cn/",
-      "html_url": "https://github.com/nano-muse/nanoMuse",
-      "default_branch": "main",
-      "archived": false,
-      "search_score": 1.0,
-      "stars_7d_ago": 4890,
-      "star_series": [
-        {
-          "d": "11-27",
-          "s": 4890
-        },
-        {
-          "d": "11-28",
-          "s": 4890
-        },
-        {
-          "d": "11-29",
-          "s": 4890
-        },
-        {
-          "d": "11-30",
-          "s": 4890
-        },
-        {
-          "d": "12-01",
-          "s": 4890
-        },
-        {
-          "d": "12-02",
-          "s": 4890
-        },
-        {
-          "d": "12-03",
-          "s": 4890
-        },
-        {
-          "d": "12-04",
-          "s": 4890
-        },
-        {
-          "d": "12-05",
-          "s": 4890
-        },
-        {
-          "d": "12-06",
-          "s": 4890
-        },
-        {
-          "d": "12-07",
-          "s": 4890
-        },
-        {
-          "d": "12-08",
-          "s": 4890
-        },
-        {
-          "d": "12-09",
-          "s": 4890
-        },
-        {
-          "d": "12-10",
-          "s": 4890
-        },
-        {
-          "d": "12-11",
-          "s": 4890
-        },
-        {
-          "d": "12-12",
-          "s": 4890
-        },
-        {
-          "d": "12-13",
-          "s": 4890
-        },
-        {
-          "d": "12-14",
-          "s": 4890
-        },
-        {
-          "d": "12-15",
-          "s": 4890
-        },
-        {
-          "d": "12-16",
-          "s": 4890
-        },
-        {
-          "d": "12-17",
-          "s": 4890
-        },
-        {
-          "d": "12-18",
-          "s": 4890
-        },
-        {
-          "d": "12-19",
-          "s": 4890
-        },
-        {
-          "d": "12-20",
-          "s": 4890
-        },
-        {
-          "d": "12-21",
-          "s": 4890
-        },
-        {
-          "d": "12-22",
-          "s": 4890
-        },
-        {
-          "d": "12-23",
-          "s": 4890
-        },
-        {
-          "d": "12-24",
-          "s": 4923
-        },
-        {
-          "d": "12-25",
-          "s": 4971
-        },
-        {
-          "d": "12-26",
-          "s": 4995
-        }
-      ]
-    },
-    "score": {
-      "score": 93.91,
-      "breakdown": {
-        "vel": 80,
-        "acc": 99,
-        "health": 87,
-        "fresh": 74,
-        "signal": 85
-      },
-      "stage": "mid_early",
-      "stage_multiplier": 1.1,
-      "confidence": 1.0,
-      "base_score": 85.37,
-      "explanation": "nanoMuse 是 Kotlin 开源项目，主打「nanoMuse: an open-source personal agent for every device you own. One agent with a name and a look of its own that does things, keeps working while the app is closed, remembers you, and asks before anything you cannot undo. On Android, iPhone and iPad, Windows / macOS / Linux and in the browser; your phone's screen and your computer as its hands.」；处于中早期增长，本周涨速 15 star/天，涨速在加快；社区健康（fork/star 比 13.0%，246 个 open issue）、项目元数据完整、开发活跃。"
-    }
-  },
-  {
-    "repo": {
-      "owner": "poisonhs",
-      "name": "HGhub-Plugin",
-      "full_name": "poisonhs/HGhub-Plugin",
-      "description": "HGhub 的插件集",
-      "stars": 1000,
-      "forks": 112,
-      "open_issues": 1,
-      "created_at": "2026-11-19T03:56:41+00:00",
-      "pushed_at": "2026-12-24T07:57:33+00:00",
-      "updated_at": "2026-12-26T11:46:36+00:00",
-      "topics": [],
-      "language": "JavaScript",
-      "license": null,
-      "homepage": null,
-      "html_url": "https://github.com/poisonhs/HGhub-Plugin",
-      "default_branch": "main",
-      "archived": false,
-      "search_score": 1.0,
-      "stars_7d_ago": 924,
-      "star_series": [
-        {
-          "d": "11-27",
-          "s": 924
-        },
-        {
-          "d": "11-28",
-          "s": 924
-        },
-        {
-          "d": "11-29",
-          "s": 924
-        },
-        {
-          "d": "11-30",
-          "s": 924
-        },
-        {
-          "d": "12-01",
-          "s": 924
-        },
-        {
-          "d": "12-02",
-          "s": 924
-        },
-        {
-          "d": "12-03",
-          "s": 924
-        },
-        {
-          "d": "12-04",
-          "s": 924
-        },
-        {
-          "d": "12-05",
-          "s": 924
-        },
-        {
-          "d": "12-06",
-          "s": 924
-        },
-        {
-          "d": "12-07",
-          "s": 924
-        },
-        {
-          "d": "12-08",
-          "s": 924
-        },
-        {
-          "d": "12-09",
-          "s": 924
-        },
-        {
-          "d": "12-10",
-          "s": 924
-        },
-        {
-          "d": "12-11",
-          "s": 924
-        },
-        {
-          "d": "12-12",
-          "s": 924
-        },
-        {
-          "d": "12-13",
-          "s": 924
-        },
-        {
-          "d": "12-14",
-          "s": 924
-        },
-        {
-          "d": "12-15",
-          "s": 924
-        },
-        {
-          "d": "12-16",
-          "s": 924
-        },
-        {
-          "d": "12-17",
-          "s": 924
-        },
-        {
-          "d": "12-18",
-          "s": 924
-        },
-        {
-          "d": "12-19",
-          "s": 924
-        },
-        {
-          "d": "12-20",
-          "s": 924
-        },
-        {
-          "d": "12-21",
-          "s": 924
-        },
-        {
-          "d": "12-22",
-          "s": 924
-        },
-        {
-          "d": "12-23",
-          "s": 951
-        },
-        {
-          "d": "12-24",
-          "s": 966
-        },
-        {
-          "d": "12-25",
-          "s": 988
         },
         {
-          "d": "12-26",
+          "d": "12-27",
           "s": 1000
         }
       ]
     },
     "score": {
-      "score": 87.49,
+      "score": 75.22,
       "breakdown": {
-        "vel": 71,
-        "acc": 99,
-        "health": 98,
-        "fresh": 90,
-        "signal": 35
+        "vel": 47,
+        "acc": 77,
+        "health": 92,
+        "fresh": 71,
+        "signal": 85
       },
       "stage": "mid_early",
       "stage_multiplier": 1.1,
       "confidence": 1.0,
-      "base_score": 79.54,
-      "explanation": "HGhub-Plugin 是 JavaScript 开源项目，主打「HGhub 的插件集」；处于中早期增长，本周涨速 11 star/天，涨速在加快；社区健康（fork/star 比 11.2%，1 个 open issue）、开发活跃。"
+      "base_score": 68.39,
+      "explanation": "shell-rs 是 Rust 开源项目，主打「High-performance native SSH client in Rust, GPU-rendered with GPUI: host manager, terminal, WinSCP-style SFTP and port forwarding. Rust 编写、GPU 渲染的原生 SSH 客户端。」；处于中早期增长，本周涨速 3.4 star/天，涨速在加快；社区健康（fork/star 比 11.9%，38 个 open issue）、项目元数据完整、开发活跃。"
     }
   },
   {
     "repo": {
-      "owner": "RoxasYTB",
-      "name": "project-phoenix",
-      "full_name": "RoxasYTB/project-phoenix",
-      "description": "Project Phoenix (Discord Phoenix): a fast, lightweight, native Discord desktop client written in Rust with GPUI. No Electron, low RAM and CPU, GPU-rendered UI that matches the official client. Linux, Windows and macOS. Beta. Unofficial, not affiliated with Discord Inc.",
+      "owner": "TortoTech",
+      "name": "torto",
+      "full_name": "TortoTech/torto",
+      "description": "Next Generation Ebook Reader",
       "stars": 200,
-      "forks": 39,
-      "open_issues": 18,
-      "created_at": "2026-11-22T21:58:58+00:00",
-      "pushed_at": "2026-12-24T08:38:59+00:00",
-      "updated_at": "2026-12-26T01:00:25+00:00",
+      "forks": 20,
+      "open_issues": 23,
+      "created_at": "2026-07-23T03:12:25+00:00",
+      "pushed_at": "2026-12-27T03:20:23+00:00",
+      "updated_at": "2026-12-27T12:06:30+00:00",
       "topics": [
-        "chat-client",
         "desktop-app",
-        "discord",
-        "discord-app",
-        "discord-client",
-        "discord-desktop",
-        "discord-phoenix",
-        "electron-alternative",
-        "gpu-rendering",
-        "gpui",
-        "lightweight",
-        "linux",
+        "ebook-reader",
+        "egui",
+        "epub",
         "macos",
-        "native-app",
-        "open-source",
-        "project-phoenix",
+        "pdf-reader",
+        "reader",
         "rust",
-        "rust-lang",
-        "voice-chat",
         "windows"
       ],
       "language": "Rust",
-      "license": "Apache-2.0",
-      "homepage": "https://discord.gg/uF3wtckHkN",
-      "html_url": "https://github.com/RoxasYTB/project-phoenix",
+      "license": "NOASSERTION",
+      "homepage": "https://tortotech.github.io/",
+      "html_url": "https://github.com/TortoTech/torto",
       "default_branch": "main",
       "archived": false,
       "search_score": 1.0,
-      "stars_7d_ago": 168,
+      "stars_7d_ago": 166,
       "star_series": [
         {
-          "d": "11-27",
-          "s": 153
-        },
-        {
           "d": "11-28",
-          "s": 153
+          "s": 126
         },
         {
           "d": "11-29",
-          "s": 153
+          "s": 126
         },
         {
           "d": "11-30",
-          "s": 153
+          "s": 126
         },
         {
           "d": "12-01",
-          "s": 153
+          "s": 126
         },
         {
           "d": "12-02",
-          "s": 153
+          "s": 126
         },
         {
           "d": "12-03",
-          "s": 153
+          "s": 126
         },
         {
           "d": "12-04",
-          "s": 153
+          "s": 126
         },
         {
           "d": "12-05",
-          "s": 153
+          "s": 126
         },
         {
           "d": "12-06",
-          "s": 153
+          "s": 126
         },
         {
           "d": "12-07",
-          "s": 153
+          "s": 126
         },
         {
           "d": "12-08",
-          "s": 153
+          "s": 126
         },
         {
           "d": "12-09",
-          "s": 153
+          "s": 126
         },
         {
           "d": "12-10",
-          "s": 153
+          "s": 126
         },
         {
           "d": "12-11",
-          "s": 153
+          "s": 126
         },
         {
           "d": "12-12",
-          "s": 153
+          "s": 126
         },
         {
           "d": "12-13",
-          "s": 153
+          "s": 126
         },
         {
           "d": "12-14",
-          "s": 153
+          "s": 130
         },
         {
           "d": "12-15",
-          "s": 153
+          "s": 134
         },
         {
           "d": "12-16",
-          "s": 153
+          "s": 138
         },
         {
           "d": "12-17",
-          "s": 153
+          "s": 159
         },
         {
           "d": "12-18",
-          "s": 154
+          "s": 160
         },
         {
           "d": "12-19",
@@ -795,48 +480,390 @@
         },
         {
           "d": "12-20",
-          "s": 168
+          "s": 164
         },
         {
           "d": "12-21",
-          "s": 177
+          "s": 166
         },
         {
           "d": "12-22",
-          "s": 183
+          "s": 169
         },
         {
           "d": "12-23",
-          "s": 189
+          "s": 174
         },
         {
           "d": "12-24",
-          "s": 192
+          "s": 176
         },
         {
           "d": "12-25",
-          "s": 199
+          "s": 176
         },
         {
           "d": "12-26",
+          "s": 179
+        },
+        {
+          "d": "12-27",
           "s": 200
         }
       ]
     },
     "score": {
-      "score": 84.64,
+      "score": 70.35,
       "breakdown": {
-        "vel": 49,
-        "acc": 76,
-        "health": 83,
-        "fresh": 91,
-        "signal": 85
+        "vel": 55,
+        "acc": 49,
+        "health": 63,
+        "fresh": 57,
+        "signal": 100
       },
       "stage": "early",
       "stage_multiplier": 1.2,
       "confidence": 1.0,
-      "base_score": 70.54,
-      "explanation": "project-phoenix 是 Rust 开源项目，主打「Project Phoenix (Discord Phoenix): a fast, lightweight, native Discord desktop client written in Rust with GPUI. No Electron, low RAM and CPU, GPU-rendered UI that matches the official client. Linux, Windows and macOS. Beta. Unofficial, not affiliated with Discord Inc.」；处于增长早期，本周涨速 4.6 star/天，涨速在加快；社区健康（fork/star 比 19.5%，18 个 open issue）、项目元数据完整、开发活跃。"
+      "base_score": 58.63,
+      "explanation": "torto 是 Rust 开源项目，主打「Next Generation Ebook Reader」；处于增长早期，本周涨速 4.9 star/天；项目元数据完整。"
+    }
+  },
+  {
+    "repo": {
+      "owner": "Pi-in-Go",
+      "name": "PiG",
+      "full_name": "Pi-in-Go/PiG",
+      "description": "PiG (Pi in Go) is a faithful Go port of upstream Pi, the TypeScript codebase behind the Pi coding agent. It is a parity-bound translation, not a rewrite: upstream behavior is the contract, and Go is the implementation language.",
+      "stars": 997,
+      "forks": 91,
+      "open_issues": 55,
+      "created_at": "2026-09-17T15:52:38+00:00",
+      "pushed_at": "2026-12-27T07:46:34+00:00",
+      "updated_at": "2026-12-26T17:24:03+00:00",
+      "topics": [
+        "ai-agent",
+        "ai-coding",
+        "ai-tools",
+        "go",
+        "golang",
+        "pi"
+      ],
+      "language": "Go",
+      "license": "MIT",
+      "homepage": "https://pi-in-go.dev",
+      "html_url": "https://github.com/Pi-in-Go/PiG",
+      "default_branch": "main",
+      "archived": false,
+      "search_score": 1.0,
+      "stars_7d_ago": 987,
+      "star_series": [
+        {
+          "d": "11-28",
+          "s": 987
+        },
+        {
+          "d": "11-29",
+          "s": 987
+        },
+        {
+          "d": "11-30",
+          "s": 987
+        },
+        {
+          "d": "12-01",
+          "s": 987
+        },
+        {
+          "d": "12-02",
+          "s": 987
+        },
+        {
+          "d": "12-03",
+          "s": 987
+        },
+        {
+          "d": "12-04",
+          "s": 987
+        },
+        {
+          "d": "12-05",
+          "s": 987
+        },
+        {
+          "d": "12-06",
+          "s": 987
+        },
+        {
+          "d": "12-07",
+          "s": 987
+        },
+        {
+          "d": "12-08",
+          "s": 987
+        },
+        {
+          "d": "12-09",
+          "s": 987
+        },
+        {
+          "d": "12-10",
+          "s": 987
+        },
+        {
+          "d": "12-11",
+          "s": 987
+        },
+        {
+          "d": "12-12",
+          "s": 987
+        },
+        {
+          "d": "12-13",
+          "s": 987
+        },
+        {
+          "d": "12-14",
+          "s": 987
+        },
+        {
+          "d": "12-15",
+          "s": 987
+        },
+        {
+          "d": "12-16",
+          "s": 987
+        },
+        {
+          "d": "12-17",
+          "s": 987
+        },
+        {
+          "d": "12-18",
+          "s": 987
+        },
+        {
+          "d": "12-19",
+          "s": 987
+        },
+        {
+          "d": "12-20",
+          "s": 987
+        },
+        {
+          "d": "12-21",
+          "s": 987
+        },
+        {
+          "d": "12-22",
+          "s": 987
+        },
+        {
+          "d": "12-23",
+          "s": 990
+        },
+        {
+          "d": "12-24",
+          "s": 991
+        },
+        {
+          "d": "12-25",
+          "s": 996
+        },
+        {
+          "d": "12-26",
+          "s": 997
+        },
+        {
+          "d": "12-27",
+          "s": 997
+        }
+      ]
+    },
+    "score": {
+      "score": 64.44,
+      "breakdown": {
+        "vel": 28,
+        "acc": 81,
+        "health": 77,
+        "fresh": 73,
+        "signal": 100
+      },
+      "stage": "mid_early",
+      "stage_multiplier": 1.1,
+      "confidence": 1.0,
+      "base_score": 58.58,
+      "explanation": "PiG 是 Go 开源项目，主打「PiG (Pi in Go) is a faithful Go port of upstream Pi, the TypeScript codebase behind the Pi coding agent. It is a parity-bound translation, not a rewrite: upstream behavior is the contract, and Go is the implementation language.」；处于中早期增长，涨速在加快；社区健康（fork/star 比 9.1%，55 个 open issue）、项目元数据完整、开发活跃。"
+    }
+  },
+  {
+    "repo": {
+      "owner": "Audrey-cn",
+      "name": "Oria",
+      "full_name": "Audrey-cn/Oria",
+      "description": "Oria · 光屿 | A local-first desktop workbench for coding agents. Run tasks in parallel Git worktrees, review diffs and verify files before delivery.",
+      "stars": 200,
+      "forks": 2,
+      "open_issues": 6,
+      "created_at": "2026-12-12T05:04:51+00:00",
+      "pushed_at": "2026-12-26T06:29:01+00:00",
+      "updated_at": "2026-12-24T19:04:41+00:00",
+      "topics": [
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "coding-agents",
+        "electron",
+        "git-worktree",
+        "local-first",
+        "mcp",
+        "multi-agent",
+        "typescript"
+      ],
+      "language": "Python",
+      "license": "AGPL-3.0",
+      "homepage": null,
+      "html_url": "https://github.com/Audrey-cn/Oria",
+      "default_branch": "master",
+      "archived": false,
+      "search_score": 1.0,
+      "stars_7d_ago": 186,
+      "star_series": [
+        {
+          "d": "11-28",
+          "s": 63
+        },
+        {
+          "d": "11-29",
+          "s": 63
+        },
+        {
+          "d": "11-30",
+          "s": 63
+        },
+        {
+          "d": "12-01",
+          "s": 63
+        },
+        {
+          "d": "12-02",
+          "s": 63
+        },
+        {
+          "d": "12-03",
+          "s": 63
+        },
+        {
+          "d": "12-04",
+          "s": 63
+        },
+        {
+          "d": "12-05",
+          "s": 63
+        },
+        {
+          "d": "12-06",
+          "s": 63
+        },
+        {
+          "d": "12-07",
+          "s": 63
+        },
+        {
+          "d": "12-08",
+          "s": 63
+        },
+        {
+          "d": "12-09",
+          "s": 63
+        },
+        {
+          "d": "12-10",
+          "s": 63
+        },
+        {
+          "d": "12-11",
+          "s": 63
+        },
+        {
+          "d": "12-12",
+          "s": 63
+        },
+        {
+          "d": "12-13",
+          "s": 63
+        },
+        {
+          "d": "12-14",
+          "s": 63
+        },
+        {
+          "d": "12-15",
+          "s": 63
+        },
+        {
+          "d": "12-16",
+          "s": 63
+        },
+        {
+          "d": "12-17",
+          "s": 72
+        },
+        {
+          "d": "12-18",
+          "s": 106
+        },
+        {
+          "d": "12-19",
+          "s": 149
+        },
+        {
+          "d": "12-20",
+          "s": 184
+        },
+        {
+          "d": "12-21",
+          "s": 186
+        },
+        {
+          "d": "12-22",
+          "s": 187
+        },
+        {
+          "d": "12-23",
+          "s": 191
+        },
+        {
+          "d": "12-24",
+          "s": 200
+        },
+        {
+          "d": "12-25",
+          "s": 200
+        },
+        {
+          "d": "12-26",
+          "s": 200
+        },
+        {
+          "d": "12-27",
+          "s": 200
+        }
+      ]
+    },
+    "score": {
+      "score": 55.0,
+      "breakdown": {
+        "vel": 34,
+        "acc": 29,
+        "health": 57,
+        "fresh": 96,
+        "signal": 70
+      },
+      "stage": "early",
+      "stage_multiplier": 1.2,
+      "confidence": 1.0,
+      "base_score": 45.84,
+      "explanation": "Oria 是 Python 开源项目，主打「Oria · 光屿 | A local-first desktop workbench for coding agents. Run tasks in parallel Git worktrees, review diffs and verify files before delivery.」；处于增长早期，涨速已放缓；开发活跃。"
     }
   }
 ]
