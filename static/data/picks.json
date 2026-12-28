@@ -1,470 +1,118 @@
 [
   {
     "repo": {
-      "owner": "wangwanjie",
-      "name": "gately",
-      "full_name": "wangwanjie/gately",
-      "description": "Self-hosted gateway with a web UI: reverse proxy, automatic HTTPS, DDNS, NAT traversal, WAF and fail2ban-style bans in one binary.",
-      "stars": 996,
-      "forks": 125,
-      "open_issues": 0,
-      "created_at": "2026-10-15T23:10:45+00:00",
-      "pushed_at": "2026-12-26T08:51:44+00:00",
-      "updated_at": "2026-12-27T11:16:23+00:00",
-      "topics": [
-        "acme",
-        "cloudflare-tunnel",
-        "ddns",
-        "docker",
-        "fail2ban",
-        "fnos",
-        "frp",
-        "go",
-        "homelab",
-        "letsencrypt",
-        "nas",
-        "nat-traversal",
-        "openwrt",
-        "port-forwarding",
-        "reverse-proxy",
-        "self-hosted",
-        "selfhosted",
-        "stun",
-        "tailscale",
-        "waf"
-      ],
-      "language": "Go",
-      "license": "Apache-2.0",
-      "homepage": "https://gately.cn",
-      "html_url": "https://github.com/wangwanjie/gately",
-      "default_branch": "main",
-      "archived": false,
-      "search_score": 1.0,
-      "stars_7d_ago": 957,
-      "star_series": [
-        {
-          "d": "11-28",
-          "s": 939
-        },
-        {
-          "d": "11-29",
-          "s": 939
-        },
-        {
-          "d": "11-30",
-          "s": 939
-        },
-        {
-          "d": "12-01",
-          "s": 939
-        },
-        {
-          "d": "12-02",
-          "s": 939
-        },
-        {
-          "d": "12-03",
-          "s": 939
-        },
-        {
-          "d": "12-04",
-          "s": 939
-        },
-        {
-          "d": "12-05",
-          "s": 939
-        },
-        {
-          "d": "12-06",
-          "s": 939
-        },
-        {
-          "d": "12-07",
-          "s": 939
-        },
-        {
-          "d": "12-08",
-          "s": 939
-        },
-        {
-          "d": "12-09",
-          "s": 939
-        },
-        {
-          "d": "12-10",
-          "s": 939
-        },
-        {
-          "d": "12-11",
-          "s": 939
-        },
-        {
-          "d": "12-12",
-          "s": 939
-        },
-        {
-          "d": "12-13",
-          "s": 939
-        },
-        {
-          "d": "12-14",
-          "s": 939
-        },
-        {
-          "d": "12-15",
-          "s": 939
-        },
-        {
-          "d": "12-16",
-          "s": 939
-        },
-        {
-          "d": "12-17",
-          "s": 939
-        },
-        {
-          "d": "12-18",
-          "s": 939
-        },
-        {
-          "d": "12-19",
-          "s": 943
-        },
-        {
-          "d": "12-20",
-          "s": 948
-        },
-        {
-          "d": "12-21",
-          "s": 957
-        },
-        {
-          "d": "12-22",
-          "s": 970
-        },
-        {
-          "d": "12-23",
-          "s": 973
-        },
-        {
-          "d": "12-24",
-          "s": 976
-        },
-        {
-          "d": "12-25",
-          "s": 984
-        },
-        {
-          "d": "12-26",
-          "s": 992
-        },
-        {
-          "d": "12-27",
-          "s": 996
-        }
-      ]
-    },
-    "score": {
-      "score": 91.18,
-      "breakdown": {
-        "vel": 59,
-        "acc": 76,
-        "health": 100,
-        "fresh": 80,
-        "signal": 85
-      },
-      "stage": "early",
-      "stage_multiplier": 1.2,
-      "confidence": 1.0,
-      "base_score": 75.98,
-      "explanation": "gately 是 Go 开源项目，主打「Self-hosted gateway with a web UI: reverse proxy, automatic HTTPS, DDNS, NAT traversal, WAF and fail2ban-style bans in one binary.」；处于增长早期，本周涨速 5.6 star/天，涨速在加快；社区健康（fork/star 比 12.6%，0 个 open issue）、项目元数据完整、开发活跃。"
-    }
-  },
-  {
-    "repo": {
-      "owner": "since2006",
-      "name": "shell-rs",
-      "full_name": "since2006/shell-rs",
-      "description": "High-performance native SSH client in Rust, GPU-rendered with GPUI: host manager, terminal, WinSCP-style SFTP and port forwarding. Rust 编写、GPU 渲染的原生 SSH 客户端。",
-      "stars": 1000,
-      "forks": 119,
-      "open_issues": 38,
-      "created_at": "2026-09-11T12:41:59+00:00",
-      "pushed_at": "2026-12-25T15:04:54+00:00",
-      "updated_at": "2026-12-27T04:38:07+00:00",
-      "topics": [
-        "ai-agents",
-        "cross-platform",
-        "desktop-app",
-        "devops",
-        "gpu",
-        "gpui",
-        "jump-host",
-        "port-forwarding",
-        "rust",
-        "sftp",
-        "sftp-client",
-        "ssh",
-        "ssh-client",
-        "terminal",
-        "terminal-emulator",
-        "winscp",
-        "xshell"
-      ],
-      "language": "Rust",
-      "license": "GPL-3.0",
-      "homepage": "https://shellrs.com",
-      "html_url": "https://github.com/since2006/shell-rs",
-      "default_branch": "main",
-      "archived": false,
-      "search_score": 1.0,
-      "stars_7d_ago": 976,
-      "star_series": [
-        {
-          "d": "11-28",
-          "s": 965
-        },
-        {
-          "d": "11-29",
-          "s": 965
-        },
-        {
-          "d": "11-30",
-          "s": 965
-        },
-        {
-          "d": "12-01",
-          "s": 965
-        },
-        {
-          "d": "12-02",
-          "s": 965
-        },
-        {
-          "d": "12-03",
-          "s": 965
-        },
-        {
-          "d": "12-04",
-          "s": 965
-        },
-        {
-          "d": "12-05",
-          "s": 965
-        },
-        {
-          "d": "12-06",
-          "s": 965
-        },
-        {
-          "d": "12-07",
-          "s": 965
-        },
-        {
-          "d": "12-08",
-          "s": 965
-        },
-        {
-          "d": "12-09",
-          "s": 965
-        },
-        {
-          "d": "12-10",
-          "s": 965
-        },
-        {
-          "d": "12-11",
-          "s": 965
-        },
-        {
-          "d": "12-12",
-          "s": 965
-        },
-        {
-          "d": "12-13",
-          "s": 965
-        },
-        {
-          "d": "12-14",
-          "s": 965
-        },
-        {
-          "d": "12-15",
-          "s": 965
-        },
-        {
-          "d": "12-16",
-          "s": 965
-        },
-        {
-          "d": "12-17",
-          "s": 965
-        },
-        {
-          "d": "12-18",
-          "s": 965
-        },
-        {
-          "d": "12-19",
-          "s": 965
-        },
-        {
-          "d": "12-20",
-          "s": 968
-        },
-        {
-          "d": "12-21",
-          "s": 976
-        },
-        {
-          "d": "12-22",
-          "s": 978
-        },
-        {
-          "d": "12-23",
-          "s": 984
-        },
-        {
-          "d": "12-24",
-          "s": 987
-        },
-        {
-          "d": "12-25",
-          "s": 991
-        },
-        {
-          "d": "12-26",
-          "s": 998
-        },
-        {
-          "d": "12-27",
-          "s": 1000
-        }
-      ]
-    },
-    "score": {
-      "score": 75.22,
-      "breakdown": {
-        "vel": 47,
-        "acc": 77,
-        "health": 92,
-        "fresh": 71,
-        "signal": 85
-      },
-      "stage": "mid_early",
-      "stage_multiplier": 1.1,
-      "confidence": 1.0,
-      "base_score": 68.39,
-      "explanation": "shell-rs 是 Rust 开源项目，主打「High-performance native SSH client in Rust, GPU-rendered with GPUI: host manager, terminal, WinSCP-style SFTP and port forwarding. Rust 编写、GPU 渲染的原生 SSH 客户端。」；处于中早期增长，本周涨速 3.4 star/天，涨速在加快；社区健康（fork/star 比 11.9%，38 个 open issue）、项目元数据完整、开发活跃。"
-    }
-  },
-  {
-    "repo": {
-      "owner": "TortoTech",
-      "name": "torto",
-      "full_name": "TortoTech/torto",
-      "description": "Next Generation Ebook Reader",
+      "owner": "Megla123",
+      "name": "Scream-P100",
+      "full_name": "Megla123/Scream-P100",
+      "description": "😱 Nine big models on two old Tesla P100s. Started as a P100 port of Strata, now with six engines of our own beside it. 🆕 Hy4.1 flash 220B (writes 47 tok/s, reads 779). Qwen4-35B-A3B 153/2,067, Mistral 5 Nano 138/1,700, DeepSeek V4 Flash 50/974, Muse Glimmer 1.5 88/433, Inkling 2 Mini 99/1,031, Flash-Next 67/1,012, Edge0-145B 55/691.",
       "stars": 200,
-      "forks": 20,
-      "open_issues": 23,
-      "created_at": "2026-07-23T03:12:25+00:00",
-      "pushed_at": "2026-12-27T03:20:23+00:00",
-      "updated_at": "2026-12-27T12:06:30+00:00",
+      "forks": 60,
+      "open_issues": 27,
+      "created_at": "2026-11-12T17:32:33+00:00",
+      "pushed_at": "2026-12-28T11:53:18+00:00",
+      "updated_at": "2026-12-28T11:53:29+00:00",
       "topics": [
-        "desktop-app",
-        "ebook-reader",
-        "egui",
-        "epub",
-        "macos",
-        "pdf-reader",
-        "reader",
-        "rust",
-        "windows"
+        "cuda",
+        "deepseek",
+        "gguf",
+        "homelab",
+        "hunyuan",
+        "inkling-2",
+        "llm-inference",
+        "local-llm",
+        "mistral",
+        "mixture-of-experts",
+        "muse-glimmer",
+        "nvidia",
+        "openai-compatible",
+        "pascal",
+        "qwen",
+        "qwen4",
+        "speculative-decoding",
+        "tencent",
+        "tesla-m40",
+        "tesla-p100"
       ],
-      "language": "Rust",
-      "license": "NOASSERTION",
-      "homepage": "https://tortotech.github.io/",
-      "html_url": "https://github.com/TortoTech/torto",
+      "language": "Cuda",
+      "license": "MIT",
+      "homepage": null,
+      "html_url": "https://github.com/Megla123/Scream-P100",
       "default_branch": "main",
       "archived": false,
       "search_score": 1.0,
-      "stars_7d_ago": 166,
+      "stars_7d_ago": 159,
       "star_series": [
         {
-          "d": "11-28",
-          "s": 126
-        },
-        {
           "d": "11-29",
-          "s": 126
+          "s": 159
         },
         {
           "d": "11-30",
-          "s": 126
+          "s": 159
         },
         {
           "d": "12-01",
-          "s": 126
+          "s": 159
         },
         {
           "d": "12-02",
-          "s": 126
+          "s": 159
         },
         {
           "d": "12-03",
-          "s": 126
+          "s": 159
         },
         {
           "d": "12-04",
-          "s": 126
+          "s": 159
         },
         {
           "d": "12-05",
-          "s": 126
+          "s": 159
         },
         {
           "d": "12-06",
-          "s": 126
+          "s": 159
         },
         {
           "d": "12-07",
-          "s": 126
+          "s": 159
         },
         {
           "d": "12-08",
-          "s": 126
+          "s": 159
         },
         {
           "d": "12-09",
-          "s": 126
+          "s": 159
         },
         {
           "d": "12-10",
-          "s": 126
+          "s": 159
         },
         {
           "d": "12-11",
-          "s": 126
+          "s": 159
         },
         {
           "d": "12-12",
-          "s": 126
+          "s": 159
         },
         {
           "d": "12-13",
-          "s": 126
+          "s": 159
         },
         {
           "d": "12-14",
-          "s": 130
+          "s": 159
         },
         {
           "d": "12-15",
-          "s": 134
+          "s": 159
         },
         {
           "d": "12-16",
-          "s": 138
+          "s": 159
         },
         {
           "d": "12-17",
@@ -472,190 +120,703 @@
         },
         {
           "d": "12-18",
-          "s": 160
+          "s": 159
         },
         {
           "d": "12-19",
-          "s": 162
+          "s": 159
         },
         {
           "d": "12-20",
-          "s": 164
+          "s": 159
         },
         {
           "d": "12-21",
-          "s": 166
+          "s": 159
         },
         {
           "d": "12-22",
-          "s": 169
+          "s": 159
         },
         {
           "d": "12-23",
-          "s": 174
+          "s": 161
         },
         {
           "d": "12-24",
-          "s": 176
+          "s": 167
         },
         {
           "d": "12-25",
-          "s": 176
+          "s": 175
         },
         {
           "d": "12-26",
-          "s": 179
+          "s": 190
         },
         {
           "d": "12-27",
+          "s": 197
+        },
+        {
+          "d": "12-28",
           "s": 200
         }
       ]
     },
     "score": {
-      "score": 70.35,
+      "score": 100.0,
       "breakdown": {
-        "vel": 55,
-        "acc": 49,
-        "health": 63,
-        "fresh": 57,
-        "signal": 100
+        "vel": 94,
+        "acc": 99,
+        "health": 72,
+        "fresh": 88,
+        "signal": 70
       },
       "stage": "early",
       "stage_multiplier": 1.2,
       "confidence": 1.0,
-      "base_score": 58.63,
-      "explanation": "torto 是 Rust 开源项目，主打「Next Generation Ebook Reader」；处于增长早期，本周涨速 4.9 star/天；项目元数据完整。"
+      "base_score": 86.85,
+      "explanation": "Scream-P100 是 Cuda 开源项目，主打「😱 Nine big models on two old Tesla P100s. Started as a P100 port of Strata, now with six engines of our own beside it. 🆕 Hy4.1 flash 220B (writes 47 tok/s, reads 779). Qwen4-35B-A3B 153/2,067, Mistral 5 Nano 138/1,700, DeepSeek V4 Flash 50/974, Muse Glimmer 1.5 88/433, Inkling 2 Mini 99/1,031, Flash-Next 67/1,012, Edge0-145B 55/691.」；处于增长早期，本周涨速 5.9 star/天，涨速在加快；社区健康（fork/star 比 30.0%，27 个 open issue）、开发活跃。"
     }
   },
   {
     "repo": {
-      "owner": "Pi-in-Go",
-      "name": "PiG",
-      "full_name": "Pi-in-Go/PiG",
-      "description": "PiG (Pi in Go) is a faithful Go port of upstream Pi, the TypeScript codebase behind the Pi coding agent. It is a parity-bound translation, not a rewrite: upstream behavior is the contract, and Go is the implementation language.",
-      "stars": 997,
-      "forks": 91,
-      "open_issues": 55,
-      "created_at": "2026-09-17T15:52:38+00:00",
-      "pushed_at": "2026-12-27T07:46:34+00:00",
-      "updated_at": "2026-12-26T17:24:03+00:00",
+      "owner": "getumbrel",
+      "name": "murmur",
+      "full_name": "getumbrel/murmur",
+      "description": "A beautiful home for your Hermes agents. Chat with them one at a time or all together, connect your apps, and reach them from the browser, your Mac or PC, your phone, WhatsApp and Telegram.",
+      "stars": 200,
+      "forks": 19,
+      "open_issues": 4,
+      "created_at": "2026-10-14T06:26:49+00:00",
+      "pushed_at": "2026-12-28T14:15:09+00:00",
+      "updated_at": "2026-12-27T19:28:30+00:00",
       "topics": [
+        "agent",
         "ai-agent",
-        "ai-coding",
-        "ai-tools",
-        "go",
-        "golang",
-        "pi"
+        "ai-agents",
+        "hermes",
+        "hermes-agent",
+        "umbrel"
       ],
-      "language": "Go",
+      "language": "TypeScript",
       "license": "MIT",
-      "homepage": "https://pi-in-go.dev",
-      "html_url": "https://github.com/Pi-in-Go/PiG",
-      "default_branch": "main",
+      "homepage": "https://umbrel.com/murmur",
+      "html_url": "https://github.com/getumbrel/murmur",
+      "default_branch": "master",
       "archived": false,
       "search_score": 1.0,
-      "stars_7d_ago": 987,
+      "stars_7d_ago": 156,
       "star_series": [
         {
-          "d": "11-28",
-          "s": 987
-        },
-        {
           "d": "11-29",
-          "s": 987
+          "s": 117
         },
         {
           "d": "11-30",
-          "s": 987
+          "s": 117
         },
         {
           "d": "12-01",
-          "s": 987
+          "s": 117
         },
         {
           "d": "12-02",
-          "s": 987
+          "s": 117
         },
         {
           "d": "12-03",
-          "s": 987
+          "s": 117
         },
         {
           "d": "12-04",
-          "s": 987
+          "s": 117
         },
         {
           "d": "12-05",
-          "s": 987
+          "s": 117
         },
         {
           "d": "12-06",
-          "s": 987
+          "s": 117
         },
         {
           "d": "12-07",
-          "s": 987
+          "s": 117
         },
         {
           "d": "12-08",
-          "s": 987
+          "s": 117
         },
         {
           "d": "12-09",
-          "s": 987
+          "s": 117
         },
         {
           "d": "12-10",
-          "s": 987
+          "s": 117
         },
         {
           "d": "12-11",
-          "s": 987
+          "s": 120
         },
         {
           "d": "12-12",
-          "s": 987
+          "s": 122
         },
         {
           "d": "12-13",
-          "s": 987
+          "s": 124
         },
         {
           "d": "12-14",
-          "s": 987
+          "s": 126
         },
         {
           "d": "12-15",
-          "s": 987
+          "s": 126
         },
         {
           "d": "12-16",
-          "s": 987
+          "s": 128
         },
         {
           "d": "12-17",
-          "s": 987
+          "s": 130
         },
         {
           "d": "12-18",
-          "s": 987
+          "s": 131
         },
         {
           "d": "12-19",
-          "s": 987
+          "s": 134
         },
         {
           "d": "12-20",
-          "s": 987
+          "s": 141
         },
         {
           "d": "12-21",
-          "s": 987
+          "s": 150
         },
         {
           "d": "12-22",
+          "s": 156
+        },
+        {
+          "d": "12-23",
+          "s": 166
+        },
+        {
+          "d": "12-24",
+          "s": 174
+        },
+        {
+          "d": "12-25",
+          "s": 180
+        },
+        {
+          "d": "12-26",
+          "s": 192
+        },
+        {
+          "d": "12-27",
+          "s": 200
+        },
+        {
+          "d": "12-28",
+          "s": 200
+        }
+      ]
+    },
+    "score": {
+      "score": 96.38,
+      "breakdown": {
+        "vel": 97,
+        "acc": 61,
+        "health": 82,
+        "fresh": 79,
+        "signal": 85
+      },
+      "stage": "early",
+      "stage_multiplier": 1.2,
+      "confidence": 1.0,
+      "base_score": 80.31,
+      "explanation": "murmur 是 TypeScript 开源项目，主打「A beautiful home for your Hermes agents. Chat with them one at a time or all together, connect your apps, and reach them from the browser, your Mac or PC, your phone, WhatsApp and Telegram.」；处于增长早期，本周涨速 6.3 star/天；社区健康（fork/star 比 9.5%，4 个 open issue）、项目元数据完整、开发活跃。"
+    }
+  },
+  {
+    "repo": {
+      "owner": "525815266",
+      "name": "YYB-Go-Enhanced",
+      "full_name": "525815266/YYB-Go-Enhanced",
+      "description": "应用宝协议服务，支持扫码登录、账号与 OpenID 管理、wx.login code 获取、Token 自动续期，以及 Docker 和青龙部署。",
+      "stars": 997,
+      "forks": 456,
+      "open_issues": 34,
+      "created_at": "2026-07-30T09:37:13+00:00",
+      "pushed_at": "2026-12-28T03:29:16+00:00",
+      "updated_at": "2026-12-28T10:38:27+00:00",
+      "topics": [],
+      "language": "Python",
+      "license": null,
+      "homepage": null,
+      "html_url": "https://github.com/525815266/YYB-Go-Enhanced",
+      "default_branch": "main",
+      "archived": false,
+      "search_score": 1.0,
+      "stars_7d_ago": 959,
+      "star_series": [
+        {
+          "d": "11-29",
+          "s": 954
+        },
+        {
+          "d": "11-30",
+          "s": 954
+        },
+        {
+          "d": "12-01",
+          "s": 954
+        },
+        {
+          "d": "12-02",
+          "s": 954
+        },
+        {
+          "d": "12-03",
+          "s": 954
+        },
+        {
+          "d": "12-04",
+          "s": 954
+        },
+        {
+          "d": "12-05",
+          "s": 954
+        },
+        {
+          "d": "12-06",
+          "s": 954
+        },
+        {
+          "d": "12-07",
+          "s": 954
+        },
+        {
+          "d": "12-08",
+          "s": 954
+        },
+        {
+          "d": "12-09",
+          "s": 954
+        },
+        {
+          "d": "12-10",
+          "s": 954
+        },
+        {
+          "d": "12-11",
+          "s": 954
+        },
+        {
+          "d": "12-12",
+          "s": 954
+        },
+        {
+          "d": "12-13",
+          "s": 954
+        },
+        {
+          "d": "12-14",
+          "s": 954
+        },
+        {
+          "d": "12-15",
+          "s": 954
+        },
+        {
+          "d": "12-16",
+          "s": 954
+        },
+        {
+          "d": "12-17",
+          "s": 954
+        },
+        {
+          "d": "12-18",
+          "s": 954
+        },
+        {
+          "d": "12-19",
+          "s": 954
+        },
+        {
+          "d": "12-20",
+          "s": 954
+        },
+        {
+          "d": "12-21",
+          "s": 955
+        },
+        {
+          "d": "12-22",
+          "s": 959
+        },
+        {
+          "d": "12-23",
+          "s": 969
+        },
+        {
+          "d": "12-24",
+          "s": 978
+        },
+        {
+          "d": "12-25",
+          "s": 985
+        },
+        {
+          "d": "12-26",
           "s": 987
+        },
+        {
+          "d": "12-27",
+          "s": 991
+        },
+        {
+          "d": "12-28",
+          "s": 997
+        }
+      ]
+    },
+    "score": {
+      "score": 82.04,
+      "breakdown": {
+        "vel": 91,
+        "acc": 99,
+        "health": 67,
+        "fresh": 59,
+        "signal": 35
+      },
+      "stage": "mid_early",
+      "stage_multiplier": 1.1,
+      "confidence": 1.0,
+      "base_score": 74.58,
+      "explanation": "YYB-Go-Enhanced 是 Python 开源项目，主打「应用宝协议服务，支持扫码登录、账号与 OpenID 管理、wx.login code 获取、Token 自动续期，以及 Docker 和青龙部署。」；处于中早期增长，本周涨速 5.4 star/天，涨速在加快。"
+    }
+  },
+  {
+    "repo": {
+      "owner": "Agent-Field",
+      "name": "CodeAF",
+      "full_name": "Agent-Field/CodeAF",
+      "description": "Open-Source Software factory for Open Models",
+      "stars": 1000,
+      "forks": 126,
+      "open_issues": 357,
+      "created_at": "2026-08-05T16:00:07+00:00",
+      "pushed_at": "2026-12-28T12:14:20+00:00",
+      "updated_at": "2026-12-28T12:27:31+00:00",
+      "topics": [
+        "agent-fleet",
+        "agent-harness",
+        "agentfield",
+        "agentic-coding",
+        "ai",
+        "ai-coding",
+        "ai-coding-agents",
+        "cli-agent",
+        "coding-agent",
+        "coding-agents",
+        "coding-assistant",
+        "coding-harness",
+        "developer-tools",
+        "harness-engineering",
+        "llm",
+        "open-models",
+        "open-source-models",
+        "openai-compatible",
+        "software-factory",
+        "terminal-agent"
+      ],
+      "language": "Go",
+      "license": "Apache-2.0",
+      "homepage": "agentfield.ai/codeaf",
+      "html_url": "https://github.com/Agent-Field/CodeAF",
+      "default_branch": "dev",
+      "archived": false,
+      "search_score": 1.0,
+      "stars_7d_ago": 982,
+      "star_series": [
+        {
+          "d": "11-29",
+          "s": 972
+        },
+        {
+          "d": "11-30",
+          "s": 972
+        },
+        {
+          "d": "12-01",
+          "s": 972
+        },
+        {
+          "d": "12-02",
+          "s": 972
+        },
+        {
+          "d": "12-03",
+          "s": 972
+        },
+        {
+          "d": "12-04",
+          "s": 972
+        },
+        {
+          "d": "12-05",
+          "s": 972
+        },
+        {
+          "d": "12-06",
+          "s": 972
+        },
+        {
+          "d": "12-07",
+          "s": 972
+        },
+        {
+          "d": "12-08",
+          "s": 972
+        },
+        {
+          "d": "12-09",
+          "s": 972
+        },
+        {
+          "d": "12-10",
+          "s": 972
+        },
+        {
+          "d": "12-11",
+          "s": 972
+        },
+        {
+          "d": "12-12",
+          "s": 972
+        },
+        {
+          "d": "12-13",
+          "s": 972
+        },
+        {
+          "d": "12-14",
+          "s": 972
+        },
+        {
+          "d": "12-15",
+          "s": 972
+        },
+        {
+          "d": "12-16",
+          "s": 972
+        },
+        {
+          "d": "12-17",
+          "s": 972
+        },
+        {
+          "d": "12-18",
+          "s": 972
+        },
+        {
+          "d": "12-19",
+          "s": 972
+        },
+        {
+          "d": "12-20",
+          "s": 972
+        },
+        {
+          "d": "12-21",
+          "s": 975
+        },
+        {
+          "d": "12-22",
+          "s": 982
+        },
+        {
+          "d": "12-23",
+          "s": 985
+        },
+        {
+          "d": "12-24",
+          "s": 990
+        },
+        {
+          "d": "12-25",
+          "s": 992
+        },
+        {
+          "d": "12-26",
+          "s": 994
+        },
+        {
+          "d": "12-27",
+          "s": 994
+        },
+        {
+          "d": "12-28",
+          "s": 1000
+        }
+      ]
+    },
+    "score": {
+      "score": 73.95,
+      "breakdown": {
+        "vel": 62,
+        "acc": 69,
+        "health": 70,
+        "fresh": 61,
+        "signal": 85
+      },
+      "stage": "mid_early",
+      "stage_multiplier": 1.1,
+      "confidence": 1.0,
+      "base_score": 67.23,
+      "explanation": "CodeAF 是 Go 开源项目，主打「Open-Source Software factory for Open Models」；处于中早期增长，本周涨速 2.6 star/天；项目元数据完整。"
+    }
+  },
+  {
+    "repo": {
+      "owner": "QymIs-Tech",
+      "name": "QymCAD",
+      "full_name": "QymIs-Tech/QymCAD",
+      "description": "Parametric 3D CAD with a real B-rep kernel (OpenCASCADE)",
+      "stars": 998,
+      "forks": 75,
+      "open_issues": 100,
+      "created_at": "2026-08-25T18:21:01+00:00",
+      "pushed_at": "2026-12-25T20:58:32+00:00",
+      "updated_at": "2026-12-28T14:12:35+00:00",
+      "topics": [
+        "3d-modeling",
+        "3d-printing",
+        "brep",
+        "cad",
+        "cross-platform",
+        "desktop-app",
+        "opencascade",
+        "parametric-cad",
+        "parametric-modelling",
+        "rust",
+        "sketching"
+      ],
+      "language": "Rust",
+      "license": "AGPL-3.0",
+      "homepage": "https://cad.qymis.tech",
+      "html_url": "https://github.com/QymIs-Tech/QymCAD",
+      "default_branch": "main",
+      "archived": false,
+      "search_score": 1.0,
+      "stars_7d_ago": 988,
+      "star_series": [
+        {
+          "d": "11-29",
+          "s": 959
+        },
+        {
+          "d": "11-30",
+          "s": 959
+        },
+        {
+          "d": "12-01",
+          "s": 959
+        },
+        {
+          "d": "12-02",
+          "s": 959
+        },
+        {
+          "d": "12-03",
+          "s": 959
+        },
+        {
+          "d": "12-04",
+          "s": 959
+        },
+        {
+          "d": "12-05",
+          "s": 959
+        },
+        {
+          "d": "12-06",
+          "s": 961
+        },
+        {
+          "d": "12-07",
+          "s": 963
+        },
+        {
+          "d": "12-08",
+          "s": 964
+        },
+        {
+          "d": "12-09",
+          "s": 966
+        },
+        {
+          "d": "12-10",
+          "s": 970
+        },
+        {
+          "d": "12-11",
+          "s": 974
+        },
+        {
+          "d": "12-12",
+          "s": 976
+        },
+        {
+          "d": "12-13",
+          "s": 978
+        },
+        {
+          "d": "12-14",
+          "s": 979
+        },
+        {
+          "d": "12-15",
+          "s": 979
+        },
+        {
+          "d": "12-16",
+          "s": 980
+        },
+        {
+          "d": "12-17",
+          "s": 982
+        },
+        {
+          "d": "12-18",
+          "s": 982
+        },
+        {
+          "d": "12-19",
+          "s": 984
+        },
+        {
+          "d": "12-20",
+          "s": 985
+        },
+        {
+          "d": "12-21",
+          "s": 986
+        },
+        {
+          "d": "12-22",
+          "s": 988
         },
         {
           "d": "12-23",
@@ -663,207 +824,40 @@
         },
         {
           "d": "12-24",
-          "s": 991
+          "s": 992
         },
         {
           "d": "12-25",
-          "s": 996
+          "s": 993
         },
         {
           "d": "12-26",
-          "s": 997
+          "s": 994
         },
         {
           "d": "12-27",
           "s": 997
+        },
+        {
+          "d": "12-28",
+          "s": 998
         }
       ]
     },
     "score": {
-      "score": 64.44,
+      "score": 66.36,
       "breakdown": {
-        "vel": 28,
-        "acc": 81,
-        "health": 77,
-        "fresh": 73,
-        "signal": 100
-      },
-      "stage": "mid_early",
-      "stage_multiplier": 1.1,
-      "confidence": 1.0,
-      "base_score": 58.58,
-      "explanation": "PiG 是 Go 开源项目，主打「PiG (Pi in Go) is a faithful Go port of upstream Pi, the TypeScript codebase behind the Pi coding agent. It is a parity-bound translation, not a rewrite: upstream behavior is the contract, and Go is the implementation language.」；处于中早期增长，涨速在加快；社区健康（fork/star 比 9.1%，55 个 open issue）、项目元数据完整、开发活跃。"
-    }
-  },
-  {
-    "repo": {
-      "owner": "Audrey-cn",
-      "name": "Oria",
-      "full_name": "Audrey-cn/Oria",
-      "description": "Oria · 光屿 | A local-first desktop workbench for coding agents. Run tasks in parallel Git worktrees, review diffs and verify files before delivery.",
-      "stars": 200,
-      "forks": 2,
-      "open_issues": 6,
-      "created_at": "2026-12-12T05:04:51+00:00",
-      "pushed_at": "2026-12-26T06:29:01+00:00",
-      "updated_at": "2026-12-24T19:04:41+00:00",
-      "topics": [
-        "ai-agents",
-        "claude-code",
-        "codex",
-        "coding-agents",
-        "electron",
-        "git-worktree",
-        "local-first",
-        "mcp",
-        "multi-agent",
-        "typescript"
-      ],
-      "language": "Python",
-      "license": "AGPL-3.0",
-      "homepage": null,
-      "html_url": "https://github.com/Audrey-cn/Oria",
-      "default_branch": "master",
-      "archived": false,
-      "search_score": 1.0,
-      "stars_7d_ago": 186,
-      "star_series": [
-        {
-          "d": "11-28",
-          "s": 63
-        },
-        {
-          "d": "11-29",
-          "s": 63
-        },
-        {
-          "d": "11-30",
-          "s": 63
-        },
-        {
-          "d": "12-01",
-          "s": 63
-        },
-        {
-          "d": "12-02",
-          "s": 63
-        },
-        {
-          "d": "12-03",
-          "s": 63
-        },
-        {
-          "d": "12-04",
-          "s": 63
-        },
-        {
-          "d": "12-05",
-          "s": 63
-        },
-        {
-          "d": "12-06",
-          "s": 63
-        },
-        {
-          "d": "12-07",
-          "s": 63
-        },
-        {
-          "d": "12-08",
-          "s": 63
-        },
-        {
-          "d": "12-09",
-          "s": 63
-        },
-        {
-          "d": "12-10",
-          "s": 63
-        },
-        {
-          "d": "12-11",
-          "s": 63
-        },
-        {
-          "d": "12-12",
-          "s": 63
-        },
-        {
-          "d": "12-13",
-          "s": 63
-        },
-        {
-          "d": "12-14",
-          "s": 63
-        },
-        {
-          "d": "12-15",
-          "s": 63
-        },
-        {
-          "d": "12-16",
-          "s": 63
-        },
-        {
-          "d": "12-17",
-          "s": 72
-        },
-        {
-          "d": "12-18",
-          "s": 106
-        },
-        {
-          "d": "12-19",
-          "s": 149
-        },
-        {
-          "d": "12-20",
-          "s": 184
-        },
-        {
-          "d": "12-21",
-          "s": 186
-        },
-        {
-          "d": "12-22",
-          "s": 187
-        },
-        {
-          "d": "12-23",
-          "s": 191
-        },
-        {
-          "d": "12-24",
-          "s": 200
-        },
-        {
-          "d": "12-25",
-          "s": 200
-        },
-        {
-          "d": "12-26",
-          "s": 200
-        },
-        {
-          "d": "12-27",
-          "s": 200
-        }
-      ]
-    },
-    "score": {
-      "score": 55.0,
-      "breakdown": {
-        "vel": 34,
-        "acc": 29,
-        "health": 57,
-        "fresh": 96,
-        "signal": 70
+        "vel": 43,
+        "acc": 53,
+        "health": 59,
+        "fresh": 66,
+        "signal": 85
       },
       "stage": "early",
       "stage_multiplier": 1.2,
       "confidence": 1.0,
-      "base_score": 45.84,
-      "explanation": "Oria 是 Python 开源项目，主打「Oria · 光屿 | A local-first desktop workbench for coding agents. Run tasks in parallel Git worktrees, review diffs and verify files before delivery.」；处于增长早期，涨速已放缓；开发活跃。"
+      "base_score": 55.3,
+      "explanation": "QymCAD 是 Rust 开源项目，主打「Parametric 3D CAD with a real B-rep kernel (OpenCASCADE)」；处于增长早期，本周涨速 1.4 star/天；项目元数据完整。"
     }
   }
 ]
