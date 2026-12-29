@@ -1,350 +1,331 @@
 [
   {
     "repo": {
-      "owner": "Megla123",
-      "name": "Scream-P100",
-      "full_name": "Megla123/Scream-P100",
-      "description": "😱 Nine big models on two old Tesla P100s. Started as a P100 port of Strata, now with six engines of our own beside it. 🆕 Hy4.1 flash 220B (writes 47 tok/s, reads 779). Qwen4-35B-A3B 153/2,067, Mistral 5 Nano 138/1,700, DeepSeek V4 Flash 50/974, Muse Glimmer 1.5 88/433, Inkling 2 Mini 99/1,031, Flash-Next 67/1,012, Edge0-145B 55/691.",
-      "stars": 200,
-      "forks": 60,
-      "open_issues": 27,
-      "created_at": "2026-11-12T17:32:33+00:00",
-      "pushed_at": "2026-12-28T11:53:18+00:00",
-      "updated_at": "2026-12-28T11:53:29+00:00",
+      "owner": "Lanqiao-Luca",
+      "name": "ai-video-marker",
+      "full_name": "Lanqiao-Luca/ai-video-marker",
+      "description": "🎬 AI 视频制作与 AI 漫剧工作流（AI Video Creation Workflow）｜AIGC 分镜、素材、配乐与剪映剪辑｜AI 漫画短片、可运行 Python 像素动画示例与 Blender 分层动画方法",
+      "stars": 999,
+      "forks": 23,
+      "open_issues": 0,
+      "created_at": "2026-10-25T16:04:04+00:00",
+      "pushed_at": "2026-12-29T05:16:57+00:00",
+      "updated_at": "2026-12-29T13:53:35+00:00",
       "topics": [
-        "cuda",
-        "deepseek",
-        "gguf",
-        "homelab",
-        "hunyuan",
-        "inkling-2",
-        "llm-inference",
-        "local-llm",
-        "mistral",
-        "mixture-of-experts",
-        "muse-glimmer",
-        "nvidia",
-        "openai-compatible",
-        "pascal",
-        "qwen",
-        "qwen4",
-        "speculative-decoding",
-        "tencent",
-        "tesla-m40",
-        "tesla-p100"
+        "ai-video",
+        "ai-video-workflow",
+        "ai-workflow",
+        "aigc",
+        "animation",
+        "coding-agent",
+        "pixel-art",
+        "python"
       ],
-      "language": "Cuda",
+      "language": "Python",
       "license": "MIT",
       "homepage": null,
-      "html_url": "https://github.com/Megla123/Scream-P100",
+      "html_url": "https://github.com/Lanqiao-Luca/ai-video-marker",
       "default_branch": "main",
       "archived": false,
       "search_score": 1.0,
-      "stars_7d_ago": 159,
+      "stars_7d_ago": 886,
       "star_series": [
         {
-          "d": "11-29",
-          "s": 159
-        },
-        {
           "d": "11-30",
-          "s": 159
+          "s": 703
         },
         {
           "d": "12-01",
-          "s": 159
+          "s": 703
         },
         {
           "d": "12-02",
-          "s": 159
+          "s": 703
         },
         {
           "d": "12-03",
-          "s": 159
+          "s": 703
         },
         {
           "d": "12-04",
-          "s": 159
+          "s": 703
         },
         {
           "d": "12-05",
-          "s": 159
+          "s": 703
         },
         {
           "d": "12-06",
-          "s": 159
+          "s": 703
         },
         {
           "d": "12-07",
-          "s": 159
+          "s": 703
         },
         {
           "d": "12-08",
-          "s": 159
+          "s": 703
         },
         {
           "d": "12-09",
-          "s": 159
+          "s": 703
         },
         {
           "d": "12-10",
-          "s": 159
+          "s": 703
         },
         {
           "d": "12-11",
-          "s": 159
+          "s": 703
         },
         {
           "d": "12-12",
-          "s": 159
+          "s": 703
         },
         {
           "d": "12-13",
-          "s": 159
+          "s": 703
         },
         {
           "d": "12-14",
-          "s": 159
+          "s": 703
         },
         {
           "d": "12-15",
-          "s": 159
+          "s": 703
         },
         {
           "d": "12-16",
-          "s": 159
+          "s": 715
         },
         {
           "d": "12-17",
-          "s": 159
+          "s": 754
         },
         {
           "d": "12-18",
-          "s": 159
+          "s": 773
         },
         {
           "d": "12-19",
-          "s": 159
+          "s": 811
         },
         {
           "d": "12-20",
-          "s": 159
+          "s": 824
         },
         {
           "d": "12-21",
-          "s": 159
+          "s": 859
         },
         {
           "d": "12-22",
-          "s": 159
+          "s": 885
         },
         {
           "d": "12-23",
-          "s": 161
+          "s": 886
         },
         {
           "d": "12-24",
-          "s": 167
+          "s": 889
         },
         {
           "d": "12-25",
-          "s": 175
+          "s": 914
         },
         {
           "d": "12-26",
-          "s": 190
+          "s": 942
         },
         {
           "d": "12-27",
-          "s": 197
+          "s": 952
         },
         {
           "d": "12-28",
-          "s": 200
+          "s": 977
+        },
+        {
+          "d": "12-29",
+          "s": 999
         }
       ]
     },
     "score": {
-      "score": 100.0,
+      "score": 77.61,
       "breakdown": {
-        "vel": 94,
-        "acc": 99,
-        "health": 72,
-        "fresh": 88,
+        "vel": 79,
+        "acc": 42,
+        "health": 66,
+        "fresh": 82,
         "signal": 70
       },
       "stage": "early",
       "stage_multiplier": 1.2,
       "confidence": 1.0,
-      "base_score": 86.85,
-      "explanation": "Scream-P100 是 Cuda 开源项目，主打「😱 Nine big models on two old Tesla P100s. Started as a P100 port of Strata, now with six engines of our own beside it. 🆕 Hy4.1 flash 220B (writes 47 tok/s, reads 779). Qwen4-35B-A3B 153/2,067, Mistral 5 Nano 138/1,700, DeepSeek V4 Flash 50/974, Muse Glimmer 1.5 88/433, Inkling 2 Mini 99/1,031, Flash-Next 67/1,012, Edge0-145B 55/691.」；处于增长早期，本周涨速 5.9 star/天，涨速在加快；社区健康（fork/star 比 30.0%，27 个 open issue）、开发活跃。"
+      "base_score": 64.68,
+      "explanation": "ai-video-marker 是 Python 开源项目，主打「🎬 AI 视频制作与 AI 漫剧工作流（AI Video Creation Workflow）｜AIGC 分镜、素材、配乐与剪映剪辑｜AI 漫画短片、可运行 Python 像素动画示例与 Blender 分层动画方法」；处于增长早期，本周涨速 16 star/天；开发活跃。"
     }
   },
   {
     "repo": {
-      "owner": "getumbrel",
-      "name": "murmur",
-      "full_name": "getumbrel/murmur",
-      "description": "A beautiful home for your Hermes agents. Chat with them one at a time or all together, connect your apps, and reach them from the browser, your Mac or PC, your phone, WhatsApp and Telegram.",
-      "stars": 200,
-      "forks": 19,
-      "open_issues": 4,
-      "created_at": "2026-10-14T06:26:49+00:00",
-      "pushed_at": "2026-12-28T14:15:09+00:00",
-      "updated_at": "2026-12-27T19:28:30+00:00",
-      "topics": [
-        "agent",
-        "ai-agent",
-        "ai-agents",
-        "hermes",
-        "hermes-agent",
-        "umbrel"
-      ],
+      "owner": "vercel-labs",
+      "name": "tui",
+      "full_name": "vercel-labs/tui",
+      "description": "Fast terminal apps in TypeScript, compiled to native",
+      "stars": 999,
+      "forks": 47,
+      "open_issues": 14,
+      "created_at": "2026-12-05T01:34:25+00:00",
+      "pushed_at": "2026-12-28T22:16:16+00:00",
+      "updated_at": "2026-12-29T13:59:46+00:00",
+      "topics": [],
       "language": "TypeScript",
-      "license": "MIT",
-      "homepage": "https://umbrel.com/murmur",
-      "html_url": "https://github.com/getumbrel/murmur",
-      "default_branch": "master",
+      "license": "Apache-2.0",
+      "homepage": "https://tui-sdk.dev",
+      "html_url": "https://github.com/vercel-labs/tui",
+      "default_branch": "main",
       "archived": false,
       "search_score": 1.0,
-      "stars_7d_ago": 156,
+      "stars_7d_ago": 972,
       "star_series": [
         {
-          "d": "11-29",
-          "s": 117
-        },
-        {
           "d": "11-30",
-          "s": 117
+          "s": 889
         },
         {
           "d": "12-01",
-          "s": 117
+          "s": 889
         },
         {
           "d": "12-02",
-          "s": 117
+          "s": 889
         },
         {
           "d": "12-03",
-          "s": 117
+          "s": 889
         },
         {
           "d": "12-04",
-          "s": 117
+          "s": 889
         },
         {
           "d": "12-05",
-          "s": 117
+          "s": 889
         },
         {
           "d": "12-06",
-          "s": 117
+          "s": 889
         },
         {
           "d": "12-07",
-          "s": 117
+          "s": 889
         },
         {
           "d": "12-08",
-          "s": 117
+          "s": 889
         },
         {
           "d": "12-09",
-          "s": 117
+          "s": 889
         },
         {
           "d": "12-10",
-          "s": 117
+          "s": 889
         },
         {
           "d": "12-11",
-          "s": 120
+          "s": 889
         },
         {
           "d": "12-12",
-          "s": 122
+          "s": 889
         },
         {
           "d": "12-13",
-          "s": 124
+          "s": 889
         },
         {
           "d": "12-14",
-          "s": 126
+          "s": 889
         },
         {
           "d": "12-15",
-          "s": 126
+          "s": 889
         },
         {
           "d": "12-16",
-          "s": 128
+          "s": 889
         },
         {
           "d": "12-17",
-          "s": 130
+          "s": 897
         },
         {
           "d": "12-18",
-          "s": 131
+          "s": 915
         },
         {
           "d": "12-19",
-          "s": 134
+          "s": 928
         },
         {
           "d": "12-20",
-          "s": 141
+          "s": 935
         },
         {
           "d": "12-21",
-          "s": 150
+          "s": 939
         },
         {
           "d": "12-22",
-          "s": 156
+          "s": 947
         },
         {
           "d": "12-23",
-          "s": 166
+          "s": 972
         },
         {
           "d": "12-24",
-          "s": 174
+          "s": 977
         },
         {
           "d": "12-25",
-          "s": 180
+          "s": 982
         },
         {
           "d": "12-26",
-          "s": 192
+          "s": 989
         },
         {
           "d": "12-27",
-          "s": 200
+          "s": 994
         },
         {
           "d": "12-28",
-          "s": 200
+          "s": 998
+        },
+        {
+          "d": "12-29",
+          "s": 999
         }
       ]
     },
     "score": {
-      "score": 96.38,
+      "score": 65.27,
       "breakdown": {
-        "vel": 97,
-        "acc": 61,
-        "health": 82,
-        "fresh": 79,
+        "vel": 44,
+        "acc": 34,
+        "health": 72,
+        "fresh": 93,
         "signal": 85
       },
       "stage": "early",
       "stage_multiplier": 1.2,
       "confidence": 1.0,
-      "base_score": 80.31,
-      "explanation": "murmur 是 TypeScript 开源项目，主打「A beautiful home for your Hermes agents. Chat with them one at a time or all together, connect your apps, and reach them from the browser, your Mac or PC, your phone, WhatsApp and Telegram.」；处于增长早期，本周涨速 6.3 star/天；社区健康（fork/star 比 9.5%，4 个 open issue）、项目元数据完整、开发活跃。"
+      "base_score": 54.39,
+      "explanation": "tui 是 TypeScript 开源项目，主打「Fast terminal apps in TypeScript, compiled to native」；处于增长早期，本周涨速 3.9 star/天；社区健康（fork/star 比 4.7%，14 个 open issue）、项目元数据完整、开发活跃。"
     }
   },
   {
@@ -353,12 +334,12 @@
       "name": "YYB-Go-Enhanced",
       "full_name": "525815266/YYB-Go-Enhanced",
       "description": "应用宝协议服务，支持扫码登录、账号与 OpenID 管理、wx.login code 获取、Token 自动续期，以及 Docker 和青龙部署。",
-      "stars": 997,
-      "forks": 456,
+      "stars": 1000,
+      "forks": 457,
       "open_issues": 34,
       "created_at": "2026-07-30T09:37:13+00:00",
-      "pushed_at": "2026-12-28T03:29:16+00:00",
-      "updated_at": "2026-12-28T10:38:27+00:00",
+      "pushed_at": "2026-12-29T13:30:31+00:00",
+      "updated_at": "2026-12-29T07:23:25+00:00",
       "topics": [],
       "language": "Python",
       "license": null,
@@ -367,99 +348,95 @@
       "default_branch": "main",
       "archived": false,
       "search_score": 1.0,
-      "stars_7d_ago": 959,
+      "stars_7d_ago": 969,
       "star_series": [
         {
-          "d": "11-29",
-          "s": 954
-        },
-        {
           "d": "11-30",
-          "s": 954
+          "s": 956
         },
         {
           "d": "12-01",
-          "s": 954
+          "s": 956
         },
         {
           "d": "12-02",
-          "s": 954
+          "s": 956
         },
         {
           "d": "12-03",
-          "s": 954
+          "s": 956
         },
         {
           "d": "12-04",
-          "s": 954
+          "s": 956
         },
         {
           "d": "12-05",
-          "s": 954
+          "s": 956
         },
         {
           "d": "12-06",
-          "s": 954
+          "s": 956
         },
         {
           "d": "12-07",
-          "s": 954
+          "s": 956
         },
         {
           "d": "12-08",
-          "s": 954
+          "s": 956
         },
         {
           "d": "12-09",
-          "s": 954
+          "s": 956
         },
         {
           "d": "12-10",
-          "s": 954
+          "s": 956
         },
         {
           "d": "12-11",
-          "s": 954
+          "s": 956
         },
         {
           "d": "12-12",
-          "s": 954
+          "s": 956
         },
         {
           "d": "12-13",
-          "s": 954
+          "s": 956
         },
         {
           "d": "12-14",
-          "s": 954
+          "s": 956
         },
         {
           "d": "12-15",
-          "s": 954
+          "s": 956
         },
         {
           "d": "12-16",
-          "s": 954
+          "s": 956
         },
         {
           "d": "12-17",
-          "s": 954
+          "s": 956
         },
         {
           "d": "12-18",
-          "s": 954
+          "s": 956
         },
         {
           "d": "12-19",
-          "s": 954
+          "s": 956
         },
         {
           "d": "12-20",
-          "s": 954
+          "s": 956
         },
         {
           "d": "12-21",
-          "s": 955
+          "s": 956
         },
         {
           "d": "12-22",
@@ -488,204 +465,27 @@
         {
           "d": "12-28",
           "s": 997
-        }
-      ]
-    },
-    "score": {
-      "score": 82.04,
-      "breakdown": {
-        "vel": 91,
-        "acc": 99,
-        "health": 67,
-        "fresh": 59,
-        "signal": 35
-      },
-      "stage": "mid_early",
-      "stage_multiplier": 1.1,
-      "confidence": 1.0,
-      "base_score": 74.58,
-      "explanation": "YYB-Go-Enhanced 是 Python 开源项目，主打「应用宝协议服务，支持扫码登录、账号与 OpenID 管理、wx.login code 获取、Token 自动续期，以及 Docker 和青龙部署。」；处于中早期增长，本周涨速 5.4 star/天，涨速在加快。"
-    }
-  },
-  {
-    "repo": {
-      "owner": "Agent-Field",
-      "name": "CodeAF",
-      "full_name": "Agent-Field/CodeAF",
-      "description": "Open-Source Software factory for Open Models",
-      "stars": 1000,
-      "forks": 126,
-      "open_issues": 357,
-      "created_at": "2026-08-05T16:00:07+00:00",
-      "pushed_at": "2026-12-28T12:14:20+00:00",
-      "updated_at": "2026-12-28T12:27:31+00:00",
-      "topics": [
-        "agent-fleet",
-        "agent-harness",
-        "agentfield",
-        "agentic-coding",
-        "ai",
-        "ai-coding",
-        "ai-coding-agents",
-        "cli-agent",
-        "coding-agent",
-        "coding-agents",
-        "coding-assistant",
-        "coding-harness",
-        "developer-tools",
-        "harness-engineering",
-        "llm",
-        "open-models",
-        "open-source-models",
-        "openai-compatible",
-        "software-factory",
-        "terminal-agent"
-      ],
-      "language": "Go",
-      "license": "Apache-2.0",
-      "homepage": "agentfield.ai/codeaf",
-      "html_url": "https://github.com/Agent-Field/CodeAF",
-      "default_branch": "dev",
-      "archived": false,
-      "search_score": 1.0,
-      "stars_7d_ago": 982,
-      "star_series": [
-        {
-          "d": "11-29",
-          "s": 972
         },
         {
-          "d": "11-30",
-          "s": 972
-        },
-        {
-          "d": "12-01",
-          "s": 972
-        },
-        {
-          "d": "12-02",
-          "s": 972
-        },
-        {
-          "d": "12-03",
-          "s": 972
-        },
-        {
-          "d": "12-04",
-          "s": 972
-        },
-        {
-          "d": "12-05",
-          "s": 972
-        },
-        {
-          "d": "12-06",
-          "s": 972
-        },
-        {
-          "d": "12-07",
-          "s": 972
-        },
-        {
-          "d": "12-08",
-          "s": 972
-        },
-        {
-          "d": "12-09",
-          "s": 972
-        },
-        {
-          "d": "12-10",
-          "s": 972
-        },
-        {
-          "d": "12-11",
-          "s": 972
-        },
-        {
-          "d": "12-12",
-          "s": 972
-        },
-        {
-          "d": "12-13",
-          "s": 972
-        },
-        {
-          "d": "12-14",
-          "s": 972
-        },
-        {
-          "d": "12-15",
-          "s": 972
-        },
-        {
-          "d": "12-16",
-          "s": 972
-        },
-        {
-          "d": "12-17",
-          "s": 972
-        },
-        {
-          "d": "12-18",
-          "s": 972
-        },
-        {
-          "d": "12-19",
-          "s": 972
-        },
-        {
-          "d": "12-20",
-          "s": 972
-        },
-        {
-          "d": "12-21",
-          "s": 975
-        },
-        {
-          "d": "12-22",
-          "s": 982
-        },
-        {
-          "d": "12-23",
-          "s": 985
-        },
-        {
-          "d": "12-24",
-          "s": 990
-        },
-        {
-          "d": "12-25",
-          "s": 992
-        },
-        {
-          "d": "12-26",
-          "s": 994
-        },
-        {
-          "d": "12-27",
-          "s": 994
-        },
-        {
-          "d": "12-28",
+          "d": "12-29",
           "s": 1000
         }
       ]
     },
     "score": {
-      "score": 73.95,
+      "score": 63.76,
       "breakdown": {
-        "vel": 62,
-        "acc": 69,
-        "health": 70,
-        "fresh": 61,
-        "signal": 85
+        "vel": 47,
+        "acc": 80,
+        "health": 67,
+        "fresh": 58,
+        "signal": 35
       },
       "stage": "mid_early",
       "stage_multiplier": 1.1,
       "confidence": 1.0,
-      "base_score": 67.23,
-      "explanation": "CodeAF 是 Go 开源项目，主打「Open-Source Software factory for Open Models」；处于中早期增长，本周涨速 2.6 star/天；项目元数据完整。"
+      "base_score": 57.96,
+      "explanation": "YYB-Go-Enhanced 是 Python 开源项目，主打「应用宝协议服务，支持扫码登录、账号与 OpenID 管理、wx.login code 获取、Token 自动续期，以及 Docker 和青龙部署。」；处于中早期增长，本周涨速 4.4 star/天，涨速在加快。"
     }
   },
   {
@@ -694,12 +494,12 @@
       "name": "QymCAD",
       "full_name": "QymIs-Tech/QymCAD",
       "description": "Parametric 3D CAD with a real B-rep kernel (OpenCASCADE)",
-      "stars": 998,
+      "stars": 999,
       "forks": 75,
       "open_issues": 100,
       "created_at": "2026-08-25T18:21:01+00:00",
       "pushed_at": "2026-12-25T20:58:32+00:00",
-      "updated_at": "2026-12-28T14:12:35+00:00",
+      "updated_at": "2026-12-29T08:05:16+00:00",
       "topics": [
         "3d-modeling",
         "3d-printing",
@@ -720,35 +520,31 @@
       "default_branch": "main",
       "archived": false,
       "search_score": 1.0,
-      "stars_7d_ago": 988,
+      "stars_7d_ago": 990,
       "star_series": [
         {
-          "d": "11-29",
-          "s": 959
-        },
-        {
           "d": "11-30",
-          "s": 959
+          "s": 960
         },
         {
           "d": "12-01",
-          "s": 959
+          "s": 960
         },
         {
           "d": "12-02",
-          "s": 959
+          "s": 960
         },
         {
           "d": "12-03",
-          "s": 959
+          "s": 960
         },
         {
           "d": "12-04",
-          "s": 959
+          "s": 960
         },
         {
           "d": "12-05",
-          "s": 959
+          "s": 960
         },
         {
           "d": "12-06",
@@ -841,14 +637,18 @@
         {
           "d": "12-28",
           "s": 998
+        },
+        {
+          "d": "12-29",
+          "s": 999
         }
       ]
     },
     "score": {
-      "score": 66.36,
+      "score": 53.51,
       "breakdown": {
-        "vel": 43,
-        "acc": 53,
+        "vel": 23,
+        "acc": 48,
         "health": 59,
         "fresh": 66,
         "signal": 85
@@ -856,8 +656,179 @@
       "stage": "early",
       "stage_multiplier": 1.2,
       "confidence": 1.0,
-      "base_score": 55.3,
-      "explanation": "QymCAD 是 Rust 开源项目，主打「Parametric 3D CAD with a real B-rep kernel (OpenCASCADE)」；处于增长早期，本周涨速 1.4 star/天；项目元数据完整。"
+      "base_score": 44.59,
+      "explanation": "QymCAD 是 Rust 开源项目，主打「Parametric 3D CAD with a real B-rep kernel (OpenCASCADE)」；处于增长早期；项目元数据完整。"
+    }
+  },
+  {
+    "repo": {
+      "owner": "Audrey-cn",
+      "name": "Oria",
+      "full_name": "Audrey-cn/Oria",
+      "description": "Oria · 光屿 | A local-first desktop workbench for coding agents. Run tasks in parallel Git worktrees, review diffs and verify files before delivery.",
+      "stars": 200,
+      "forks": 2,
+      "open_issues": 6,
+      "created_at": "2026-12-12T05:04:51+00:00",
+      "pushed_at": "2026-12-29T07:40:11+00:00",
+      "updated_at": "2026-12-24T19:04:41+00:00",
+      "topics": [
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "coding-agents",
+        "electron",
+        "git-worktree",
+        "local-first",
+        "mcp",
+        "multi-agent",
+        "typescript"
+      ],
+      "language": "Python",
+      "license": "AGPL-3.0",
+      "homepage": null,
+      "html_url": "https://github.com/Audrey-cn/Oria",
+      "default_branch": "master",
+      "archived": false,
+      "search_score": 1.0,
+      "stars_7d_ago": 191,
+      "star_series": [
+        {
+          "d": "11-30",
+          "s": 73
+        },
+        {
+          "d": "12-01",
+          "s": 73
+        },
+        {
+          "d": "12-02",
+          "s": 73
+        },
+        {
+          "d": "12-03",
+          "s": 73
+        },
+        {
+          "d": "12-04",
+          "s": 73
+        },
+        {
+          "d": "12-05",
+          "s": 73
+        },
+        {
+          "d": "12-06",
+          "s": 73
+        },
+        {
+          "d": "12-07",
+          "s": 73
+        },
+        {
+          "d": "12-08",
+          "s": 73
+        },
+        {
+          "d": "12-09",
+          "s": 73
+        },
+        {
+          "d": "12-10",
+          "s": 73
+        },
+        {
+          "d": "12-11",
+          "s": 73
+        },
+        {
+          "d": "12-12",
+          "s": 73
+        },
+        {
+          "d": "12-13",
+          "s": 73
+        },
+        {
+          "d": "12-14",
+          "s": 73
+        },
+        {
+          "d": "12-15",
+          "s": 73
+        },
+        {
+          "d": "12-16",
+          "s": 73
+        },
+        {
+          "d": "12-17",
+          "s": 73
+        },
+        {
+          "d": "12-18",
+          "s": 106
+        },
+        {
+          "d": "12-19",
+          "s": 149
+        },
+        {
+          "d": "12-20",
+          "s": 184
+        },
+        {
+          "d": "12-21",
+          "s": 186
+        },
+        {
+          "d": "12-22",
+          "s": 187
+        },
+        {
+          "d": "12-23",
+          "s": 191
+        },
+        {
+          "d": "12-24",
+          "s": 200
+        },
+        {
+          "d": "12-25",
+          "s": 200
+        },
+        {
+          "d": "12-26",
+          "s": 200
+        },
+        {
+          "d": "12-27",
+          "s": 200
+        },
+        {
+          "d": "12-28",
+          "s": 200
+        },
+        {
+          "d": "12-29",
+          "s": 200
+        }
+      ]
+    },
+    "score": {
+      "score": 48.46,
+      "breakdown": {
+        "vel": 23,
+        "acc": 28,
+        "health": 57,
+        "fresh": 95,
+        "signal": 70
+      },
+      "stage": "early",
+      "stage_multiplier": 1.2,
+      "confidence": 1.0,
+      "base_score": 40.38,
+      "explanation": "Oria 是 Python 开源项目，主打「Oria · 光屿 | A local-first desktop workbench for coding agents. Run tasks in parallel Git worktrees, review diffs and verify files before delivery.」；处于增长早期，涨速已放缓；开发活跃。"
     }
   }
 ]
