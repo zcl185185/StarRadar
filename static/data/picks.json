@@ -1,777 +1,614 @@
 [
   {
     "repo": {
-      "owner": "Lanqiao-Luca",
-      "name": "ai-video-marker",
-      "full_name": "Lanqiao-Luca/ai-video-marker",
-      "description": "🎬 AI 视频制作与 AI 漫剧工作流（AI Video Creation Workflow）｜AIGC 分镜、素材、配乐与剪映剪辑｜AI 漫画短片、可运行 Python 像素动画示例与 Blender 分层动画方法",
-      "stars": 999,
-      "forks": 23,
+      "owner": "justinterviewed",
+      "name": "interview-questions",
+      "full_name": "justinterviewed/interview-questions",
+      "description": "Real interview questions by company, with report counts and dates",
+      "stars": 998,
+      "forks": 56,
       "open_issues": 0,
-      "created_at": "2026-10-25T16:04:04+00:00",
-      "pushed_at": "2026-12-29T05:16:57+00:00",
-      "updated_at": "2026-12-29T13:53:35+00:00",
-      "topics": [
-        "ai-video",
-        "ai-video-workflow",
-        "ai-workflow",
-        "aigc",
-        "animation",
-        "coding-agent",
-        "pixel-art",
-        "python"
-      ],
+      "created_at": "2026-12-22T04:08:36+00:00",
+      "pushed_at": "2026-12-30T04:03:21+00:00",
+      "updated_at": "2026-12-30T12:21:22+00:00",
+      "topics": [],
       "language": "Python",
-      "license": "MIT",
-      "homepage": null,
-      "html_url": "https://github.com/Lanqiao-Luca/ai-video-marker",
+      "license": "NOASSERTION",
+      "homepage": "https://justinterviewed.com",
+      "html_url": "https://github.com/justinterviewed/interview-questions",
       "default_branch": "main",
       "archived": false,
       "search_score": 1.0,
-      "stars_7d_ago": 886,
+      "stars_7d_ago": 761,
       "star_series": [
         {
-          "d": "11-30",
-          "s": 703
-        },
-        {
           "d": "12-01",
-          "s": 703
+          "s": 761
         },
         {
           "d": "12-02",
-          "s": 703
+          "s": 761
         },
         {
           "d": "12-03",
-          "s": 703
+          "s": 761
         },
         {
           "d": "12-04",
-          "s": 703
+          "s": 761
         },
         {
           "d": "12-05",
-          "s": 703
+          "s": 761
         },
         {
           "d": "12-06",
-          "s": 703
+          "s": 761
         },
         {
           "d": "12-07",
-          "s": 703
+          "s": 761
         },
         {
           "d": "12-08",
-          "s": 703
+          "s": 761
         },
         {
           "d": "12-09",
-          "s": 703
+          "s": 761
         },
         {
           "d": "12-10",
-          "s": 703
+          "s": 761
         },
         {
           "d": "12-11",
-          "s": 703
+          "s": 761
         },
         {
           "d": "12-12",
-          "s": 703
+          "s": 761
         },
         {
           "d": "12-13",
-          "s": 703
+          "s": 761
         },
         {
           "d": "12-14",
-          "s": 703
+          "s": 761
         },
         {
           "d": "12-15",
-          "s": 703
+          "s": 761
         },
         {
           "d": "12-16",
-          "s": 715
+          "s": 761
         },
         {
           "d": "12-17",
-          "s": 754
+          "s": 761
         },
         {
           "d": "12-18",
-          "s": 773
+          "s": 761
         },
         {
           "d": "12-19",
-          "s": 811
+          "s": 761
         },
         {
           "d": "12-20",
-          "s": 824
+          "s": 761
         },
         {
           "d": "12-21",
-          "s": 859
+          "s": 761
         },
         {
           "d": "12-22",
-          "s": 885
+          "s": 761
         },
         {
           "d": "12-23",
-          "s": 886
+          "s": 761
         },
         {
           "d": "12-24",
-          "s": 889
+          "s": 761
         },
         {
           "d": "12-25",
-          "s": 914
+          "s": 761
         },
         {
           "d": "12-26",
-          "s": 942
+          "s": 761
         },
         {
           "d": "12-27",
-          "s": 952
+          "s": 761
         },
         {
           "d": "12-28",
-          "s": 977
+          "s": 761
         },
         {
           "d": "12-29",
-          "s": 999
+          "s": 996
+        },
+        {
+          "d": "12-30",
+          "s": 998
         }
       ]
     },
     "score": {
-      "score": 77.61,
+      "score": 100.0,
       "breakdown": {
-        "vel": 79,
-        "acc": 42,
-        "health": 66,
-        "fresh": 82,
+        "vel": 97,
+        "acc": 99,
+        "health": 77,
+        "fresh": 98,
         "signal": 70
       },
       "stage": "early",
       "stage_multiplier": 1.2,
       "confidence": 1.0,
-      "base_score": 64.68,
-      "explanation": "ai-video-marker 是 Python 开源项目，主打「🎬 AI 视频制作与 AI 漫剧工作流（AI Video Creation Workflow）｜AIGC 分镜、素材、配乐与剪映剪辑｜AI 漫画短片、可运行 Python 像素动画示例与 Blender 分层动画方法」；处于增长早期，本周涨速 16 star/天；开发活跃。"
+      "base_score": 90.33,
+      "explanation": "interview-questions 是 Python 开源项目，主打「Real interview questions by company, with report counts and dates」；处于增长早期，本周涨速 34 star/天，涨速在加快；社区健康（fork/star 比 5.6%，0 个 open issue）、开发活跃。"
     }
   },
   {
     "repo": {
-      "owner": "vercel-labs",
-      "name": "tui",
-      "full_name": "vercel-labs/tui",
-      "description": "Fast terminal apps in TypeScript, compiled to native",
-      "stars": 999,
-      "forks": 47,
-      "open_issues": 14,
-      "created_at": "2026-12-05T01:34:25+00:00",
-      "pushed_at": "2026-12-28T22:16:16+00:00",
-      "updated_at": "2026-12-29T13:59:46+00:00",
-      "topics": [],
-      "language": "TypeScript",
-      "license": "Apache-2.0",
-      "homepage": "https://tui-sdk.dev",
-      "html_url": "https://github.com/vercel-labs/tui",
-      "default_branch": "main",
-      "archived": false,
-      "search_score": 1.0,
-      "stars_7d_ago": 972,
-      "star_series": [
-        {
-          "d": "11-30",
-          "s": 889
-        },
-        {
-          "d": "12-01",
-          "s": 889
-        },
-        {
-          "d": "12-02",
-          "s": 889
-        },
-        {
-          "d": "12-03",
-          "s": 889
-        },
-        {
-          "d": "12-04",
-          "s": 889
-        },
-        {
-          "d": "12-05",
-          "s": 889
-        },
-        {
-          "d": "12-06",
-          "s": 889
-        },
-        {
-          "d": "12-07",
-          "s": 889
-        },
-        {
-          "d": "12-08",
-          "s": 889
-        },
-        {
-          "d": "12-09",
-          "s": 889
-        },
-        {
-          "d": "12-10",
-          "s": 889
-        },
-        {
-          "d": "12-11",
-          "s": 889
-        },
-        {
-          "d": "12-12",
-          "s": 889
-        },
-        {
-          "d": "12-13",
-          "s": 889
-        },
-        {
-          "d": "12-14",
-          "s": 889
-        },
-        {
-          "d": "12-15",
-          "s": 889
-        },
-        {
-          "d": "12-16",
-          "s": 889
-        },
-        {
-          "d": "12-17",
-          "s": 897
-        },
-        {
-          "d": "12-18",
-          "s": 915
-        },
-        {
-          "d": "12-19",
-          "s": 928
-        },
-        {
-          "d": "12-20",
-          "s": 935
-        },
-        {
-          "d": "12-21",
-          "s": 939
-        },
-        {
-          "d": "12-22",
-          "s": 947
-        },
-        {
-          "d": "12-23",
-          "s": 972
-        },
-        {
-          "d": "12-24",
-          "s": 977
-        },
-        {
-          "d": "12-25",
-          "s": 982
-        },
-        {
-          "d": "12-26",
-          "s": 989
-        },
-        {
-          "d": "12-27",
-          "s": 994
-        },
-        {
-          "d": "12-28",
-          "s": 998
-        },
-        {
-          "d": "12-29",
-          "s": 999
-        }
-      ]
-    },
-    "score": {
-      "score": 65.27,
-      "breakdown": {
-        "vel": 44,
-        "acc": 34,
-        "health": 72,
-        "fresh": 93,
-        "signal": 85
-      },
-      "stage": "early",
-      "stage_multiplier": 1.2,
-      "confidence": 1.0,
-      "base_score": 54.39,
-      "explanation": "tui 是 TypeScript 开源项目，主打「Fast terminal apps in TypeScript, compiled to native」；处于增长早期，本周涨速 3.9 star/天；社区健康（fork/star 比 4.7%，14 个 open issue）、项目元数据完整、开发活跃。"
-    }
-  },
-  {
-    "repo": {
-      "owner": "525815266",
-      "name": "YYB-Go-Enhanced",
-      "full_name": "525815266/YYB-Go-Enhanced",
-      "description": "应用宝协议服务，支持扫码登录、账号与 OpenID 管理、wx.login code 获取、Token 自动续期，以及 Docker 和青龙部署。",
-      "stars": 1000,
-      "forks": 457,
-      "open_issues": 34,
-      "created_at": "2026-07-30T09:37:13+00:00",
-      "pushed_at": "2026-12-29T13:30:31+00:00",
-      "updated_at": "2026-12-29T07:23:25+00:00",
-      "topics": [],
-      "language": "Python",
-      "license": null,
-      "homepage": null,
-      "html_url": "https://github.com/525815266/YYB-Go-Enhanced",
-      "default_branch": "main",
-      "archived": false,
-      "search_score": 1.0,
-      "stars_7d_ago": 969,
-      "star_series": [
-        {
-          "d": "11-30",
-          "s": 956
-        },
-        {
-          "d": "12-01",
-          "s": 956
-        },
-        {
-          "d": "12-02",
-          "s": 956
-        },
-        {
-          "d": "12-03",
-          "s": 956
-        },
-        {
-          "d": "12-04",
-          "s": 956
-        },
-        {
-          "d": "12-05",
-          "s": 956
-        },
-        {
-          "d": "12-06",
-          "s": 956
-        },
-        {
-          "d": "12-07",
-          "s": 956
-        },
-        {
-          "d": "12-08",
-          "s": 956
-        },
-        {
-          "d": "12-09",
-          "s": 956
-        },
-        {
-          "d": "12-10",
-          "s": 956
-        },
-        {
-          "d": "12-11",
-          "s": 956
-        },
-        {
-          "d": "12-12",
-          "s": 956
-        },
-        {
-          "d": "12-13",
-          "s": 956
-        },
-        {
-          "d": "12-14",
-          "s": 956
-        },
-        {
-          "d": "12-15",
-          "s": 956
-        },
-        {
-          "d": "12-16",
-          "s": 956
-        },
-        {
-          "d": "12-17",
-          "s": 956
-        },
-        {
-          "d": "12-18",
-          "s": 956
-        },
-        {
-          "d": "12-19",
-          "s": 956
-        },
-        {
-          "d": "12-20",
-          "s": 956
-        },
-        {
-          "d": "12-21",
-          "s": 956
-        },
-        {
-          "d": "12-22",
-          "s": 959
-        },
-        {
-          "d": "12-23",
-          "s": 969
-        },
-        {
-          "d": "12-24",
-          "s": 978
-        },
-        {
-          "d": "12-25",
-          "s": 985
-        },
-        {
-          "d": "12-26",
-          "s": 987
-        },
-        {
-          "d": "12-27",
-          "s": 991
-        },
-        {
-          "d": "12-28",
-          "s": 997
-        },
-        {
-          "d": "12-29",
-          "s": 1000
-        }
-      ]
-    },
-    "score": {
-      "score": 63.76,
-      "breakdown": {
-        "vel": 47,
-        "acc": 80,
-        "health": 67,
-        "fresh": 58,
-        "signal": 35
-      },
-      "stage": "mid_early",
-      "stage_multiplier": 1.1,
-      "confidence": 1.0,
-      "base_score": 57.96,
-      "explanation": "YYB-Go-Enhanced 是 Python 开源项目，主打「应用宝协议服务，支持扫码登录、账号与 OpenID 管理、wx.login code 获取、Token 自动续期，以及 Docker 和青龙部署。」；处于中早期增长，本周涨速 4.4 star/天，涨速在加快。"
-    }
-  },
-  {
-    "repo": {
-      "owner": "QymIs-Tech",
-      "name": "QymCAD",
-      "full_name": "QymIs-Tech/QymCAD",
-      "description": "Parametric 3D CAD with a real B-rep kernel (OpenCASCADE)",
-      "stars": 999,
-      "forks": 75,
-      "open_issues": 100,
-      "created_at": "2026-08-25T18:21:01+00:00",
-      "pushed_at": "2026-12-25T20:58:32+00:00",
-      "updated_at": "2026-12-29T08:05:16+00:00",
+      "owner": "Exploit-Garbage",
+      "name": "Plumb",
+      "full_name": "Exploit-Garbage/Plumb",
+      "description": "Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoning traces.",
+      "stars": 998,
+      "forks": 330,
+      "open_issues": 0,
+      "created_at": "2026-12-12T12:06:44+00:00",
+      "pushed_at": "2026-12-27T17:13:04+00:00",
+      "updated_at": "2026-12-30T11:30:07+00:00",
       "topics": [
-        "3d-modeling",
-        "3d-printing",
-        "brep",
-        "cad",
-        "cross-platform",
-        "desktop-app",
-        "opencascade",
-        "parametric-cad",
-        "parametric-modelling",
-        "rust",
-        "sketching"
+        "0day",
+        "ai-penetration-testing",
+        "ai-security",
+        "appsec",
+        "autonomous-agents",
+        "codex",
+        "cybersecurity",
+        "exploit-development",
+        "llm-agents",
+        "multi-agent",
+        "offensive-security",
+        "pentesting",
+        "rce",
+        "red-team",
+        "reverse-engineering",
+        "security",
+        "security-research",
+        "security-tools",
+        "vulnerability-research",
+        "zero-day"
       ],
-      "language": "Rust",
-      "license": "AGPL-3.0",
-      "homepage": "https://cad.qymis.tech",
-      "html_url": "https://github.com/QymIs-Tech/QymCAD",
+      "language": "Python",
+      "license": "Apache-2.0",
+      "homepage": "https://0day-rubbish.com/blog",
+      "html_url": "https://github.com/Exploit-Garbage/Plumb",
       "default_branch": "main",
       "archived": false,
       "search_score": 1.0,
-      "stars_7d_ago": 990,
+      "stars_7d_ago": 923,
       "star_series": [
         {
-          "d": "11-30",
-          "s": 960
-        },
-        {
           "d": "12-01",
-          "s": 960
+          "s": 776
         },
         {
           "d": "12-02",
-          "s": 960
+          "s": 776
         },
         {
           "d": "12-03",
-          "s": 960
+          "s": 776
         },
         {
           "d": "12-04",
-          "s": 960
+          "s": 776
         },
         {
           "d": "12-05",
-          "s": 960
+          "s": 776
         },
         {
           "d": "12-06",
-          "s": 961
+          "s": 776
         },
         {
           "d": "12-07",
-          "s": 963
+          "s": 776
         },
         {
           "d": "12-08",
-          "s": 964
+          "s": 776
         },
         {
           "d": "12-09",
-          "s": 966
+          "s": 776
         },
         {
           "d": "12-10",
-          "s": 970
+          "s": 776
         },
         {
           "d": "12-11",
-          "s": 974
+          "s": 776
         },
         {
           "d": "12-12",
-          "s": 976
+          "s": 776
         },
         {
           "d": "12-13",
-          "s": 978
+          "s": 776
         },
         {
           "d": "12-14",
-          "s": 979
+          "s": 776
         },
         {
           "d": "12-15",
-          "s": 979
+          "s": 776
         },
         {
           "d": "12-16",
-          "s": 980
+          "s": 776
         },
         {
           "d": "12-17",
-          "s": 982
+          "s": 811
         },
         {
           "d": "12-18",
-          "s": 982
+          "s": 842
         },
         {
           "d": "12-19",
-          "s": 984
+          "s": 863
         },
         {
           "d": "12-20",
-          "s": 985
+          "s": 875
         },
         {
           "d": "12-21",
+          "s": 886
+        },
+        {
+          "d": "12-22",
+          "s": 892
+        },
+        {
+          "d": "12-23",
+          "s": 904
+        },
+        {
+          "d": "12-24",
+          "s": 923
+        },
+        {
+          "d": "12-25",
+          "s": 937
+        },
+        {
+          "d": "12-26",
+          "s": 948
+        },
+        {
+          "d": "12-27",
+          "s": 971
+        },
+        {
+          "d": "12-28",
           "s": 986
         },
         {
-          "d": "12-22",
-          "s": 988
-        },
-        {
-          "d": "12-23",
+          "d": "12-29",
           "s": 990
         },
         {
-          "d": "12-24",
-          "s": 992
-        },
-        {
-          "d": "12-25",
-          "s": 993
-        },
-        {
-          "d": "12-26",
-          "s": 994
-        },
-        {
-          "d": "12-27",
-          "s": 997
-        },
-        {
-          "d": "12-28",
+          "d": "12-30",
           "s": 998
-        },
-        {
-          "d": "12-29",
-          "s": 999
         }
       ]
     },
     "score": {
-      "score": 53.51,
+      "score": 83.58,
       "breakdown": {
-        "vel": 23,
-        "acc": 48,
-        "health": 59,
-        "fresh": 66,
+        "vel": 67,
+        "acc": 42,
+        "health": 100,
+        "fresh": 95,
         "signal": 85
       },
       "stage": "early",
       "stage_multiplier": 1.2,
       "confidence": 1.0,
-      "base_score": 44.59,
-      "explanation": "QymCAD 是 Rust 开源项目，主打「Parametric 3D CAD with a real B-rep kernel (OpenCASCADE)」；处于增长早期；项目元数据完整。"
+      "base_score": 69.65,
+      "explanation": "Plumb 是 Python 开源项目，主打「Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoning traces.」；处于增长早期，本周涨速 11 star/天；社区健康（fork/star 比 33.1%，0 个 open issue）、项目元数据完整、开发活跃。"
     }
   },
   {
     "repo": {
-      "owner": "Audrey-cn",
-      "name": "Oria",
-      "full_name": "Audrey-cn/Oria",
-      "description": "Oria · 光屿 | A local-first desktop workbench for coding agents. Run tasks in parallel Git worktrees, review diffs and verify files before delivery.",
-      "stars": 200,
-      "forks": 2,
-      "open_issues": 6,
-      "created_at": "2026-12-12T05:04:51+00:00",
-      "pushed_at": "2026-12-29T07:40:11+00:00",
-      "updated_at": "2026-12-24T19:04:41+00:00",
-      "topics": [
-        "ai-agents",
-        "claude-code",
-        "codex",
-        "coding-agents",
-        "electron",
-        "git-worktree",
-        "local-first",
-        "mcp",
-        "multi-agent",
-        "typescript"
-      ],
-      "language": "Python",
-      "license": "AGPL-3.0",
+      "owner": "cli117",
+      "name": "antigravity-hakimi",
+      "full_name": "cli117/antigravity-hakimi",
+      "description": "macOS Apple Silicon 独立增强版 哈基米.app 构建工具：账号地区解锁（桌面/CLI/VSCode/Linux）、Remote SSH 适配、macOS 深度适配（钥匙串多账号冷切/Finder 右键定位/代码块一键运行/自定义图标与代理）、双源自动升级、模型额度与实时 Token 监控、全量汉化（零改动官方 Antigravity.app）",
+      "stars": 998,
+      "forks": 118,
+      "open_issues": 2,
+      "created_at": "2026-11-14T17:41:52+00:00",
+      "pushed_at": "2026-12-29T12:30:59+00:00",
+      "updated_at": "2026-12-30T13:09:25+00:00",
+      "topics": [],
+      "language": "JavaScript",
+      "license": null,
       "homepage": null,
-      "html_url": "https://github.com/Audrey-cn/Oria",
-      "default_branch": "master",
+      "html_url": "https://github.com/cli117/antigravity-hakimi",
+      "default_branch": "main",
       "archived": false,
       "search_score": 1.0,
-      "stars_7d_ago": 191,
+      "stars_7d_ago": 964,
       "star_series": [
         {
-          "d": "11-30",
-          "s": 73
-        },
-        {
           "d": "12-01",
-          "s": 73
+          "s": 881
         },
         {
           "d": "12-02",
-          "s": 73
+          "s": 881
         },
         {
           "d": "12-03",
-          "s": 73
+          "s": 881
         },
         {
           "d": "12-04",
-          "s": 73
+          "s": 881
         },
         {
           "d": "12-05",
-          "s": 73
+          "s": 881
         },
         {
           "d": "12-06",
-          "s": 73
+          "s": 881
         },
         {
           "d": "12-07",
-          "s": 73
+          "s": 881
         },
         {
           "d": "12-08",
-          "s": 73
+          "s": 881
         },
         {
           "d": "12-09",
-          "s": 73
+          "s": 881
         },
         {
           "d": "12-10",
-          "s": 73
+          "s": 881
         },
         {
           "d": "12-11",
-          "s": 73
+          "s": 881
         },
         {
           "d": "12-12",
-          "s": 73
+          "s": 881
         },
         {
           "d": "12-13",
-          "s": 73
+          "s": 881
         },
         {
           "d": "12-14",
-          "s": 73
+          "s": 887
         },
         {
           "d": "12-15",
-          "s": 73
+          "s": 898
         },
         {
           "d": "12-16",
-          "s": 73
+          "s": 907
         },
         {
           "d": "12-17",
-          "s": 73
+          "s": 916
         },
         {
           "d": "12-18",
-          "s": 106
+          "s": 922
         },
         {
           "d": "12-19",
-          "s": 149
+          "s": 929
+        },
+        {
+          "d": "12-20",
+          "s": 932
+        },
+        {
+          "d": "12-21",
+          "s": 937
+        },
+        {
+          "d": "12-22",
+          "s": 954
+        },
+        {
+          "d": "12-23",
+          "s": 959
+        },
+        {
+          "d": "12-24",
+          "s": 964
+        },
+        {
+          "d": "12-25",
+          "s": 973
+        },
+        {
+          "d": "12-26",
+          "s": 975
+        },
+        {
+          "d": "12-27",
+          "s": 979
+        },
+        {
+          "d": "12-28",
+          "s": 983
+        },
+        {
+          "d": "12-29",
+          "s": 990
+        },
+        {
+          "d": "12-30",
+          "s": 998
+        }
+      ]
+    },
+    "score": {
+      "score": 68.84,
+      "breakdown": {
+        "vel": 48,
+        "acc": 43,
+        "health": 100,
+        "fresh": 88,
+        "signal": 35
+      },
+      "stage": "early",
+      "stage_multiplier": 1.2,
+      "confidence": 1.0,
+      "base_score": 57.37,
+      "explanation": "antigravity-hakimi 是 JavaScript 开源项目，主打「macOS Apple Silicon 独立增强版 哈基米.app 构建工具：账号地区解锁（桌面/CLI/VSCode/Linux）、Remote SSH 适配、macOS 深度适配（钥匙串多账号冷切/Finder 右键定位/代码块一键运行/自定义图标与代理）、双源自动升级、模型额度与实时 Token 监控、全量汉化（零改动官方 Antigravity.app）」；处于增长早期，本周涨速 4.9 star/天；社区健康（fork/star 比 11.8%，2 个 open issue）、开发活跃。"
+    }
+  },
+  {
+    "repo": {
+      "owner": "scarif-labs",
+      "name": "horus",
+      "full_name": "scarif-labs/horus",
+      "description": "Run Claude Code, Codex, and OpenCode on Android in a real Alpine Linux workspace. No root or Termux required.",
+      "stars": 200,
+      "forks": 50,
+      "open_issues": 81,
+      "created_at": "2026-09-22T18:05:59+00:00",
+      "pushed_at": "2026-12-28T14:36:37+00:00",
+      "updated_at": "2026-12-30T06:39:04+00:00",
+      "topics": [
+        "ai-coding-agents",
+        "alpine-linux",
+        "android",
+        "claude-code",
+        "developer-tools",
+        "fdroid",
+        "open-source",
+        "openai-codex",
+        "opencode",
+        "proot",
+        "terminal"
+      ],
+      "language": "TypeScript",
+      "license": "MIT",
+      "homepage": "https://www.scariflabs.com/horus",
+      "html_url": "https://github.com/scarif-labs/horus",
+      "default_branch": "main",
+      "archived": false,
+      "search_score": 1.0,
+      "stars_7d_ago": 186,
+      "star_series": [
+        {
+          "d": "12-01",
+          "s": 160
+        },
+        {
+          "d": "12-02",
+          "s": 160
+        },
+        {
+          "d": "12-03",
+          "s": 160
+        },
+        {
+          "d": "12-04",
+          "s": 162
+        },
+        {
+          "d": "12-05",
+          "s": 163
+        },
+        {
+          "d": "12-06",
+          "s": 164
+        },
+        {
+          "d": "12-07",
+          "s": 166
+        },
+        {
+          "d": "12-08",
+          "s": 167
+        },
+        {
+          "d": "12-09",
+          "s": 169
+        },
+        {
+          "d": "12-10",
+          "s": 172
+        },
+        {
+          "d": "12-11",
+          "s": 173
+        },
+        {
+          "d": "12-12",
+          "s": 173
+        },
+        {
+          "d": "12-13",
+          "s": 175
+        },
+        {
+          "d": "12-14",
+          "s": 177
+        },
+        {
+          "d": "12-15",
+          "s": 177
+        },
+        {
+          "d": "12-16",
+          "s": 177
+        },
+        {
+          "d": "12-17",
+          "s": 178
+        },
+        {
+          "d": "12-18",
+          "s": 178
+        },
+        {
+          "d": "12-19",
+          "s": 180
         },
         {
           "d": "12-20",
@@ -779,56 +616,220 @@
         },
         {
           "d": "12-21",
-          "s": 186
+          "s": 184
         },
         {
           "d": "12-22",
-          "s": 187
+          "s": 185
         },
         {
           "d": "12-23",
-          "s": 191
+          "s": 185
         },
         {
           "d": "12-24",
-          "s": 200
+          "s": 186
         },
         {
           "d": "12-25",
-          "s": 200
+          "s": 187
         },
         {
           "d": "12-26",
-          "s": 200
+          "s": 191
         },
         {
           "d": "12-27",
-          "s": 200
+          "s": 192
         },
         {
           "d": "12-28",
-          "s": 200
+          "s": 192
         },
         {
           "d": "12-29",
+          "s": 199
+        },
+        {
+          "d": "12-30",
           "s": 200
         }
       ]
     },
     "score": {
-      "score": 48.46,
+      "score": 66.43,
       "breakdown": {
-        "vel": 23,
-        "acc": 28,
-        "health": 57,
-        "fresh": 95,
-        "signal": 70
+        "vel": 30,
+        "acc": 68,
+        "health": 70,
+        "fresh": 73,
+        "signal": 85
       },
       "stage": "early",
       "stage_multiplier": 1.2,
       "confidence": 1.0,
-      "base_score": 40.38,
-      "explanation": "Oria 是 Python 开源项目，主打「Oria · 光屿 | A local-first desktop workbench for coding agents. Run tasks in parallel Git worktrees, review diffs and verify files before delivery.」；处于增长早期，涨速已放缓；开发活跃。"
+      "base_score": 55.36,
+      "explanation": "horus 是 TypeScript 开源项目，主打「Run Claude Code, Codex, and OpenCode on Android in a real Alpine Linux workspace. No root or Termux required.」；处于增长早期；项目元数据完整、开发活跃。"
+    }
+  },
+  {
+    "repo": {
+      "owner": "cig-oss",
+      "name": "sc-stardeck-plugin",
+      "full_name": "cig-oss/sc-stardeck-plugin",
+      "description": "Star Citizen StreamDeck Plugin",
+      "stars": 200,
+      "forks": 41,
+      "open_issues": 16,
+      "created_at": "2026-12-18T02:31:02+00:00",
+      "pushed_at": "2026-12-28T23:36:25+00:00",
+      "updated_at": "2026-12-30T02:44:04+00:00",
+      "topics": [],
+      "language": "Rust",
+      "license": "NOASSERTION",
+      "homepage": null,
+      "html_url": "https://github.com/cig-oss/sc-stardeck-plugin",
+      "default_branch": "main",
+      "archived": false,
+      "search_score": 1.0,
+      "stars_7d_ago": 184,
+      "star_series": [
+        {
+          "d": "12-01",
+          "s": 83
+        },
+        {
+          "d": "12-02",
+          "s": 83
+        },
+        {
+          "d": "12-03",
+          "s": 83
+        },
+        {
+          "d": "12-04",
+          "s": 83
+        },
+        {
+          "d": "12-05",
+          "s": 83
+        },
+        {
+          "d": "12-06",
+          "s": 83
+        },
+        {
+          "d": "12-07",
+          "s": 83
+        },
+        {
+          "d": "12-08",
+          "s": 83
+        },
+        {
+          "d": "12-09",
+          "s": 83
+        },
+        {
+          "d": "12-10",
+          "s": 83
+        },
+        {
+          "d": "12-11",
+          "s": 83
+        },
+        {
+          "d": "12-12",
+          "s": 83
+        },
+        {
+          "d": "12-13",
+          "s": 83
+        },
+        {
+          "d": "12-14",
+          "s": 83
+        },
+        {
+          "d": "12-15",
+          "s": 83
+        },
+        {
+          "d": "12-16",
+          "s": 83
+        },
+        {
+          "d": "12-17",
+          "s": 83
+        },
+        {
+          "d": "12-18",
+          "s": 103
+        },
+        {
+          "d": "12-19",
+          "s": 141
+        },
+        {
+          "d": "12-20",
+          "s": 157
+        },
+        {
+          "d": "12-21",
+          "s": 167
+        },
+        {
+          "d": "12-22",
+          "s": 179
+        },
+        {
+          "d": "12-23",
+          "s": 183
+        },
+        {
+          "d": "12-24",
+          "s": 184
+        },
+        {
+          "d": "12-25",
+          "s": 184
+        },
+        {
+          "d": "12-26",
+          "s": 184
+        },
+        {
+          "d": "12-27",
+          "s": 189
+        },
+        {
+          "d": "12-28",
+          "s": 194
+        },
+        {
+          "d": "12-29",
+          "s": 199
+        },
+        {
+          "d": "12-30",
+          "s": 200
+        }
+      ]
+    },
+    "score": {
+      "score": 57.67,
+      "breakdown": {
+        "vel": 32,
+        "acc": 30,
+        "health": 85,
+        "fresh": 97,
+        "signal": 55
+      },
+      "stage": "early",
+      "stage_multiplier": 1.2,
+      "confidence": 1.0,
+      "base_score": 48.06,
+      "explanation": "sc-stardeck-plugin 是 Rust 开源项目，主打「Star Citizen StreamDeck Plugin」；处于增长早期；社区健康（fork/star 比 20.5%，16 个 open issue）、开发活跃。"
     }
   }
 ]
