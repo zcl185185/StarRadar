@@ -1,314 +1,493 @@
 [
   {
     "repo": {
-      "owner": "justinterviewed",
-      "name": "interview-questions",
-      "full_name": "justinterviewed/interview-questions",
-      "description": "Real interview questions by company, with report counts and dates",
-      "stars": 998,
-      "forks": 56,
-      "open_issues": 0,
-      "created_at": "2026-12-22T04:08:36+00:00",
-      "pushed_at": "2026-12-30T04:03:21+00:00",
-      "updated_at": "2026-12-30T12:21:22+00:00",
-      "topics": [],
+      "owner": "oil-oil",
+      "name": "oil-ui",
+      "full_name": "oil-oil/oil-ui",
+      "description": "UI design skill for Claude Code, Codex and other AI agents: explore distinct directions, compare them side by side, refine against real screenshots. 给 AI Agent 用的 UI 设计 Skill。",
+      "stars": 4995,
+      "forks": 289,
+      "open_issues": 4,
+      "created_at": "2026-09-30T03:55:35+00:00",
+      "pushed_at": "2026-12-30T09:37:21+00:00",
+      "updated_at": "2026-12-31T09:10:00+00:00",
+      "topics": [
+        "agent-skills",
+        "ai-design",
+        "claude-code",
+        "claude-code-skill",
+        "claude-skills",
+        "codex",
+        "cursor",
+        "design",
+        "design-system",
+        "frontend",
+        "ui",
+        "ui-design",
+        "ux-design"
+      ],
       "language": "Python",
-      "license": "NOASSERTION",
-      "homepage": "https://justinterviewed.com",
-      "html_url": "https://github.com/justinterviewed/interview-questions",
+      "license": "MIT",
+      "homepage": "https://ui.oiloil.org",
+      "html_url": "https://github.com/oil-oil/oil-ui",
       "default_branch": "main",
       "archived": false,
       "search_score": 1.0,
-      "stars_7d_ago": 761,
+      "stars_7d_ago": 4853,
       "star_series": [
         {
-          "d": "12-01",
-          "s": 761
-        },
-        {
           "d": "12-02",
-          "s": 761
+          "s": 4805
         },
         {
           "d": "12-03",
-          "s": 761
+          "s": 4805
         },
         {
           "d": "12-04",
-          "s": 761
+          "s": 4805
         },
         {
           "d": "12-05",
-          "s": 761
+          "s": 4805
         },
         {
           "d": "12-06",
-          "s": 761
+          "s": 4805
         },
         {
           "d": "12-07",
-          "s": 761
+          "s": 4805
         },
         {
           "d": "12-08",
-          "s": 761
+          "s": 4805
         },
         {
           "d": "12-09",
-          "s": 761
+          "s": 4805
         },
         {
           "d": "12-10",
-          "s": 761
+          "s": 4805
         },
         {
           "d": "12-11",
-          "s": 761
+          "s": 4805
         },
         {
           "d": "12-12",
-          "s": 761
+          "s": 4805
         },
         {
           "d": "12-13",
-          "s": 761
+          "s": 4805
         },
         {
           "d": "12-14",
-          "s": 761
+          "s": 4805
         },
         {
           "d": "12-15",
-          "s": 761
+          "s": 4805
         },
         {
           "d": "12-16",
-          "s": 761
+          "s": 4805
         },
         {
           "d": "12-17",
-          "s": 761
+          "s": 4805
         },
         {
           "d": "12-18",
-          "s": 761
+          "s": 4805
         },
         {
           "d": "12-19",
-          "s": 761
+          "s": 4805
         },
         {
           "d": "12-20",
-          "s": 761
+          "s": 4805
         },
         {
           "d": "12-21",
-          "s": 761
+          "s": 4805
         },
         {
           "d": "12-22",
-          "s": 761
+          "s": 4805
         },
         {
           "d": "12-23",
-          "s": 761
+          "s": 4809
         },
         {
           "d": "12-24",
-          "s": 761
+          "s": 4838
         },
         {
           "d": "12-25",
-          "s": 761
+          "s": 4853
         },
         {
           "d": "12-26",
-          "s": 761
+          "s": 4878
         },
         {
           "d": "12-27",
-          "s": 761
+          "s": 4901
         },
         {
           "d": "12-28",
-          "s": 761
+          "s": 4934
         },
         {
           "d": "12-29",
-          "s": 996
+          "s": 4953
         },
         {
           "d": "12-30",
-          "s": 998
+          "s": 4977
+        },
+        {
+          "d": "12-31",
+          "s": 4995
         }
       ]
     },
     "score": {
-      "score": 100.0,
+      "score": 96.02,
       "breakdown": {
-        "vel": 97,
-        "acc": 99,
-        "health": 77,
-        "fresh": 98,
+        "vel": 100,
+        "acc": 88,
+        "health": 81,
+        "fresh": 75,
+        "signal": 85
+      },
+      "stage": "mid_early",
+      "stage_multiplier": 1.1,
+      "confidence": 1.0,
+      "base_score": 87.29,
+      "explanation": "oil-ui 是 Python 开源项目，主打「UI design skill for Claude Code, Codex and other AI agents: explore distinct directions, compare them side by side, refine against real screenshots. 给 AI Agent 用的 UI 设计 Skill。」；处于中早期增长，本周涨速 20 star/天，涨速在加快；社区健康（fork/star 比 5.8%，4 个 open issue）、项目元数据完整、开发活跃。"
+    }
+  },
+  {
+    "repo": {
+      "owner": "maplexrain",
+      "name": "unyra",
+      "full_name": "maplexrain/unyra",
+      "description": "Unyra · Exploratory learning: a local-first AI learning companion desktop app",
+      "stars": 200,
+      "forks": 33,
+      "open_issues": 3,
+      "created_at": "2026-09-29T16:01:22+00:00",
+      "pushed_at": "2026-12-31T05:38:13+00:00",
+      "updated_at": "2026-12-31T13:20:33+00:00",
+      "topics": [
+        "ai",
+        "desktop",
+        "education",
+        "electron",
+        "learning",
+        "react",
+        "typescript",
+        "windows"
+      ],
+      "language": "TypeScript",
+      "license": "MIT",
+      "homepage": null,
+      "html_url": "https://github.com/maplexrain/unyra",
+      "default_branch": "main",
+      "archived": false,
+      "search_score": 1.0,
+      "stars_7d_ago": 179,
+      "star_series": [
+        {
+          "d": "12-02",
+          "s": 159
+        },
+        {
+          "d": "12-03",
+          "s": 159
+        },
+        {
+          "d": "12-04",
+          "s": 159
+        },
+        {
+          "d": "12-05",
+          "s": 159
+        },
+        {
+          "d": "12-06",
+          "s": 159
+        },
+        {
+          "d": "12-07",
+          "s": 159
+        },
+        {
+          "d": "12-08",
+          "s": 159
+        },
+        {
+          "d": "12-09",
+          "s": 159
+        },
+        {
+          "d": "12-10",
+          "s": 159
+        },
+        {
+          "d": "12-11",
+          "s": 159
+        },
+        {
+          "d": "12-12",
+          "s": 159
+        },
+        {
+          "d": "12-13",
+          "s": 159
+        },
+        {
+          "d": "12-14",
+          "s": 159
+        },
+        {
+          "d": "12-15",
+          "s": 160
+        },
+        {
+          "d": "12-16",
+          "s": 160
+        },
+        {
+          "d": "12-17",
+          "s": 160
+        },
+        {
+          "d": "12-18",
+          "s": 160
+        },
+        {
+          "d": "12-19",
+          "s": 161
+        },
+        {
+          "d": "12-20",
+          "s": 161
+        },
+        {
+          "d": "12-21",
+          "s": 161
+        },
+        {
+          "d": "12-22",
+          "s": 165
+        },
+        {
+          "d": "12-23",
+          "s": 171
+        },
+        {
+          "d": "12-24",
+          "s": 174
+        },
+        {
+          "d": "12-25",
+          "s": 179
+        },
+        {
+          "d": "12-26",
+          "s": 179
+        },
+        {
+          "d": "12-27",
+          "s": 183
+        },
+        {
+          "d": "12-28",
+          "s": 189
+        },
+        {
+          "d": "12-29",
+          "s": 191
+        },
+        {
+          "d": "12-30",
+          "s": 198
+        },
+        {
+          "d": "12-31",
+          "s": 200
+        }
+      ]
+    },
+    "score": {
+      "score": 76.11,
+      "breakdown": {
+        "vel": 49,
+        "acc": 53,
+        "health": 98,
+        "fresh": 75,
         "signal": 70
       },
       "stage": "early",
       "stage_multiplier": 1.2,
       "confidence": 1.0,
-      "base_score": 90.33,
-      "explanation": "interview-questions 是 Python 开源项目，主打「Real interview questions by company, with report counts and dates」；处于增长早期，本周涨速 34 star/天，涨速在加快；社区健康（fork/star 比 5.6%，0 个 open issue）、开发活跃。"
+      "base_score": 63.43,
+      "explanation": "unyra 是 TypeScript 开源项目，主打「Unyra · Exploratory learning: a local-first AI learning companion desktop app」；处于增长早期，本周涨速 3.0 star/天；社区健康（fork/star 比 16.5%，3 个 open issue）、开发活跃。"
     }
   },
   {
     "repo": {
-      "owner": "Exploit-Garbage",
-      "name": "Plumb",
-      "full_name": "Exploit-Garbage/Plumb",
-      "description": "Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoning traces.",
+      "owner": "crispens",
+      "name": "fanqiecli",
+      "full_name": "crispens/fanqiecli",
+      "description": "🍅 番茄小说下载器 & 免费在线阅读器 · 单文件 CLI 与 AI Agent Skill | Fanqie Novel Downloader",
       "stars": 998,
-      "forks": 330,
-      "open_issues": 0,
-      "created_at": "2026-12-12T12:06:44+00:00",
-      "pushed_at": "2026-12-27T17:13:04+00:00",
-      "updated_at": "2026-12-30T11:30:07+00:00",
+      "forks": 110,
+      "open_issues": 1,
+      "created_at": "2026-12-13T13:25:49+00:00",
+      "pushed_at": "2026-12-26T14:27:07+00:00",
+      "updated_at": "2026-12-31T06:01:50+00:00",
       "topics": [
-        "0day",
-        "ai-penetration-testing",
-        "ai-security",
-        "appsec",
-        "autonomous-agents",
+        "agent-skill",
+        "ai-agent",
+        "chinese-novel",
+        "claude-code",
+        "claude-code-skill",
+        "cli",
         "codex",
-        "cybersecurity",
-        "exploit-development",
-        "llm-agents",
-        "multi-agent",
-        "offensive-security",
-        "pentesting",
-        "rce",
-        "red-team",
-        "reverse-engineering",
-        "security",
-        "security-research",
-        "security-tools",
-        "vulnerability-research",
-        "zero-day"
+        "cursor",
+        "downloader",
+        "ebook-downloader",
+        "fanqie",
+        "fanqie-cli",
+        "fanqie-novel",
+        "fanqie-novel-downloader",
+        "fanqienovel",
+        "novel",
+        "novel-downloader",
+        "novel-reader",
+        "tomato-novel",
+        "web-novel"
       ],
-      "language": "Python",
-      "license": "Apache-2.0",
-      "homepage": "https://0day-rubbish.com/blog",
-      "html_url": "https://github.com/Exploit-Garbage/Plumb",
+      "language": "PowerShell",
+      "license": "NOASSERTION",
+      "homepage": "https://fanqiecli.com",
+      "html_url": "https://github.com/crispens/fanqiecli",
       "default_branch": "main",
       "archived": false,
       "search_score": 1.0,
-      "stars_7d_ago": 923,
+      "stars_7d_ago": 965,
       "star_series": [
         {
-          "d": "12-01",
-          "s": 776
-        },
-        {
           "d": "12-02",
-          "s": 776
+          "s": 741
         },
         {
           "d": "12-03",
-          "s": 776
+          "s": 741
         },
         {
           "d": "12-04",
-          "s": 776
+          "s": 741
         },
         {
           "d": "12-05",
-          "s": 776
+          "s": 741
         },
         {
           "d": "12-06",
-          "s": 776
+          "s": 741
         },
         {
           "d": "12-07",
-          "s": 776
+          "s": 741
         },
         {
           "d": "12-08",
-          "s": 776
+          "s": 741
         },
         {
           "d": "12-09",
-          "s": 776
+          "s": 741
         },
         {
           "d": "12-10",
-          "s": 776
+          "s": 741
         },
         {
           "d": "12-11",
-          "s": 776
+          "s": 741
         },
         {
           "d": "12-12",
-          "s": 776
+          "s": 741
         },
         {
           "d": "12-13",
-          "s": 776
+          "s": 741
         },
         {
           "d": "12-14",
-          "s": 776
+          "s": 741
         },
         {
           "d": "12-15",
-          "s": 776
+          "s": 741
         },
         {
           "d": "12-16",
-          "s": 776
+          "s": 741
         },
         {
           "d": "12-17",
-          "s": 811
+          "s": 741
         },
         {
           "d": "12-18",
-          "s": 842
+          "s": 741
         },
         {
           "d": "12-19",
-          "s": 863
+          "s": 741
         },
         {
           "d": "12-20",
-          "s": 875
+          "s": 741
         },
         {
           "d": "12-21",
-          "s": 886
+          "s": 741
         },
         {
           "d": "12-22",
-          "s": 892
+          "s": 741
         },
         {
           "d": "12-23",
-          "s": 904
+          "s": 790
         },
         {
           "d": "12-24",
-          "s": 923
+          "s": 897
         },
         {
           "d": "12-25",
-          "s": 937
+          "s": 965
         },
         {
           "d": "12-26",
-          "s": 948
+          "s": 969
         },
         {
           "d": "12-27",
-          "s": 971
+          "s": 976
         },
         {
           "d": "12-28",
@@ -316,155 +495,170 @@
         },
         {
           "d": "12-29",
-          "s": 990
+          "s": 991
         },
         {
           "d": "12-30",
+          "s": 996
+        },
+        {
+          "d": "12-31",
           "s": 998
         }
       ]
     },
     "score": {
-      "score": 83.58,
+      "score": 74.66,
       "breakdown": {
-        "vel": 67,
-        "acc": 42,
-        "health": 100,
+        "vel": 62,
+        "acc": 30,
+        "health": 97,
         "fresh": 95,
         "signal": 85
       },
       "stage": "early",
       "stage_multiplier": 1.2,
       "confidence": 1.0,
-      "base_score": 69.65,
-      "explanation": "Plumb 是 Python 开源项目，主打「Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoning traces.」；处于增长早期，本周涨速 11 star/天；社区健康（fork/star 比 33.1%，0 个 open issue）、项目元数据完整、开发活跃。"
+      "base_score": 62.21,
+      "explanation": "fanqiecli 是 PowerShell 开源项目，主打「🍅 番茄小说下载器 & 免费在线阅读器 · 单文件 CLI 与 AI Agent Skill | Fanqie Novel Downloader」；处于增长早期，本周涨速 4.7 star/天，涨速已放缓；社区健康（fork/star 比 11.0%，1 个 open issue）、项目元数据完整、开发活跃。"
     }
   },
   {
     "repo": {
-      "owner": "cli117",
-      "name": "antigravity-hakimi",
-      "full_name": "cli117/antigravity-hakimi",
-      "description": "macOS Apple Silicon 独立增强版 哈基米.app 构建工具：账号地区解锁（桌面/CLI/VSCode/Linux）、Remote SSH 适配、macOS 深度适配（钥匙串多账号冷切/Finder 右键定位/代码块一键运行/自定义图标与代理）、双源自动升级、模型额度与实时 Token 监控、全量汉化（零改动官方 Antigravity.app）",
-      "stars": 998,
-      "forks": 118,
-      "open_issues": 2,
-      "created_at": "2026-11-14T17:41:52+00:00",
-      "pushed_at": "2026-12-29T12:30:59+00:00",
-      "updated_at": "2026-12-30T13:09:25+00:00",
-      "topics": [],
-      "language": "JavaScript",
-      "license": null,
-      "homepage": null,
-      "html_url": "https://github.com/cli117/antigravity-hakimi",
+      "owner": "hxreborn",
+      "name": "morphe-patches",
+      "full_name": "hxreborn/morphe-patches",
+      "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 250+ apps with Morphe.",
+      "stars": 996,
+      "forks": 68,
+      "open_issues": 30,
+      "created_at": "2026-07-17T07:16:52+00:00",
+      "pushed_at": "2026-12-31T11:48:26+00:00",
+      "updated_at": "2026-12-31T12:13:55+00:00",
+      "topics": [
+        "adblock",
+        "amoled",
+        "android",
+        "bereal",
+        "duolingo",
+        "morphe",
+        "morphe-patches",
+        "moviebox",
+        "perplexity",
+        "proton-pass",
+        "protonmail",
+        "protonvpn",
+        "terabox",
+        "viber"
+      ],
+      "language": "Java",
+      "license": "GPL-3.0",
+      "homepage": "https://morphe.software/add-source?github=hxreborn/morphe-patches",
+      "html_url": "https://github.com/hxreborn/morphe-patches",
       "default_branch": "main",
       "archived": false,
       "search_score": 1.0,
-      "stars_7d_ago": 964,
+      "stars_7d_ago": 979,
       "star_series": [
         {
-          "d": "12-01",
-          "s": 881
-        },
-        {
           "d": "12-02",
-          "s": 881
+          "s": 979
         },
         {
           "d": "12-03",
-          "s": 881
+          "s": 979
         },
         {
           "d": "12-04",
-          "s": 881
+          "s": 979
         },
         {
           "d": "12-05",
-          "s": 881
+          "s": 979
         },
         {
           "d": "12-06",
-          "s": 881
+          "s": 979
         },
         {
           "d": "12-07",
-          "s": 881
+          "s": 979
         },
         {
           "d": "12-08",
-          "s": 881
+          "s": 979
         },
         {
           "d": "12-09",
-          "s": 881
+          "s": 979
         },
         {
           "d": "12-10",
-          "s": 881
+          "s": 979
         },
         {
           "d": "12-11",
-          "s": 881
+          "s": 979
         },
         {
           "d": "12-12",
-          "s": 881
+          "s": 979
         },
         {
           "d": "12-13",
-          "s": 881
+          "s": 979
         },
         {
           "d": "12-14",
-          "s": 887
+          "s": 979
         },
         {
           "d": "12-15",
-          "s": 898
+          "s": 979
         },
         {
           "d": "12-16",
-          "s": 907
+          "s": 979
         },
         {
           "d": "12-17",
-          "s": 916
+          "s": 979
         },
         {
           "d": "12-18",
-          "s": 922
+          "s": 979
         },
         {
           "d": "12-19",
-          "s": 929
+          "s": 979
         },
         {
           "d": "12-20",
-          "s": 932
+          "s": 979
         },
         {
           "d": "12-21",
-          "s": 937
+          "s": 979
         },
         {
           "d": "12-22",
-          "s": 954
+          "s": 979
         },
         {
           "d": "12-23",
-          "s": 959
+          "s": 979
         },
         {
           "d": "12-24",
-          "s": 964
+          "s": 979
         },
         {
           "d": "12-25",
-          "s": 973
+          "s": 979
         },
         {
           "d": "12-26",
-          "s": 975
+          "s": 979
         },
         {
           "d": "12-27",
@@ -472,364 +666,208 @@
         },
         {
           "d": "12-28",
-          "s": 983
+          "s": 979
         },
         {
           "d": "12-29",
-          "s": 990
+          "s": 979
         },
         {
           "d": "12-30",
+          "s": 987
+        },
+        {
+          "d": "12-31",
+          "s": 996
+        }
+      ]
+    },
+    "score": {
+      "score": 71.31,
+      "breakdown": {
+        "vel": 44,
+        "acc": 92,
+        "health": 75,
+        "fresh": 54,
+        "signal": 85
+      },
+      "stage": "mid_early",
+      "stage_multiplier": 1.1,
+      "confidence": 1.0,
+      "base_score": 64.83,
+      "explanation": "morphe-patches 是 Java 开源项目，主打「🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 250+ apps with Morphe.」；处于中早期增长，本周涨速 2.4 star/天，涨速在加快；社区健康（fork/star 比 6.8%，30 个 open issue）、项目元数据完整。"
+    }
+  },
+  {
+    "repo": {
+      "owner": "midudev",
+      "name": "midulive",
+      "full_name": "midudev/midulive",
+      "description": "Native macOS app to stream live to Twitch, YouTube, Kick, TikTok, Instagram and X at once. One hardware encode, light on your Mac. Written in Rust.",
+      "stars": 998,
+      "forks": 142,
+      "open_issues": 8,
+      "created_at": "2026-11-18T14:38:37+00:00",
+      "pushed_at": "2026-12-31T12:56:07+00:00",
+      "updated_at": "2026-12-31T08:10:52+00:00",
+      "topics": [
+        "gpui",
+        "live-streaming",
+        "macos",
+        "metal",
+        "multistreaming",
+        "rtmp",
+        "rust",
+        "streaming",
+        "twitch",
+        "videotoolbox",
+        "youtube"
+      ],
+      "language": "Rust",
+      "license": "GPL-3.0",
+      "homepage": "https://midu.live",
+      "html_url": "https://github.com/midudev/midulive",
+      "default_branch": "main",
+      "archived": false,
+      "search_score": 1.0,
+      "stars_7d_ago": 983,
+      "star_series": [
+        {
+          "d": "12-02",
+          "s": 927
+        },
+        {
+          "d": "12-03",
+          "s": 927
+        },
+        {
+          "d": "12-04",
+          "s": 927
+        },
+        {
+          "d": "12-05",
+          "s": 927
+        },
+        {
+          "d": "12-06",
+          "s": 927
+        },
+        {
+          "d": "12-07",
+          "s": 927
+        },
+        {
+          "d": "12-08",
+          "s": 927
+        },
+        {
+          "d": "12-09",
+          "s": 927
+        },
+        {
+          "d": "12-10",
+          "s": 927
+        },
+        {
+          "d": "12-11",
+          "s": 927
+        },
+        {
+          "d": "12-12",
+          "s": 927
+        },
+        {
+          "d": "12-13",
+          "s": 927
+        },
+        {
+          "d": "12-14",
+          "s": 927
+        },
+        {
+          "d": "12-15",
+          "s": 927
+        },
+        {
+          "d": "12-16",
+          "s": 927
+        },
+        {
+          "d": "12-17",
+          "s": 927
+        },
+        {
+          "d": "12-18",
+          "s": 927
+        },
+        {
+          "d": "12-19",
+          "s": 927
+        },
+        {
+          "d": "12-20",
+          "s": 962
+        },
+        {
+          "d": "12-21",
+          "s": 973
+        },
+        {
+          "d": "12-22",
+          "s": 977
+        },
+        {
+          "d": "12-23",
+          "s": 979
+        },
+        {
+          "d": "12-24",
+          "s": 982
+        },
+        {
+          "d": "12-25",
+          "s": 983
+        },
+        {
+          "d": "12-26",
+          "s": 985
+        },
+        {
+          "d": "12-27",
+          "s": 987
+        },
+        {
+          "d": "12-28",
+          "s": 991
+        },
+        {
+          "d": "12-29",
+          "s": 993
+        },
+        {
+          "d": "12-30",
+          "s": 997
+        },
+        {
+          "d": "12-31",
           "s": 998
         }
       ]
     },
     "score": {
-      "score": 68.84,
+      "score": 66.74,
       "breakdown": {
-        "vel": 48,
-        "acc": 43,
-        "health": 100,
+        "vel": 41,
+        "acc": 32,
+        "health": 99,
         "fresh": 88,
-        "signal": 35
-      },
-      "stage": "early",
-      "stage_multiplier": 1.2,
-      "confidence": 1.0,
-      "base_score": 57.37,
-      "explanation": "antigravity-hakimi 是 JavaScript 开源项目，主打「macOS Apple Silicon 独立增强版 哈基米.app 构建工具：账号地区解锁（桌面/CLI/VSCode/Linux）、Remote SSH 适配、macOS 深度适配（钥匙串多账号冷切/Finder 右键定位/代码块一键运行/自定义图标与代理）、双源自动升级、模型额度与实时 Token 监控、全量汉化（零改动官方 Antigravity.app）」；处于增长早期，本周涨速 4.9 star/天；社区健康（fork/star 比 11.8%，2 个 open issue）、开发活跃。"
-    }
-  },
-  {
-    "repo": {
-      "owner": "scarif-labs",
-      "name": "horus",
-      "full_name": "scarif-labs/horus",
-      "description": "Run Claude Code, Codex, and OpenCode on Android in a real Alpine Linux workspace. No root or Termux required.",
-      "stars": 200,
-      "forks": 50,
-      "open_issues": 81,
-      "created_at": "2026-09-22T18:05:59+00:00",
-      "pushed_at": "2026-12-28T14:36:37+00:00",
-      "updated_at": "2026-12-30T06:39:04+00:00",
-      "topics": [
-        "ai-coding-agents",
-        "alpine-linux",
-        "android",
-        "claude-code",
-        "developer-tools",
-        "fdroid",
-        "open-source",
-        "openai-codex",
-        "opencode",
-        "proot",
-        "terminal"
-      ],
-      "language": "TypeScript",
-      "license": "MIT",
-      "homepage": "https://www.scariflabs.com/horus",
-      "html_url": "https://github.com/scarif-labs/horus",
-      "default_branch": "main",
-      "archived": false,
-      "search_score": 1.0,
-      "stars_7d_ago": 186,
-      "star_series": [
-        {
-          "d": "12-01",
-          "s": 160
-        },
-        {
-          "d": "12-02",
-          "s": 160
-        },
-        {
-          "d": "12-03",
-          "s": 160
-        },
-        {
-          "d": "12-04",
-          "s": 162
-        },
-        {
-          "d": "12-05",
-          "s": 163
-        },
-        {
-          "d": "12-06",
-          "s": 164
-        },
-        {
-          "d": "12-07",
-          "s": 166
-        },
-        {
-          "d": "12-08",
-          "s": 167
-        },
-        {
-          "d": "12-09",
-          "s": 169
-        },
-        {
-          "d": "12-10",
-          "s": 172
-        },
-        {
-          "d": "12-11",
-          "s": 173
-        },
-        {
-          "d": "12-12",
-          "s": 173
-        },
-        {
-          "d": "12-13",
-          "s": 175
-        },
-        {
-          "d": "12-14",
-          "s": 177
-        },
-        {
-          "d": "12-15",
-          "s": 177
-        },
-        {
-          "d": "12-16",
-          "s": 177
-        },
-        {
-          "d": "12-17",
-          "s": 178
-        },
-        {
-          "d": "12-18",
-          "s": 178
-        },
-        {
-          "d": "12-19",
-          "s": 180
-        },
-        {
-          "d": "12-20",
-          "s": 184
-        },
-        {
-          "d": "12-21",
-          "s": 184
-        },
-        {
-          "d": "12-22",
-          "s": 185
-        },
-        {
-          "d": "12-23",
-          "s": 185
-        },
-        {
-          "d": "12-24",
-          "s": 186
-        },
-        {
-          "d": "12-25",
-          "s": 187
-        },
-        {
-          "d": "12-26",
-          "s": 191
-        },
-        {
-          "d": "12-27",
-          "s": 192
-        },
-        {
-          "d": "12-28",
-          "s": 192
-        },
-        {
-          "d": "12-29",
-          "s": 199
-        },
-        {
-          "d": "12-30",
-          "s": 200
-        }
-      ]
-    },
-    "score": {
-      "score": 66.43,
-      "breakdown": {
-        "vel": 30,
-        "acc": 68,
-        "health": 70,
-        "fresh": 73,
         "signal": 85
       },
       "stage": "early",
       "stage_multiplier": 1.2,
       "confidence": 1.0,
-      "base_score": 55.36,
-      "explanation": "horus 是 TypeScript 开源项目，主打「Run Claude Code, Codex, and OpenCode on Android in a real Alpine Linux workspace. No root or Termux required.」；处于增长早期；项目元数据完整、开发活跃。"
-    }
-  },
-  {
-    "repo": {
-      "owner": "cig-oss",
-      "name": "sc-stardeck-plugin",
-      "full_name": "cig-oss/sc-stardeck-plugin",
-      "description": "Star Citizen StreamDeck Plugin",
-      "stars": 200,
-      "forks": 41,
-      "open_issues": 16,
-      "created_at": "2026-12-18T02:31:02+00:00",
-      "pushed_at": "2026-12-28T23:36:25+00:00",
-      "updated_at": "2026-12-30T02:44:04+00:00",
-      "topics": [],
-      "language": "Rust",
-      "license": "NOASSERTION",
-      "homepage": null,
-      "html_url": "https://github.com/cig-oss/sc-stardeck-plugin",
-      "default_branch": "main",
-      "archived": false,
-      "search_score": 1.0,
-      "stars_7d_ago": 184,
-      "star_series": [
-        {
-          "d": "12-01",
-          "s": 83
-        },
-        {
-          "d": "12-02",
-          "s": 83
-        },
-        {
-          "d": "12-03",
-          "s": 83
-        },
-        {
-          "d": "12-04",
-          "s": 83
-        },
-        {
-          "d": "12-05",
-          "s": 83
-        },
-        {
-          "d": "12-06",
-          "s": 83
-        },
-        {
-          "d": "12-07",
-          "s": 83
-        },
-        {
-          "d": "12-08",
-          "s": 83
-        },
-        {
-          "d": "12-09",
-          "s": 83
-        },
-        {
-          "d": "12-10",
-          "s": 83
-        },
-        {
-          "d": "12-11",
-          "s": 83
-        },
-        {
-          "d": "12-12",
-          "s": 83
-        },
-        {
-          "d": "12-13",
-          "s": 83
-        },
-        {
-          "d": "12-14",
-          "s": 83
-        },
-        {
-          "d": "12-15",
-          "s": 83
-        },
-        {
-          "d": "12-16",
-          "s": 83
-        },
-        {
-          "d": "12-17",
-          "s": 83
-        },
-        {
-          "d": "12-18",
-          "s": 103
-        },
-        {
-          "d": "12-19",
-          "s": 141
-        },
-        {
-          "d": "12-20",
-          "s": 157
-        },
-        {
-          "d": "12-21",
-          "s": 167
-        },
-        {
-          "d": "12-22",
-          "s": 179
-        },
-        {
-          "d": "12-23",
-          "s": 183
-        },
-        {
-          "d": "12-24",
-          "s": 184
-        },
-        {
-          "d": "12-25",
-          "s": 184
-        },
-        {
-          "d": "12-26",
-          "s": 184
-        },
-        {
-          "d": "12-27",
-          "s": 189
-        },
-        {
-          "d": "12-28",
-          "s": 194
-        },
-        {
-          "d": "12-29",
-          "s": 199
-        },
-        {
-          "d": "12-30",
-          "s": 200
-        }
-      ]
-    },
-    "score": {
-      "score": 57.67,
-      "breakdown": {
-        "vel": 32,
-        "acc": 30,
-        "health": 85,
-        "fresh": 97,
-        "signal": 55
-      },
-      "stage": "early",
-      "stage_multiplier": 1.2,
-      "confidence": 1.0,
-      "base_score": 48.06,
-      "explanation": "sc-stardeck-plugin 是 Rust 开源项目，主打「Star Citizen StreamDeck Plugin」；处于增长早期；社区健康（fork/star 比 20.5%，16 个 open issue）、开发活跃。"
+      "base_score": 55.62,
+      "explanation": "midulive 是 Rust 开源项目，主打「Native macOS app to stream live to Twitch, YouTube, Kick, TikTok, Instagram and X at once. One hardware encode, light on your Mac. Written in Rust.」；处于增长早期，本周涨速 2.1 star/天；社区健康（fork/star 比 14.2%，8 个 open issue）、项目元数据完整、开发活跃。"
     }
   }
 ]
