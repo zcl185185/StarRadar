@@ -1,641 +1,636 @@
 [
   {
     "repo": {
-      "owner": "Michellemehta2005",
-      "name": "unity-personal-2026",
-      "full_name": "Michellemehta2005/unity-personal-2026",
-      "description": "Unity Personal 2026 is a 2D and 3D game engine that lets solo developers build and publish interactive projects for multiple platforms.",
-      "stars": 200,
-      "forks": 0,
-      "open_issues": 0,
-      "created_at": "2026-12-27T00:44:32+00:00",
-      "pushed_at": "2027-01-01T00:26:55+00:00",
-      "updated_at": "2027-01-01T13:56:10+00:00",
+      "owner": "kdrcoding",
+      "name": "bmw-headunit-carplay",
+      "full_name": "kdrcoding/bmw-headunit-carplay",
+      "description": "NBT CarPlay: free Windows app that installs Apple CarPlay and Android Auto on BMW iDrive head units: CIC, NBT, NBT EVO (iDrive 5/6), EntryNav2, plus SSH unlock and extra apps for iDrive 7/8. Made by esysmax.com",
+      "stars": 996,
+      "forks": 65,
+      "open_issues": 106,
+      "created_at": "2026-12-16T05:13:41+00:00",
+      "pushed_at": "2026-12-30T02:17:34+00:00",
+      "updated_at": "2027-01-02T12:18:24+00:00",
       "topics": [
-        "3d",
-        "animation",
-        "desktop-app",
-        "graphic-design",
-        "unity",
-        "unity-3d",
-        "unity-asset",
-        "unity-ci",
-        "unity-personal-2026",
-        "windows"
+        "android-auto",
+        "apple-carplay",
+        "bmw",
+        "bmw-carplay",
+        "bmw-coding",
+        "bmw-nbt",
+        "carplay",
+        "cic",
+        "entrynav2",
+        "esysmax",
+        "idrive",
+        "idrive6",
+        "nbt-carplay",
+        "nbt-evo"
       ],
       "language": "Rust",
-      "license": "NOASSERTION",
-      "homepage": "https://michellemehta2005.github.io/unity-personal-2026/",
-      "html_url": "https://github.com/Michellemehta2005/unity-personal-2026",
+      "license": "GPL-3.0",
+      "homepage": "https://esysmax.com",
+      "html_url": "https://github.com/kdrcoding/bmw-headunit-carplay",
       "default_branch": "main",
       "archived": false,
       "search_score": 1.0,
-      "stars_7d_ago": 0,
+      "stars_7d_ago": 868,
       "star_series": [
         {
-          "d": "12-03",
-          "s": 0
-        },
-        {
           "d": "12-04",
-          "s": 0
+          "s": 868
         },
         {
           "d": "12-05",
-          "s": 0
+          "s": 868
         },
         {
           "d": "12-06",
-          "s": 0
+          "s": 868
         },
         {
           "d": "12-07",
-          "s": 0
+          "s": 868
         },
         {
           "d": "12-08",
-          "s": 0
+          "s": 868
         },
         {
           "d": "12-09",
-          "s": 0
+          "s": 868
         },
         {
           "d": "12-10",
-          "s": 0
+          "s": 868
         },
         {
           "d": "12-11",
-          "s": 0
+          "s": 868
         },
         {
           "d": "12-12",
-          "s": 0
+          "s": 868
         },
         {
           "d": "12-13",
-          "s": 0
+          "s": 868
         },
         {
           "d": "12-14",
-          "s": 0
+          "s": 868
         },
         {
           "d": "12-15",
-          "s": 0
+          "s": 868
         },
         {
           "d": "12-16",
-          "s": 0
+          "s": 868
         },
         {
           "d": "12-17",
-          "s": 0
+          "s": 868
         },
         {
           "d": "12-18",
-          "s": 0
+          "s": 868
         },
         {
           "d": "12-19",
-          "s": 0
+          "s": 868
         },
         {
           "d": "12-20",
-          "s": 0
+          "s": 868
         },
         {
           "d": "12-21",
-          "s": 0
+          "s": 868
         },
         {
           "d": "12-22",
-          "s": 0
+          "s": 868
         },
         {
           "d": "12-23",
-          "s": 0
+          "s": 868
         },
         {
           "d": "12-24",
-          "s": 0
+          "s": 868
         },
         {
           "d": "12-25",
-          "s": 0
+          "s": 868
         },
         {
           "d": "12-26",
-          "s": 0
+          "s": 868
         },
         {
           "d": "12-27",
-          "s": 0
+          "s": 868
         },
         {
           "d": "12-28",
-          "s": 35
+          "s": 868
         },
         {
           "d": "12-29",
-          "s": 56
+          "s": 868
         },
         {
           "d": "12-30",
-          "s": 133
+          "s": 904
         },
         {
           "d": "12-31",
-          "s": 147
-        },
-        {
-          "d": "01-01",
-          "s": 200
-        }
-      ]
-    },
-    "score": {
-      "score": 74.6,
-      "breakdown": {
-        "vel": 92,
-        "acc": 99,
-        "health": 60,
-        "fresh": 99,
-        "signal": 100
-      },
-      "stage": "late",
-      "stage_multiplier": 0.85,
-      "confidence": 1.0,
-      "base_score": 87.76,
-      "explanation": "unity-personal-2026 是 Rust 开源项目，主打「Unity Personal 2026 is a 2D and 3D game engine that lets solo developers build and publish interactive projects for multiple platforms.」；接近增长天花板，本周涨速 29 star/天，涨速在加快；项目元数据完整、开发活跃。"
-    }
-  },
-  {
-    "repo": {
-      "owner": "commitbestbig",
-      "name": "amplenote-plus",
-      "full_name": "commitbestbig/amplenote-plus",
-      "description": "Amplenote Plus; note-taking and task management app for Windows desktop; linked notes, calendar integration and task scoring, recurring reminders. Productivity-focused individuals and small teams.",
-      "stars": 200,
-      "forks": 0,
-      "open_issues": 0,
-      "created_at": "2026-12-27T00:30:43+00:00",
-      "pushed_at": "2027-01-01T00:27:04+00:00",
-      "updated_at": "2027-01-01T14:01:00+00:00",
-      "topics": [
-        "amplenote",
-        "amplenote-plugin",
-        "amplenote-plus",
-        "amplenote-plus-tips",
-        "desktop-app",
-        "office",
-        "productivity",
-        "windows",
-        "windows-11"
-      ],
-      "language": "Rust",
-      "license": "NOASSERTION",
-      "homepage": "https://commitbestbig.github.io/amplenote-plus/",
-      "html_url": "https://github.com/commitbestbig/amplenote-plus",
-      "default_branch": "main",
-      "archived": false,
-      "search_score": 1.0,
-      "stars_7d_ago": 0,
-      "star_series": [
-        {
-          "d": "12-03",
-          "s": 0
-        },
-        {
-          "d": "12-04",
-          "s": 0
-        },
-        {
-          "d": "12-05",
-          "s": 0
-        },
-        {
-          "d": "12-06",
-          "s": 0
-        },
-        {
-          "d": "12-07",
-          "s": 0
-        },
-        {
-          "d": "12-08",
-          "s": 0
-        },
-        {
-          "d": "12-09",
-          "s": 0
-        },
-        {
-          "d": "12-10",
-          "s": 0
-        },
-        {
-          "d": "12-11",
-          "s": 0
-        },
-        {
-          "d": "12-12",
-          "s": 0
-        },
-        {
-          "d": "12-13",
-          "s": 0
-        },
-        {
-          "d": "12-14",
-          "s": 0
-        },
-        {
-          "d": "12-15",
-          "s": 0
-        },
-        {
-          "d": "12-16",
-          "s": 0
-        },
-        {
-          "d": "12-17",
-          "s": 0
-        },
-        {
-          "d": "12-18",
-          "s": 0
-        },
-        {
-          "d": "12-19",
-          "s": 0
-        },
-        {
-          "d": "12-20",
-          "s": 0
-        },
-        {
-          "d": "12-21",
-          "s": 0
-        },
-        {
-          "d": "12-22",
-          "s": 0
-        },
-        {
-          "d": "12-23",
-          "s": 0
-        },
-        {
-          "d": "12-24",
-          "s": 0
-        },
-        {
-          "d": "12-25",
-          "s": 0
-        },
-        {
-          "d": "12-26",
-          "s": 0
-        },
-        {
-          "d": "12-27",
-          "s": 0
-        },
-        {
-          "d": "12-28",
-          "s": 30
-        },
-        {
-          "d": "12-29",
-          "s": 66
-        },
-        {
-          "d": "12-30",
-          "s": 139
-        },
-        {
-          "d": "12-31",
-          "s": 146
-        },
-        {
-          "d": "01-01",
-          "s": 200
-        }
-      ]
-    },
-    "score": {
-      "score": 74.6,
-      "breakdown": {
-        "vel": 92,
-        "acc": 99,
-        "health": 60,
-        "fresh": 99,
-        "signal": 100
-      },
-      "stage": "late",
-      "stage_multiplier": 0.85,
-      "confidence": 1.0,
-      "base_score": 87.76,
-      "explanation": "amplenote-plus 是 Rust 开源项目，主打「Amplenote Plus; note-taking and task management app for Windows desktop; linked notes, calendar integration and task scoring, recurring reminders. Productivity-focused individuals and small teams.」；接近增长天花板，本周涨速 29 star/天，涨速在加快；项目元数据完整、开发活跃。"
-    }
-  },
-  {
-    "repo": {
-      "owner": "Ce5ar-lewis",
-      "name": "camtasia-2025-maintenance",
-      "full_name": "Ce5ar-lewis/camtasia-2025-maintenance",
-      "description": "For video editors maintaining Camtasia 2025 installs, this utility verifies licenses, patches updates, and repairs project caches on Windows.",
-      "stars": 200,
-      "forks": 0,
-      "open_issues": 0,
-      "created_at": "2026-12-27T00:29:32+00:00",
-      "pushed_at": "2027-01-01T00:26:49+00:00",
-      "updated_at": "2027-01-01T14:01:38+00:00",
-      "topics": [
-        "camtasia",
-        "camtasia-2025-maintenance",
-        "camtasia-free-trial",
-        "camtasia-guide",
-        "camtasia-setup",
-        "camtasia-studio",
-        "desktop-app",
-        "screen-recording",
-        "screenshot",
-        "video",
-        "windows"
-      ],
-      "language": "Rust",
-      "license": "NOASSERTION",
-      "homepage": "https://ce5ar-lewis.github.io/camtasia-2025-maintenance/",
-      "html_url": "https://github.com/Ce5ar-lewis/camtasia-2025-maintenance",
-      "default_branch": "main",
-      "archived": false,
-      "search_score": 1.0,
-      "stars_7d_ago": 0,
-      "star_series": [
-        {
-          "d": "12-03",
-          "s": 0
-        },
-        {
-          "d": "12-04",
-          "s": 0
-        },
-        {
-          "d": "12-05",
-          "s": 0
-        },
-        {
-          "d": "12-06",
-          "s": 0
-        },
-        {
-          "d": "12-07",
-          "s": 0
-        },
-        {
-          "d": "12-08",
-          "s": 0
-        },
-        {
-          "d": "12-09",
-          "s": 0
-        },
-        {
-          "d": "12-10",
-          "s": 0
-        },
-        {
-          "d": "12-11",
-          "s": 0
-        },
-        {
-          "d": "12-12",
-          "s": 0
-        },
-        {
-          "d": "12-13",
-          "s": 0
-        },
-        {
-          "d": "12-14",
-          "s": 0
-        },
-        {
-          "d": "12-15",
-          "s": 0
-        },
-        {
-          "d": "12-16",
-          "s": 0
-        },
-        {
-          "d": "12-17",
-          "s": 0
-        },
-        {
-          "d": "12-18",
-          "s": 0
-        },
-        {
-          "d": "12-19",
-          "s": 0
-        },
-        {
-          "d": "12-20",
-          "s": 0
-        },
-        {
-          "d": "12-21",
-          "s": 0
-        },
-        {
-          "d": "12-22",
-          "s": 0
-        },
-        {
-          "d": "12-23",
-          "s": 0
-        },
-        {
-          "d": "12-24",
-          "s": 0
-        },
-        {
-          "d": "12-25",
-          "s": 0
-        },
-        {
-          "d": "12-26",
-          "s": 0
-        },
-        {
-          "d": "12-27",
-          "s": 0
-        },
-        {
-          "d": "12-28",
-          "s": 43
-        },
-        {
-          "d": "12-29",
-          "s": 71
-        },
-        {
-          "d": "12-30",
-          "s": 142
-        },
-        {
-          "d": "12-31",
-          "s": 155
-        },
-        {
-          "d": "01-01",
-          "s": 200
-        }
-      ]
-    },
-    "score": {
-      "score": 74.6,
-      "breakdown": {
-        "vel": 92,
-        "acc": 99,
-        "health": 60,
-        "fresh": 99,
-        "signal": 100
-      },
-      "stage": "late",
-      "stage_multiplier": 0.85,
-      "confidence": 1.0,
-      "base_score": 87.76,
-      "explanation": "camtasia-2025-maintenance 是 Rust 开源项目，主打「For video editors maintaining Camtasia 2025 installs, this utility verifies licenses, patches updates, and repairs project caches on Windows.」；接近增长天花板，本周涨速 29 star/天，涨速在加快；项目元数据完整、开发活跃。"
-    }
-  },
-  {
-    "repo": {
-      "owner": "nexscope-ai",
-      "name": "Amazon-Skills",
-      "full_name": "nexscope-ai/Amazon-Skills",
-      "description": "Free AI agent skills for Amazon sellers—  keyword research, competitor analysis, listing audit & more. Works with OpenClaw, Claude Code, Cursor, Windsurf, Codex and any agent that supports the Skills format.",
-      "stars": 1000,
-      "forks": 165,
-      "open_issues": 5,
-      "created_at": "2026-03-10T06:17:05+00:00",
-      "pushed_at": "2026-12-31T07:35:59+00:00",
-      "updated_at": "2026-12-30T13:59:28+00:00",
-      "topics": [
-        "ai-agents",
-        "amazon",
-        "amazon-seller-automation",
-        "amazon-seller-tools",
-        "claude-code",
-        "claude-skills",
-        "ecommerce",
-        "openclaw",
-        "openclaw-skills",
-        "skills"
-      ],
-      "language": "Python",
-      "license": "MIT",
-      "homepage": null,
-      "html_url": "https://github.com/nexscope-ai/Amazon-Skills",
-      "default_branch": "main",
-      "archived": false,
-      "search_score": 1.0,
-      "stars_7d_ago": 985,
-      "star_series": [
-        {
-          "d": "12-03",
-          "s": 917
-        },
-        {
-          "d": "12-04",
-          "s": 919
-        },
-        {
-          "d": "12-05",
-          "s": 920
-        },
-        {
-          "d": "12-06",
-          "s": 925
-        },
-        {
-          "d": "12-07",
-          "s": 927
-        },
-        {
-          "d": "12-08",
-          "s": 933
-        },
-        {
-          "d": "12-09",
-          "s": 933
-        },
-        {
-          "d": "12-10",
-          "s": 937
-        },
-        {
-          "d": "12-11",
-          "s": 941
-        },
-        {
-          "d": "12-12",
           "s": 943
         },
         {
+          "d": "01-01",
+          "s": 978
+        },
+        {
+          "d": "01-02",
+          "s": 996
+        }
+      ]
+    },
+    "score": {
+      "score": 99.87,
+      "breakdown": {
+        "vel": 89,
+        "acc": 99,
+        "health": 54,
+        "fresh": 95,
+        "signal": 85
+      },
+      "stage": "early",
+      "stage_multiplier": 1.2,
+      "confidence": 1.0,
+      "base_score": 83.23,
+      "explanation": "bmw-headunit-carplay 是 Rust 开源项目，主打「NBT CarPlay: free Windows app that installs Apple CarPlay and Android Auto on BMW iDrive head units: CIC, NBT, NBT EVO (iDrive 5/6), EntryNav2, plus SSH unlock and extra apps for iDrive 7/8. Made by esysmax.com」；处于增长早期，本周涨速 18 star/天，涨速在加快；项目元数据完整、开发活跃。"
+    }
+  },
+  {
+    "repo": {
+      "owner": "timschneeb",
+      "name": "ShizuStore",
+      "full_name": "timschneeb/ShizuStore",
+      "description": "Curated app store for Shizuku apps. Based on my awesome-shizuku list and installs APKs straight from their upstream sources",
+      "stars": 997,
+      "forks": 27,
+      "open_issues": 3,
+      "created_at": "2026-09-17T23:51:34+00:00",
+      "pushed_at": "2026-12-31T17:08:49+00:00",
+      "updated_at": "2027-01-02T12:25:21+00:00",
+      "topics": [
+        "android",
+        "app-store",
+        "shizuku",
+        "shizuku-app"
+      ],
+      "language": "Kotlin",
+      "license": "GPL-3.0",
+      "homepage": "https://shizustore.com",
+      "html_url": "https://github.com/timschneeb/ShizuStore",
+      "default_branch": "master",
+      "archived": false,
+      "search_score": 1.0,
+      "stars_7d_ago": 945,
+      "star_series": [
+        {
+          "d": "12-04",
+          "s": 778
+        },
+        {
+          "d": "12-05",
+          "s": 793
+        },
+        {
+          "d": "12-06",
+          "s": 799
+        },
+        {
+          "d": "12-07",
+          "s": 805
+        },
+        {
+          "d": "12-08",
+          "s": 816
+        },
+        {
+          "d": "12-09",
+          "s": 820
+        },
+        {
+          "d": "12-10",
+          "s": 828
+        },
+        {
+          "d": "12-11",
+          "s": 832
+        },
+        {
+          "d": "12-12",
+          "s": 837
+        },
+        {
           "d": "12-13",
-          "s": 944
+          "s": 842
         },
         {
           "d": "12-14",
-          "s": 948
+          "s": 852
         },
         {
           "d": "12-15",
-          "s": 950
+          "s": 858
         },
         {
           "d": "12-16",
-          "s": 952
+          "s": 866
         },
         {
           "d": "12-17",
-          "s": 957
+          "s": 874
         },
         {
           "d": "12-18",
-          "s": 962
+          "s": 882
         },
         {
           "d": "12-19",
-          "s": 965
+          "s": 892
         },
         {
           "d": "12-20",
-          "s": 966
+          "s": 907
         },
         {
           "d": "12-21",
-          "s": 966
+          "s": 910
         },
         {
           "d": "12-22",
-          "s": 968
+          "s": 915
         },
         {
           "d": "12-23",
-          "s": 976
+          "s": 922
         },
         {
           "d": "12-24",
-          "s": 979
+          "s": 927
         },
         {
           "d": "12-25",
-          "s": 979
+          "s": 932
+        },
+        {
+          "d": "12-26",
+          "s": 938
+        },
+        {
+          "d": "12-27",
+          "s": 945
+        },
+        {
+          "d": "12-28",
+          "s": 953
+        },
+        {
+          "d": "12-29",
+          "s": 963
+        },
+        {
+          "d": "12-30",
+          "s": 970
+        },
+        {
+          "d": "12-31",
+          "s": 981
+        },
+        {
+          "d": "01-01",
+          "s": 993
+        },
+        {
+          "d": "01-02",
+          "s": 997
+        }
+      ]
+    },
+    "score": {
+      "score": 79.43,
+      "breakdown": {
+        "vel": 64,
+        "acc": 59,
+        "health": 67,
+        "fresh": 71,
+        "signal": 85
+      },
+      "stage": "early",
+      "stage_multiplier": 1.2,
+      "confidence": 1.0,
+      "base_score": 66.19,
+      "explanation": "ShizuStore 是 Kotlin 开源项目，主打「Curated app store for Shizuku apps. Based on my awesome-shizuku list and installs APKs straight from their upstream sources」；处于增长早期，本周涨速 7.4 star/天；项目元数据完整、开发活跃。"
+    }
+  },
+  {
+    "repo": {
+      "owner": "maplexrain",
+      "name": "unyra",
+      "full_name": "maplexrain/unyra",
+      "description": "Unyra · Exploratory learning: a local-first AI learning companion desktop app",
+      "stars": 200,
+      "forks": 34,
+      "open_issues": 3,
+      "created_at": "2026-09-29T16:01:22+00:00",
+      "pushed_at": "2027-01-02T09:48:52+00:00",
+      "updated_at": "2027-01-02T08:49:54+00:00",
+      "topics": [
+        "ai",
+        "desktop",
+        "education",
+        "electron",
+        "learning",
+        "react",
+        "typescript",
+        "windows"
+      ],
+      "language": "TypeScript",
+      "license": "MIT",
+      "homepage": null,
+      "html_url": "https://github.com/maplexrain/unyra",
+      "default_branch": "main",
+      "archived": false,
+      "search_score": 1.0,
+      "stars_7d_ago": 182,
+      "star_series": [
+        {
+          "d": "12-04",
+          "s": 158
+        },
+        {
+          "d": "12-05",
+          "s": 158
+        },
+        {
+          "d": "12-06",
+          "s": 158
+        },
+        {
+          "d": "12-07",
+          "s": 158
+        },
+        {
+          "d": "12-08",
+          "s": 158
+        },
+        {
+          "d": "12-09",
+          "s": 158
+        },
+        {
+          "d": "12-10",
+          "s": 158
+        },
+        {
+          "d": "12-11",
+          "s": 158
+        },
+        {
+          "d": "12-12",
+          "s": 158
+        },
+        {
+          "d": "12-13",
+          "s": 158
+        },
+        {
+          "d": "12-14",
+          "s": 158
+        },
+        {
+          "d": "12-15",
+          "s": 159
+        },
+        {
+          "d": "12-16",
+          "s": 159
+        },
+        {
+          "d": "12-17",
+          "s": 159
+        },
+        {
+          "d": "12-18",
+          "s": 159
+        },
+        {
+          "d": "12-19",
+          "s": 160
+        },
+        {
+          "d": "12-20",
+          "s": 160
+        },
+        {
+          "d": "12-21",
+          "s": 160
+        },
+        {
+          "d": "12-22",
+          "s": 164
+        },
+        {
+          "d": "12-23",
+          "s": 170
+        },
+        {
+          "d": "12-24",
+          "s": 173
+        },
+        {
+          "d": "12-25",
+          "s": 178
+        },
+        {
+          "d": "12-26",
+          "s": 178
+        },
+        {
+          "d": "12-27",
+          "s": 182
+        },
+        {
+          "d": "12-28",
+          "s": 188
+        },
+        {
+          "d": "12-29",
+          "s": 190
+        },
+        {
+          "d": "12-30",
+          "s": 197
+        },
+        {
+          "d": "12-31",
+          "s": 200
+        },
+        {
+          "d": "01-01",
+          "s": 200
+        },
+        {
+          "d": "01-02",
+          "s": 200
+        }
+      ]
+    },
+    "score": {
+      "score": 68.0,
+      "breakdown": {
+        "vel": 38,
+        "acc": 45,
+        "health": 98,
+        "fresh": 74,
+        "signal": 70
+      },
+      "stage": "early",
+      "stage_multiplier": 1.2,
+      "confidence": 1.0,
+      "base_score": 56.67,
+      "explanation": "unyra 是 TypeScript 开源项目，主打「Unyra · Exploratory learning: a local-first AI learning companion desktop app」；处于增长早期；社区健康（fork/star 比 17.0%，3 个 open issue）、开发活跃。"
+    }
+  },
+  {
+    "repo": {
+      "owner": "markfulton",
+      "name": "ai-employees",
+      "full_name": "markfulton/ai-employees",
+      "description": "Open source AI Employees. 8 scheduled business roles, 60 routines, on Claude Code and 10 other harnesses. They drive your browser the way you do and improve every run. You own the files.",
+      "stars": 996,
+      "forks": 269,
+      "open_issues": 13,
+      "created_at": "2026-09-02T18:47:36+00:00",
+      "pushed_at": "2027-01-01T05:13:19+00:00",
+      "updated_at": "2027-01-02T06:42:31+00:00",
+      "topics": [
+        "ai-agents",
+        "ai-employee",
+        "ai-employees",
+        "antigravity",
+        "automation",
+        "claude-code",
+        "claude-skill",
+        "codex",
+        "hermes-agent",
+        "openclaw",
+        "opencode",
+        "scheduled-tasks",
+        "small-business"
+      ],
+      "language": "JavaScript",
+      "license": "MIT",
+      "homepage": null,
+      "html_url": "https://github.com/markfulton/ai-employees",
+      "default_branch": "main",
+      "archived": false,
+      "search_score": 1.0,
+      "stars_7d_ago": 986,
+      "star_series": [
+        {
+          "d": "12-04",
+          "s": 953
+        },
+        {
+          "d": "12-05",
+          "s": 955
+        },
+        {
+          "d": "12-06",
+          "s": 955
+        },
+        {
+          "d": "12-07",
+          "s": 956
+        },
+        {
+          "d": "12-08",
+          "s": 957
+        },
+        {
+          "d": "12-09",
+          "s": 958
+        },
+        {
+          "d": "12-10",
+          "s": 960
+        },
+        {
+          "d": "12-11",
+          "s": 960
+        },
+        {
+          "d": "12-12",
+          "s": 963
+        },
+        {
+          "d": "12-13",
+          "s": 965
+        },
+        {
+          "d": "12-14",
+          "s": 966
+        },
+        {
+          "d": "12-15",
+          "s": 966
+        },
+        {
+          "d": "12-16",
+          "s": 967
+        },
+        {
+          "d": "12-17",
+          "s": 968
+        },
+        {
+          "d": "12-18",
+          "s": 969
+        },
+        {
+          "d": "12-19",
+          "s": 969
+        },
+        {
+          "d": "12-20",
+          "s": 972
+        },
+        {
+          "d": "12-21",
+          "s": 976
+        },
+        {
+          "d": "12-22",
+          "s": 977
+        },
+        {
+          "d": "12-23",
+          "s": 980
+        },
+        {
+          "d": "12-24",
+          "s": 982
+        },
+        {
+          "d": "12-25",
+          "s": 984
         },
         {
           "d": "12-26",
@@ -643,215 +638,208 @@
         },
         {
           "d": "12-27",
-          "s": 988
+          "s": 986
         },
         {
           "d": "12-28",
-          "s": 994
+          "s": 988
         },
         {
           "d": "12-29",
-          "s": 998
+          "s": 990
         },
         {
           "d": "12-30",
-          "s": 1000
+          "s": 992
         },
         {
           "d": "12-31",
-          "s": 1000
+          "s": 993
         },
         {
           "d": "01-01",
-          "s": 1000
+          "s": 995
+        },
+        {
+          "d": "01-02",
+          "s": 996
         }
       ]
     },
     "score": {
-      "score": 51.69,
+      "score": 59.19,
       "breakdown": {
-        "vel": 31,
-        "acc": 44,
-        "health": 99,
-        "fresh": 19,
+        "vel": 27,
+        "acc": 43,
+        "health": 98,
+        "fresh": 67,
         "signal": 70
       },
       "stage": "early",
       "stage_multiplier": 1.2,
       "confidence": 1.0,
-      "base_score": 43.08,
-      "explanation": "Amazon-Skills 是 Python 开源项目，主打「Free AI agent skills for Amazon sellers—  keyword research, competitor analysis, listing audit & more. Works with OpenClaw, Claude Code, Cursor, Windsurf, Codex and any agent that supports the Skills format.」；处于增长早期；社区健康（fork/star 比 16.5%，5 个 open issue）。"
+      "base_score": 49.33,
+      "explanation": "ai-employees 是 JavaScript 开源项目，主打「Open source AI Employees. 8 scheduled business roles, 60 routines, on Claude Code and 10 other harnesses. They drive your browser the way you do and improve every run. You own the files.」；处于增长早期；社区健康（fork/star 比 27.0%，13 个 open issue）。"
     }
   },
   {
     "repo": {
-      "owner": "relatedb",
-      "name": "relate",
-      "full_name": "relatedb/relate",
-      "description": "An embedded local, agent-native graph database supporting Cypher 25 written in Rust. Memory or transactional filesystem. By Neo4j.",
-      "stars": 999,
-      "forks": 85,
-      "open_issues": 71,
-      "created_at": "2026-11-04T15:55:34+00:00",
-      "pushed_at": "2026-12-31T21:03:26+00:00",
-      "updated_at": "2027-01-01T12:17:15+00:00",
-      "topics": [
-        "agent-memory",
-        "agent-sandbox-tools",
-        "agentic-ai",
-        "cypher",
-        "emedded-database",
-        "graph-database",
-        "graphdb",
-        "neo4j",
-        "relate",
-        "relatedb"
-      ],
-      "language": "Rust",
-      "license": "Apache-2.0",
-      "homepage": "https://relatedb.ai",
-      "html_url": "https://github.com/relatedb/relate",
+      "owner": "inclusionAI",
+      "name": "GroovaScore",
+      "full_name": "inclusionAI/GroovaScore",
+      "description": null,
+      "stars": 200,
+      "forks": 1,
+      "open_issues": 0,
+      "created_at": "2026-12-17T02:10:51+00:00",
+      "pushed_at": "2026-12-30T01:40:32+00:00",
+      "updated_at": "2027-01-02T12:40:00+00:00",
+      "topics": [],
+      "language": "Python",
+      "license": "NOASSERTION",
+      "homepage": null,
+      "html_url": "https://github.com/inclusionAI/GroovaScore",
       "default_branch": "main",
       "archived": false,
       "search_score": 1.0,
-      "stars_7d_ago": 994,
+      "stars_7d_ago": 121,
       "star_series": [
         {
-          "d": "12-03",
-          "s": 994
-        },
-        {
           "d": "12-04",
-          "s": 994
+          "s": 0
         },
         {
           "d": "12-05",
-          "s": 994
+          "s": 0
         },
         {
           "d": "12-06",
-          "s": 994
+          "s": 0
         },
         {
           "d": "12-07",
-          "s": 994
+          "s": 0
         },
         {
           "d": "12-08",
-          "s": 994
+          "s": 0
         },
         {
           "d": "12-09",
-          "s": 994
+          "s": 0
         },
         {
           "d": "12-10",
-          "s": 994
+          "s": 0
         },
         {
           "d": "12-11",
-          "s": 994
+          "s": 0
         },
         {
           "d": "12-12",
-          "s": 994
+          "s": 0
         },
         {
           "d": "12-13",
-          "s": 994
+          "s": 0
         },
         {
           "d": "12-14",
-          "s": 994
+          "s": 0
         },
         {
           "d": "12-15",
-          "s": 994
+          "s": 0
         },
         {
           "d": "12-16",
-          "s": 994
+          "s": 0
         },
         {
           "d": "12-17",
-          "s": 994
+          "s": 0
         },
         {
           "d": "12-18",
-          "s": 994
+          "s": 0
         },
         {
           "d": "12-19",
-          "s": 994
+          "s": 0
         },
         {
           "d": "12-20",
-          "s": 994
+          "s": 0
         },
         {
           "d": "12-21",
-          "s": 994
+          "s": 17
         },
         {
           "d": "12-22",
-          "s": 994
+          "s": 25
         },
         {
           "d": "12-23",
-          "s": 994
+          "s": 41
         },
         {
           "d": "12-24",
-          "s": 994
+          "s": 48
         },
         {
           "d": "12-25",
-          "s": 994
+          "s": 79
         },
         {
           "d": "12-26",
-          "s": 994
+          "s": 99
         },
         {
           "d": "12-27",
-          "s": 994
+          "s": 121
         },
         {
           "d": "12-28",
-          "s": 994
+          "s": 140
         },
         {
           "d": "12-29",
-          "s": 994
+          "s": 166
         },
         {
           "d": "12-30",
-          "s": 994
+          "s": 172
         },
         {
           "d": "12-31",
-          "s": 995
+          "s": 181
         },
         {
           "d": "01-01",
-          "s": 999
+          "s": 191
+        },
+        {
+          "d": "01-02",
+          "s": 200
         }
       ]
     },
     "score": {
-      "score": 45.88,
+      "score": 51.35,
       "breakdown": {
-        "vel": 15,
-        "acc": 67,
-        "health": 71,
-        "fresh": 84,
-        "signal": 85
+        "vel": 75,
+        "acc": 41,
+        "health": 60,
+        "fresh": 96,
+        "signal": 40
       },
-      "stage": "mid_late",
-      "stage_multiplier": 1.0,
+      "stage": "late",
+      "stage_multiplier": 0.85,
       "confidence": 1.0,
-      "base_score": 45.88,
-      "explanation": "relate 是 Rust 开源项目，主打「An embedded local, agent-native graph database supporting Cypher 25 written in Rust. Memory or transactional filesystem. By Neo4j.」；处于中后期增长；社区健康（fork/star 比 8.5%，71 个 open issue）、项目元数据完整、开发活跃。"
+      "base_score": 60.41,
+      "explanation": "GroovaScore 是 Python 方向的开源项目；接近增长天花板，本周涨速 11 star/天；开发活跃。"
     }
   }
 ]
